@@ -1,0 +1,230 @@
+=== ANALYSIS 1: share correct per label (planar structure; formula), 95% CI over compounds
+glucuronide pos (n=468): consistent - inconsistent = -0.4 points [-11.4, +12.4] -> not ordered
+glucuronide neg (n=267): consistent - inconsistent = +26.6 points [+6.2, +46.5] -> ordered
+perturbation neg control: consistent - inconsistent = +26.1 points [+6.6, +45.6] -> ordered
+perturbation neg loss25: consistent - inconsistent = +20.8 points [-3.3, +46.6] -> not ordered
+perturbation neg loss50: consistent - inconsistent = +5.0 points [-15.2, +30.0] -> not ordered
+perturbation neg noise50: consistent - inconsistent = -1.3 points [-16.9, +24.1] -> not ordered
+perturbation neg noise150: consistent - inconsistent = -4.0 points [-19.2, +21.0] -> not ordered
+perturbation neg jitter: consistent - inconsistent = +21.0 points [+2.7, +41.2] -> ordered
+perturbation neg chimera25: consistent - inconsistent = +19.6 points [-2.7, +42.8] -> not ordered
+perturbation neg chimera50: consistent - inconsistent = +32.3 points [+1.0, +66.7] -> not ordered
+perturbation neg frag008: consistent - inconsistent = +15.6 points [-3.0, +34.9] -> not ordered
+perturbation neg prec7: consistent - inconsistent = +6.3 points [-12.7, +26.2] -> not ordered
+perturbation neg removed: consistent - inconsistent = +0.0 points [+0.0, +0.0] -> not ordered
+perturbation pos control: consistent - inconsistent = -0.3 points [-11.5, +12.4] -> not ordered
+perturbation pos loss25: consistent - inconsistent = -5.5 points [-15.2, +5.9] -> not ordered
+perturbation pos loss50: consistent - inconsistent = +5.5 points [-9.9, +21.6] -> not ordered
+perturbation pos noise50: consistent - inconsistent = +0.9 points [-9.3, +11.8] -> not ordered
+perturbation pos noise150: consistent - inconsistent = -1.6 points [-11.6, +10.1] -> not ordered
+perturbation pos jitter: consistent - inconsistent = -6.1 points [-14.0, +4.3] -> not ordered
+perturbation pos chimera25: consistent - inconsistent = +14.5 points [+1.4, +29.2] -> not ordered
+perturbation pos chimera50: consistent - inconsistent = +21.8 points [+1.4, +42.4] -> not ordered
+perturbation pos frag008: consistent - inconsistent = -1.1 points [-12.0, +11.8] -> not ordered
+perturbation pos prec7: consistent - inconsistent = +21.2 points [+8.4, +33.0] -> ordered
+perturbation pos removed: consistent - inconsistent = +0.0 points [+0.0, +0.0] -> not ordered
+                       set                 label   n  planar_pct  formula_pct     planar_ci
+   glucuronide pos (n=468)   Consistent evidence 343        85.7         98.5  [81.8, 89.3]
+   glucuronide pos (n=468)          Inconclusive  87        52.9         94.3  [41.9, 63.2]
+   glucuronide pos (n=468) Inconsistent evidence  36        86.1         97.2  [73.9, 96.9]
+   glucuronide pos (n=468)     Structure unknown   2         0.0        100.0           NaN
+   glucuronide neg (n=267)   Consistent evidence 178        84.3        100.0  [78.7, 89.4]
+   glucuronide neg (n=267)          Inconclusive  62        71.0         98.4  [59.3, 81.8]
+   glucuronide neg (n=267) Inconsistent evidence  26        57.7         92.3  [38.7, 76.9]
+   glucuronide neg (n=267)     Structure unknown   1         0.0        100.0           NaN
+  perturbation neg control   Consistent evidence 179        83.8        100.0  [78.3, 89.0]
+  perturbation neg control          Inconclusive  62        69.4         98.4  [57.6, 80.6]
+  perturbation neg control Inconsistent evidence  26        57.7         92.3  [39.1, 76.2]
+   perturbation neg loss25   Consistent evidence 126        83.3         99.2  [76.3, 89.3]
+   perturbation neg loss25          Inconclusive  58        75.9         98.3  [64.0, 86.2]
+   perturbation neg loss25 Inconsistent evidence  16        62.5         93.8  [37.5, 86.7]
+   perturbation neg loss50   Consistent evidence  60        88.3        100.0  [79.4, 96.2]
+   perturbation neg loss50          Inconclusive  39        71.8         94.9  [57.1, 85.4]
+   perturbation neg loss50 Inconsistent evidence  12        83.3        100.0 [58.3, 100.0]
+  perturbation neg noise50   Consistent evidence 113        87.6        100.0  [81.3, 93.3]
+  perturbation neg noise50          Inconclusive  42        83.3        100.0  [71.4, 94.3]
+  perturbation neg noise50 Inconsistent evidence   9        88.9        100.0 [62.5, 100.0]
+ perturbation neg noise150   Consistent evidence  86        86.0        100.0  [78.6, 92.9]
+ perturbation neg noise150          Inconclusive  28        89.3        100.0 [76.7, 100.0]
+ perturbation neg noise150 Inconsistent evidence  10        90.0        100.0 [66.7, 100.0]
+   perturbation neg jitter   Consistent evidence 167        85.0        100.0  [79.2, 90.0]
+   perturbation neg jitter          Inconclusive  62        66.1         98.4  [54.2, 77.6]
+   perturbation neg jitter Inconsistent evidence  25        64.0        100.0  [44.4, 82.1]
+perturbation neg chimera25   Consistent evidence  71        90.1        100.0  [83.1, 96.8]
+perturbation neg chimera25          Inconclusive  33        72.7         93.9  [55.3, 87.1]
+perturbation neg chimera25 Inconsistent evidence  17        70.6        100.0  [47.4, 92.3]
+perturbation neg chimera50   Consistent evidence  26        92.3        100.0 [80.0, 100.0]
+perturbation neg chimera50          Inconclusive  17        52.9         88.2  [27.8, 77.8]
+perturbation neg chimera50 Inconsistent evidence  10        60.0         90.0  [27.2, 90.0]
+  perturbation neg frag008   Consistent evidence 177        83.6        100.0  [78.0, 89.0]
+  perturbation neg frag008          Inconclusive  60        68.3         96.7  [56.4, 79.7]
+  perturbation neg frag008 Inconsistent evidence  25        68.0        100.0  [48.1, 86.2]
+    perturbation neg prec7   Consistent evidence  77        74.0        100.0  [64.1, 83.8]
+    perturbation neg prec7          Inconclusive 158        81.6         99.4  [75.3, 87.2]
+    perturbation neg prec7 Inconsistent evidence  31        67.7         93.5  [51.5, 84.4]
+  perturbation neg removed   Consistent evidence  40         0.0        100.0    [0.0, 0.0]
+  perturbation neg removed          Inconclusive  34         0.0         97.1    [0.0, 0.0]
+  perturbation neg removed Inconsistent evidence  17         0.0         82.4    [0.0, 0.0]
+  perturbation neg removed     Structure unknown   3         0.0         33.3           NaN
+  perturbation pos control   Consistent evidence 345        85.8         98.6  [82.2, 89.4]
+  perturbation pos control          Inconclusive  85        51.8         94.1  [41.3, 62.6]
+  perturbation pos control Inconsistent evidence  36        86.1         97.2  [73.9, 96.9]
+  perturbation pos control     Structure unknown   2         0.0        100.0           NaN
+   perturbation pos loss25   Consistent evidence 251        85.7         98.8  [81.2, 89.6]
+   perturbation pos loss25          Inconclusive  65        66.2         95.4  [54.5, 77.2]
+   perturbation pos loss25 Inconsistent evidence  34        91.2         97.1 [80.5, 100.0]
+   perturbation pos loss25     Structure unknown   1         0.0        100.0           NaN
+   perturbation pos loss50   Consistent evidence 125        88.8         98.4  [82.8, 93.8]
+   perturbation pos loss50          Inconclusive  45        60.0         95.6  [45.4, 74.0]
+   perturbation pos loss50 Inconsistent evidence  24        83.3         91.7  [66.7, 95.8]
+  perturbation pos noise50   Consistent evidence 230        87.8         99.1  [83.6, 91.9]
+  perturbation pos noise50          Inconclusive  61        62.3         98.4  [50.0, 73.8]
+  perturbation pos noise50 Inconsistent evidence  46        87.0         97.8  [76.7, 96.0]
+  perturbation pos noise50     Structure unknown   1         0.0        100.0           NaN
+ perturbation pos noise150   Consistent evidence 168        88.1         98.8  [82.8, 92.9]
+ perturbation pos noise150          Inconclusive  59        67.8         98.3  [55.2, 80.0]
+ perturbation pos noise150 Inconsistent evidence  39        89.7         97.4  [78.8, 97.7]
+ perturbation pos noise150     Structure unknown   1         0.0        100.0           NaN
+   perturbation pos jitter   Consistent evidence 313        86.6         98.7  [82.6, 90.3]
+   perturbation pos jitter          Inconclusive  90        48.9         93.3  [39.0, 59.3]
+   perturbation pos jitter Inconsistent evidence  41        92.7         97.6 [83.8, 100.0]
+   perturbation pos jitter     Structure unknown   1         0.0        100.0           NaN
+perturbation pos chimera25   Consistent evidence 208        90.9         99.5  [86.9, 94.6]
+perturbation pos chimera25          Inconclusive  59        62.7         96.6  [50.0, 74.4]
+perturbation pos chimera25 Inconsistent evidence  38        76.3         94.7  [61.8, 89.7]
+perturbation pos chimera25     Structure unknown   1         0.0        100.0           NaN
+perturbation pos chimera50   Consistent evidence  78        87.2        100.0  [79.5, 93.9]
+perturbation pos chimera50          Inconclusive  36        63.9         94.4  [45.9, 79.3]
+perturbation pos chimera50 Inconsistent evidence  26        65.4         92.3  [45.8, 83.3]
+perturbation pos chimera50     Structure unknown   1         0.0        100.0           NaN
+  perturbation pos frag008   Consistent evidence 340        86.8         98.8  [82.9, 90.1]
+  perturbation pos frag008          Inconclusive  88        48.9         92.0  [38.6, 59.6]
+  perturbation pos frag008 Inconsistent evidence  33        87.9         97.0  [76.0, 97.1]
+  perturbation pos frag008     Structure unknown   2         0.0        100.0           NaN
+    perturbation pos prec7   Consistent evidence  66        87.9         97.0  [78.9, 95.2]
+    perturbation pos prec7          Inconclusive 304        81.9         98.0  [77.5, 86.1]
+    perturbation pos prec7 Inconsistent evidence  96        66.7         96.9  [57.0, 75.5]
+    perturbation pos prec7     Structure unknown   2         0.0        100.0           NaN
+  perturbation pos removed   Consistent evidence  73         0.0         90.4    [0.0, 0.0]
+  perturbation pos removed          Inconclusive  60         0.0         86.7    [0.0, 0.0]
+  perturbation pos removed Inconsistent evidence  24         0.0         75.0    [0.0, 0.0]
+  perturbation pos removed     Structure unknown   2         0.0        100.0           NaN
+
+By score bin:
+            set score_bin   n  planar_pct  formula_pct
+glucuronide pos     40-55  36        86.1         97.2
+glucuronide pos     55-70  43        53.5         95.3
+glucuronide pos     70-80  43        53.5         95.3
+glucuronide pos     80-90 150        80.7         97.3
+glucuronide pos      >=90 194        89.2         99.0
+glucuronide neg       <40   6        33.3         83.3
+glucuronide neg     40-55  20        65.0         95.0
+glucuronide neg     55-70  44        65.9         97.7
+glucuronide neg     70-80  18        83.3        100.0
+glucuronide neg     80-90 101        82.2        100.0
+glucuronide neg      >=90  77        87.0        100.0
+
+lipid standards (positive+negative): {'Consistent evidence': '3/3 planar correct', 'Inconsistent evidence': '2/4 planar correct', 'Structure unknown': '0/9 planar correct'}
+held-out lipids, chain-resolved, correct structure present: {'Inconclusive': '1/3 planar correct', 'Inconsistent evidence': '2/5 planar correct', 'Structure unknown': '0/47 planar correct'}
+
+=== ANALYSIS 2a: share of labels changed when the cutoffs move (excluding Structure unknown)
+                       set    n  75/55  85/55  80/50  80/60  75/50  85/60
+           glucuronide pos  466    6.4   10.7    6.0    4.9   12.4   15.7
+           glucuronide neg  266    5.6   13.5    5.3    6.0   10.9   19.5
+                  PlusRise 1296   10.0   12.9   12.0    6.1   22.0   19.0
+  perturbation neg control  267    5.2   12.4    5.2    6.4   10.5   18.7
+   perturbation neg loss25  200    9.0   13.5    4.5    6.0   13.5   19.5
+   perturbation neg loss50  111   13.5   13.5    9.9    9.9   23.4   23.4
+  perturbation neg noise50  164   17.7   21.3    4.9    1.2   22.6   22.6
+ perturbation neg noise150  124   13.7   23.4    2.4    0.0   16.1   23.4
+   perturbation neg jitter  254    7.9   13.4    5.9    7.9   13.8   21.3
+perturbation neg chimera25  121   11.6   17.4    5.8    5.0   17.4   22.3
+perturbation neg chimera50   53    7.5   22.6    9.4    9.4   17.0   32.1
+  perturbation neg frag008  262    4.6   13.0    6.1    6.5   10.7   19.5
+    perturbation neg prec7  266    3.0    5.3    4.9   16.9    7.9   22.2
+  perturbation neg removed   91    8.8   22.0    7.7   14.3   16.5   36.3
+  perturbation pos control  466    6.2   10.5    5.8    4.9   12.0   15.5
+   perturbation pos loss25  350    8.3   13.4    6.3    3.7   14.6   17.1
+   perturbation pos loss50  194   13.9   12.9    5.2    4.1   19.1   17.0
+  perturbation pos noise50  337    8.0   13.1    5.9    1.5   13.9   14.5
+ perturbation pos noise150  266   11.7   15.0    4.9    1.1   16.5   16.2
+   perturbation pos jitter  444    8.3    9.5    6.3    3.6   14.6   13.1
+perturbation pos chimera25  305   10.5   11.8    6.9    1.3   17.4   13.1
+perturbation pos chimera50  140   16.4   12.9    7.1    1.4   23.6   14.3
+  perturbation pos frag008  461    6.9   11.1    5.0    4.8   11.9   15.8
+    perturbation pos prec7  466    1.5    2.6    5.2   11.8    6.7   14.4
+  perturbation pos removed  157   19.1   21.0    9.6    6.4   28.7   27.4
+range of label changes for a single cutoff moved by 5 points (all sets): 0.0 to 23.4 %
+
+=== ANALYSIS 2b: wrong vs correct planar annotations flagged (score < t)
+                 set  t  wrong  correct  wrong_flagged_pct  correct_flagged_pct
+     glucuronide pos 40     95      371                0.0                  0.0
+     glucuronide pos 55     95      371                5.3                  8.4
+     glucuronide pos 65     95      371               23.2                 12.7
+     glucuronide pos 80     95      371               47.4                 20.8
+     glucuronide pos 90     95      371               77.9                 53.4
+removed compound pos 40    157      371                2.5                  0.3
+removed compound pos 55    157      371               15.3                  8.4
+removed compound pos 65    157      371               26.1                 12.9
+removed compound pos 80    157      371               52.9                 20.2
+removed compound pos 90    157      371               86.6                 52.8
+     glucuronide neg 40     57      209                7.0                  1.0
+     glucuronide neg 55     57      209               19.3                  7.2
+     glucuronide neg 65     57      209               40.4                 18.2
+     glucuronide neg 80     57      209               50.9                 28.2
+     glucuronide neg 90     57      209               82.5                 67.9
+removed compound neg 40     91      208                5.5                  1.0
+removed compound neg 55     91      208               18.7                  7.2
+removed compound neg 65     91      208               44.0                 18.3
+removed compound neg 80     91      208               56.0                 27.9
+removed compound neg 90     91      208               94.5                 67.8
+
+=== ANALYSIS 2c: weight scenarios (recomputed from exported components)
+reproduction of the exported scores, glucuronide pos: 100.00% within 0.06 points (n=468)
+reproduction of the exported scores, glucuronide neg: 100.00% within 0.06 points (n=267)
+reproduction of the exported scores, PlusRise: 100.00% within 0.06 points (n=1348)
+            set                     scenario  labels_changed_pct   auc  wrong_flagged_80_pct  correct_flagged_80_pct  auc_change  sensitive
+glucuronide pos                      default                 0.0 0.666                  48.4                    20.8       0.000      False
+glucuronide pos        support_fraction +20%                 3.4 0.668                  47.4                    21.8       0.002      False
+glucuronide pos        support_fraction -20%                 2.4 0.665                  46.3                    20.2      -0.001      False
+glucuronide pos      cosine_consistency +20%                 3.9 0.665                  44.2                    20.2      -0.001      False
+glucuronide pos      cosine_consistency -20%                 5.2 0.669                  48.4                    22.9       0.003      False
+glucuronide pos              max_cosine +20%                 2.1 0.669                  47.4                    20.5       0.003      False
+glucuronide pos              max_cosine -20%                 3.0 0.663                  47.4                    21.8      -0.003      False
+glucuronide pos          tanimoto_score +20%                 1.9 0.666                  47.4                    21.6       0.000      False
+glucuronide pos          tanimoto_score -20%                 0.2 0.666                  48.4                    20.8       0.000      False
+glucuronide pos      shared_peaks_score +20%                 1.1 0.663                  47.4                    21.6      -0.003      False
+glucuronide pos      shared_peaks_score -20%                 1.1 0.669                  47.4                    20.2       0.003      False
+glucuronide pos library_diversity_score +20%                 1.3 0.665                  48.4                    22.1      -0.001      False
+glucuronide pos library_diversity_score -20%                 1.7 0.666                  46.3                    19.9       0.000      False
+glucuronide pos                equal weights                24.0 0.625                  62.1                    41.0      -0.041       True
+glucuronide neg                      default                 0.0 0.652                  50.9                    28.2       0.000      False
+glucuronide neg        support_fraction +20%                 1.5 0.654                  50.9                    28.2       0.002      False
+glucuronide neg        support_fraction -20%                 3.4 0.651                  50.9                    27.3      -0.001      False
+glucuronide neg      cosine_consistency +20%                 4.5 0.653                  50.9                    25.8       0.001      False
+glucuronide neg      cosine_consistency -20%                 3.4 0.652                  50.9                    30.1       0.000      False
+glucuronide neg              max_cosine +20%                 3.4 0.652                  50.9                    26.8       0.000      False
+glucuronide neg              max_cosine -20%                 1.5 0.653                  50.9                    29.2       0.001      False
+glucuronide neg          tanimoto_score +20%                 0.0 0.653                  50.9                    28.2       0.001      False
+glucuronide neg          tanimoto_score -20%                 0.8 0.653                  50.9                    28.2       0.001      False
+glucuronide neg      shared_peaks_score +20%                 1.9 0.651                  50.9                    28.7      -0.001      False
+glucuronide neg      shared_peaks_score -20%                 1.5 0.656                  50.9                    27.3       0.004      False
+glucuronide neg library_diversity_score +20%                 1.9 0.654                  50.9                    30.1       0.002      False
+glucuronide neg library_diversity_score -20%                 2.3 0.651                  50.9                    25.8      -0.001      False
+glucuronide neg                equal weights                35.3 0.648                  77.2                    58.4      -0.004       True
+       PlusRise                      default                 0.0   NaN                   NaN                     NaN         NaN      False
+       PlusRise        support_fraction +20%                 1.9   NaN                   NaN                     NaN         NaN      False
+       PlusRise        support_fraction -20%                 2.2   NaN                   NaN                     NaN         NaN      False
+       PlusRise      cosine_consistency +20%                 2.8   NaN                   NaN                     NaN         NaN      False
+       PlusRise      cosine_consistency -20%                 6.0   NaN                   NaN                     NaN         NaN      False
+       PlusRise              max_cosine +20%                 2.4   NaN                   NaN                     NaN         NaN      False
+       PlusRise              max_cosine -20%                 1.8   NaN                   NaN                     NaN         NaN      False
+       PlusRise          tanimoto_score +20%                 0.5   NaN                   NaN                     NaN         NaN      False
+       PlusRise          tanimoto_score -20%                 1.1   NaN                   NaN                     NaN         NaN      False
+       PlusRise      shared_peaks_score +20%                 1.9   NaN                   NaN                     NaN         NaN      False
+       PlusRise      shared_peaks_score -20%                 1.0   NaN                   NaN                     NaN         NaN      False
+       PlusRise library_diversity_score +20%                 1.9   NaN                   NaN                     NaN         NaN      False
+       PlusRise library_diversity_score -20%                 1.2   NaN                   NaN                     NaN         NaN      False
+       PlusRise                equal weights                31.3   NaN                   NaN                     NaN         NaN       True
+
+scenarios called sensitive: [{'set': 'glucuronide pos', 'scenario': 'equal weights', 'labels_changed_pct': 24.0, 'auc_change': -0.041}, {'set': 'glucuronide neg', 'scenario': 'equal weights', 'labels_changed_pct': 35.3, 'auc_change': -0.004}, {'set': 'PlusRise', 'scenario': 'equal weights', 'labels_changed_pct': 31.3, 'auc_change': nan}]

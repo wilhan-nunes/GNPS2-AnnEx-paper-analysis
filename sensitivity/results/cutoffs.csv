@@ -1,0 +1,25 @@
+dataset,cutoff,value,changed_pct,Consistent,Inconclusive,Inconsistent,Structure unknown
+standards,upper,70,9.2,147,35,3,0
+standards,upper,75,4.3,138,44,3,0
+standards,upper,78,3.8,137,45,3,0
+standards,upper,82,2.2,126,56,3,0
+standards,upper,85,10.3,111,71,3,0
+standards,upper,90,30.8,73,109,3,0
+standards,lower,45,0.5,130,53,2,0
+standards,lower,50,0.0,130,52,3,0
+standards,lower,53,0.0,130,52,3,0
+standards,lower,57,0.5,130,51,4,0
+standards,lower,60,2.7,130,47,8,0
+standards,lower,65,14.6,130,25,30,0
+plusrise,upper,70,15.1,758,198,340,52
+plusrise,upper,75,9.7,686,270,340,52
+plusrise,upper,78,3.9,607,349,340,52
+plusrise,upper,82,4.5,495,461,340,52
+plusrise,upper,85,12.5,387,569,340,52
+plusrise,upper,90,29.3,160,796,340,52
+plusrise,lower,45,17.3,555,634,107,52
+plusrise,lower,50,11.5,555,556,185,52
+plusrise,lower,53,4.2,555,457,284,52
+plusrise,lower,57,2.2,555,371,370,52
+plusrise,lower,60,6.0,555,320,421,52
+plusrise,lower,65,11.1,555,252,489,52

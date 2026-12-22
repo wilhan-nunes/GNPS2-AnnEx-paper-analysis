@@ -1,0 +1,141 @@
+scope	arm	method	wrong	wrong_flagged	correct	correct_flagged
+all variants	main	checker: not consistent	69	40	329	183
+all variants	main	checker: inconsistent only	69	18	329	44
+all variants	main	top cosine < 0.9	76	49	320	126
+all variants	main	cosine < 0.9 or peaks < 6	76	73	320	214
+all variants	main	top-two structure gap < 0.05	76	36	320	28
+all variants	lipid	checker: not consistent	1	1	29	29
+all variants	lipid	checker: inconsistent only	1	0	29	24
+all variants	lipid	top cosine < 0.9	2	0	28	9
+all variants	lipid	cosine < 0.9 or peaks < 6	2	2	28	14
+all variants	lipid	top-two structure gap < 0.05	2	2	28	5
+unchanged	main	checker: not consistent	5	1	39	14
+unchanged	main	checker: inconsistent only	5	1	39	1
+unchanged	main	top cosine < 0.9	6	3	38	5
+unchanged	main	cosine < 0.9 or peaks < 6	6	6	38	19
+unchanged	main	top-two structure gap < 0.05	6	4	38	3
+unchanged	lipid	checker: not consistent	0	0	5	5
+unchanged	lipid	checker: inconsistent only	0	0	5	4
+unchanged	lipid	top cosine < 0.9	0	0	5	1
+unchanged	lipid	cosine < 0.9 or peaks < 6	0	0	5	2
+unchanged	lipid	top-two structure gap < 0.05	0	0	5	1
+noise_50	main	checker: not consistent	4	3	33	13
+noise_50	main	checker: inconsistent only	4	1	33	3
+noise_50	main	top cosine < 0.9	5	5	32	23
+noise_50	main	cosine < 0.9 or peaks < 6	5	5	32	28
+noise_50	main	top-two structure gap < 0.05	5	2	32	2
+noise_50	lipid	checker: not consistent	0	0	0	0
+noise_50	lipid	checker: inconsistent only	0	0	0	0
+noise_50	lipid	top cosine < 0.9	0	0	0	0
+noise_50	lipid	cosine < 0.9 or peaks < 6	0	0	0	0
+noise_50	lipid	top-two structure gap < 0.05	0	0	0	0
+noise_200	main	checker: not consistent	3	2	18	8
+noise_200	main	checker: inconsistent only	3	1	18	2
+noise_200	main	top cosine < 0.9	3	3	18	16
+noise_200	main	cosine < 0.9 or peaks < 6	3	3	18	16
+noise_200	main	top-two structure gap < 0.05	3	1	18	1
+noise_200	lipid	checker: not consistent	0	0	0	0
+noise_200	lipid	checker: inconsistent only	0	0	0	0
+noise_200	lipid	top cosine < 0.9	0	0	0	0
+noise_200	lipid	cosine < 0.9 or peaks < 6	0	0	0	0
+noise_200	lipid	top-two structure gap < 0.05	0	0	0	0
+jitter_30	main	checker: not consistent	4	1	40	14
+jitter_30	main	checker: inconsistent only	4	1	40	1
+jitter_30	main	top cosine < 0.9	5	2	39	9
+jitter_30	main	cosine < 0.9 or peaks < 6	5	5	39	22
+jitter_30	main	top-two structure gap < 0.05	5	3	39	3
+jitter_30	lipid	checker: not consistent	0	0	5	5
+jitter_30	lipid	checker: inconsistent only	0	0	5	4
+jitter_30	lipid	top cosine < 0.9	0	0	5	2
+jitter_30	lipid	cosine < 0.9 or peaks < 6	0	0	5	3
+jitter_30	lipid	top-two structure gap < 0.05	0	0	5	1
+dropout_25	main	checker: not consistent	3	2	32	13
+dropout_25	main	checker: inconsistent only	3	2	32	5
+dropout_25	main	top cosine < 0.9	5	2	30	18
+dropout_25	main	cosine < 0.9 or peaks < 6	5	5	30	24
+dropout_25	main	top-two structure gap < 0.05	5	3	30	4
+dropout_25	lipid	checker: not consistent	0	0	3	3
+dropout_25	lipid	checker: inconsistent only	0	0	3	2
+dropout_25	lipid	top cosine < 0.9	1	0	2	1
+dropout_25	lipid	cosine < 0.9 or peaks < 6	1	1	2	1
+dropout_25	lipid	top-two structure gap < 0.05	1	1	2	0
+dropout_50	main	checker: not consistent	4	1	22	14
+dropout_50	main	checker: inconsistent only	4	1	22	6
+dropout_50	main	top cosine < 0.9	4	3	22	15
+dropout_50	main	cosine < 0.9 or peaks < 6	4	4	22	21
+dropout_50	main	top-two structure gap < 0.05	4	0	22	2
+dropout_50	lipid	checker: not consistent	0	0	1	1
+dropout_50	lipid	checker: inconsistent only	0	0	1	1
+dropout_50	lipid	top cosine < 0.9	0	0	1	1
+dropout_50	lipid	cosine < 0.9 or peaks < 6	0	0	1	1
+dropout_50	lipid	top-two structure gap < 0.05	0	0	1	0
+precursor_7ppm	main	checker: not consistent	5	5	39	37
+precursor_7ppm	main	checker: inconsistent only	5	1	39	8
+precursor_7ppm	main	top cosine < 0.9	6	3	38	5
+precursor_7ppm	main	cosine < 0.9 or peaks < 6	6	6	38	19
+precursor_7ppm	main	top-two structure gap < 0.05	6	4	38	3
+precursor_7ppm	lipid	checker: not consistent	0	0	5	5
+precursor_7ppm	lipid	checker: inconsistent only	0	0	5	4
+precursor_7ppm	lipid	top cosine < 0.9	0	0	5	1
+precursor_7ppm	lipid	cosine < 0.9 or peaks < 6	0	0	5	2
+precursor_7ppm	lipid	top-two structure gap < 0.05	0	0	5	1
+precursor_20ppm	main	checker: not consistent	5	5	39	39
+precursor_20ppm	main	checker: inconsistent only	5	1	39	9
+precursor_20ppm	main	top cosine < 0.9	6	3	38	5
+precursor_20ppm	main	cosine < 0.9 or peaks < 6	6	6	38	19
+precursor_20ppm	main	top-two structure gap < 0.05	6	4	38	3
+precursor_20ppm	lipid	checker: not consistent	0	0	5	5
+precursor_20ppm	lipid	checker: inconsistent only	0	0	5	5
+precursor_20ppm	lipid	top cosine < 0.9	0	0	5	2
+precursor_20ppm	lipid	cosine < 0.9 or peaks < 6	0	0	5	3
+precursor_20ppm	lipid	top-two structure gap < 0.05	0	0	5	1
+fragment_0.01Da	main	checker: not consistent	5	1	40	15
+fragment_0.01Da	main	checker: inconsistent only	5	1	40	2
+fragment_0.01Da	main	top cosine < 0.9	6	3	39	6
+fragment_0.01Da	main	cosine < 0.9 or peaks < 6	6	6	39	20
+fragment_0.01Da	main	top-two structure gap < 0.05	6	4	39	3
+fragment_0.01Da	lipid	checker: not consistent	0	0	5	5
+fragment_0.01Da	lipid	checker: inconsistent only	0	0	5	4
+fragment_0.01Da	lipid	top cosine < 0.9	0	0	5	1
+fragment_0.01Da	lipid	cosine < 0.9 or peaks < 6	0	0	5	2
+fragment_0.01Da	lipid	top-two structure gap < 0.05	0	0	5	1
+chimera_75_25	main	checker: not consistent	4	3	21	11
+chimera_75_25	main	checker: inconsistent only	4	2	21	4
+chimera_75_25	main	top cosine < 0.9	5	4	20	18
+chimera_75_25	main	cosine < 0.9 or peaks < 6	5	4	20	20
+chimera_75_25	main	top-two structure gap < 0.05	5	3	20	2
+chimera_75_25	lipid	checker: not consistent	0	0	0	0
+chimera_75_25	lipid	checker: inconsistent only	0	0	0	0
+chimera_75_25	lipid	top cosine < 0.9	0	0	0	0
+chimera_75_25	lipid	cosine < 0.9 or peaks < 6	0	0	0	0
+chimera_75_25	lipid	top-two structure gap < 0.05	0	0	0	0
+chimera_50_50	main	checker: not consistent	6	3	6	5
+chimera_50_50	main	checker: inconsistent only	6	2	6	3
+chimera_50_50	main	top cosine < 0.9	6	5	6	6
+chimera_50_50	main	cosine < 0.9 or peaks < 6	6	5	6	6
+chimera_50_50	main	top-two structure gap < 0.05	6	1	6	2
+chimera_50_50	lipid	checker: not consistent	0	0	0	0
+chimera_50_50	lipid	checker: inconsistent only	0	0	0	0
+chimera_50_50	lipid	top cosine < 0.9	0	0	0	0
+chimera_50_50	lipid	cosine < 0.9 or peaks < 6	0	0	0	0
+chimera_50_50	lipid	top-two structure gap < 0.05	0	0	0	0
+decoy	main	checker: not consistent	1	0	0	0
+decoy	main	checker: inconsistent only	1	0	0	0
+decoy	main	top cosine < 0.9	1	1	0	0
+decoy	main	cosine < 0.9 or peaks < 6	1	1	0	0
+decoy	main	top-two structure gap < 0.05	1	0	0	0
+decoy	lipid	checker: not consistent	0	0	0	0
+decoy	lipid	checker: inconsistent only	0	0	0	0
+decoy	lipid	top cosine < 0.9	0	0	0	0
+decoy	lipid	cosine < 0.9 or peaks < 6	0	0	0	0
+decoy	lipid	top-two structure gap < 0.05	0	0	0	0
+correct_removed	main	checker: not consistent	20	13	0	0
+correct_removed	main	checker: inconsistent only	20	4	0	0
+correct_removed	main	top cosine < 0.9	18	12	0	0
+correct_removed	main	cosine < 0.9 or peaks < 6	18	17	0	0
+correct_removed	main	top-two structure gap < 0.05	18	7	0	0
+correct_removed	lipid	checker: not consistent	1	1	0	0
+correct_removed	lipid	checker: inconsistent only	1	0	0	0
+correct_removed	lipid	top cosine < 0.9	1	0	0	0
+correct_removed	lipid	cosine < 0.9 or peaks < 6	1	1	0	0
+correct_removed	lipid	top-two structure gap < 0.05	1	1	0	0

@@ -1,0 +1,2 @@
+candidate lipid queries: 45
+with at least one hit (cosine >= 0.7, >= 3 peaks): 36

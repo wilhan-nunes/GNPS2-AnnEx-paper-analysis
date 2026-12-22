@@ -1,0 +1,579 @@
+scan	support_group	score	label	tanimoto	source	variant
+1500	POSISO|C15H16O9|C14H9O3|[*][CH2][OH]|[*][OH]|[*][OH]|[*][OH]|[*][OH]|[*][OH]	94.0	Consistent evidence	0.9167	single_structure	unchanged
+700	POSISO|C16H18O9|C15H12O|[*][C](=[O])[OH]|[*][OH]|[*][OH]|[*][OH]|[*][OH]|[*][OH]|[*][OH]	92.8	Consistent evidence	0.9167	single_structure	unchanged
+600	WHUUTDBJXJRKMK	92.7	Consistent evidence	0.9167	single_structure	unchanged
+2600	POSISO|C10H12N2O|C9H9N2|[*][CH3]|[*][OH]	92.3	Consistent evidence	0.9167	single_structure	unchanged
+100	POSISO|C27H30O16|C26H17O5|[*][CH3]|[*][OH]|[*][OH]|[*][OH]|[*][OH]|[*][OH]|[*][OH]|[*][OH]|[*][OH]|[*][OH]|[*][OH]|[*][OH]	91.9	Consistent evidence	0.9167	single_structure	unchanged
+1700	POSISO|C20H21FN2O|C14H9O|[*][CH2][CH2][CH2][N]([CH3])[CH3]|[*][C]#[N]|[*][F]	91.6	Consistent evidence	0.9167	single_structure	unchanged
+1400	POSISO|C10H15N5O3|C5H2N4|[*][CH2][CH2][CH]([CH2][OH])[CH2][OH]|[*][NH2]|[*][OH]	91.2	Consistent evidence	0.9167	single_structure	unchanged
+3900	POSISO|C17H20N4O6|C10H3N4|[*][CH2][CH]([OH])[CH]([OH])[CH]([OH])[CH2][OH]|[*][CH3]|[*][CH3]|[*][OH]|[*][OH]	91.2	Consistent evidence	0.9167	single_structure	unchanged
+4700	POSISO|C19H20FNO3|C19H20NO3|[*][F]	91.2	Consistent evidence	0.9167	single_structure	unchanged
+200	POSISO|C23H28ClN3O5S|C22H25N3S|[*][Cl]|[*][OH]|[*][OH]|[*][OH]|[*][OH]|[*][O][CH3]	91.1	Consistent evidence	0.9167	single_structure	unchanged
+2100	POSISO|C20H23N|C15H12|[*][CH2][CH2][CH2][N]([CH3])[CH3]	90.9	Consistent evidence	0.9167	single_structure	unchanged
+800	POSISO|C8H15N7O2S3|C3HNS|[*][CH2][S][CH2][CH2][C]([NH2])=[N][S]([NH2])(=[O])=[O]|[*][N]=[C]([NH2])[NH2]	90.5	Consistent evidence	0.9	single_structure	unchanged
+3400	POSISO|C16H12O4|C15H8O|[*][OH]|[*][OH]|[*][O][CH3]	90.0	Consistent evidence	0.9167	single_structure	unchanged
+3600	POSISO|C14H13N3O4S2|C12H6N3S2|[*][CH3]|[*][CH3]|[*][OH]|[*][OH]|[*][OH]|[*][OH]	89.6	Consistent evidence	0.9167	single_structure	unchanged
+1900	QUOGESRFPZDMMT	89.1	Consistent evidence	0.9167	single_structure	unchanged
+4000	POSISO|C33H40N2O9|C26H22N2O|[*][C](=[O])[O][CH3]|[*][OH]|[*][O][CH3]|[*][O][CH3]|[*][O][CH3]|[*][O][CH3]|[*][O][CH3]	89.1	Consistent evidence	0.9167	single_structure	unchanged
+1300	POSISO|C11H13N3O3S|C9H5N2OS|[*][CH3]|[*][CH3]|[*][NH2]|[*][OH]|[*][OH]	88.9	Consistent evidence	0.9167	single_structure	unchanged
+2400	POSISO|C14H16N2O2|C10H8N2|[*][CH3]|[*][C](=[O])[O][CH2][CH3]	88.9	Consistent evidence	0.9167	single_structure	unchanged
+4400	POSISO|C22H29FO5|C17H15|[*][CH3]|[*][CH3]|[*][CH3]|[*][C](=[O])[CH2][OH]|[*][F]|[*][OH]|[*][OH]|[*][OH]	88.9	Consistent evidence	0.9	single_structure	unchanged
+2900	POSISO|C18H16O3|C15H9O|[*][OH]|[*][O][CH]([CH3])[CH3]	88.8	Consistent evidence	0.9167	single_structure	unchanged
+2200	POSISO|C11H16N2O2|C8H8N2O|[*][CH2][CH3]|[*][CH3]|[*][OH]	87.6	Consistent evidence	0.9167	single_structure	unchanged
+4200	POSISO|C19H22N2O|C17H18N2|[*][CH]=[CH2]|[*][OH]	87.6	Consistent evidence	0.9167	single_structure	unchanged
+4600	POSISO|C26H45NO6S|C17H23|[*][CH3]|[*][CH3]|[*][CH]([CH3])[CH2][CH2][C](=[O])[NH][CH2][CH2][S](=[O])(=[O])[OH]|[*][OH]|[*][OH]	86.7	Consistent evidence	0.9167	single_structure	unchanged
+4300	POSISO|C9H7NO2|C8H6N|[*][C](=[O])[OH]	86.1	Consistent evidence	0.9	tanimoto_wcrs	unchanged
+2000	POSISO|C9H10O4|C6H3|[*][C](=[O])[OH]|[*][O][CH3]|[*][O][CH3]	84.6	Consistent evidence	0.8889	single_structure	unchanged
+3300	POSISO|C15H22O|C10H11|[*][CH3]|[*][CH3]|[*][C](=[CH2])[CH3]|[*][OH]	84.2	Consistent evidence	0.9167	single_structure	unchanged
+3100	PYGXAGIECVVIOZ	82.0	Consistent evidence	0.8333	single_structure	unchanged
+4900	POSISO|C6H7NO|C6H4|[*][NH2]|[*][OH]	81.7	Consistent evidence	0.9042	tanimoto_wcrs	unchanged
+3200	POSISO|C25H22O10|C23H12O3|[*][CH2][OH]|[*][OH]|[*][OH]|[*][OH]|[*][OH]|[*][OH]|[*][O][CH3]	80.7	Consistent evidence	0.875	tanimoto_wcrs	unchanged
+4500	NUCLJNSWZCHRKL	79.6	Inconclusive	0.8333	single_structure	unchanged
+3700	SNEIUMQYRCDYCH	79.2	Inconclusive	0.8	tanimoto_wcrs	unchanged
+3500	POSISO|C19H30O5|C6H2|[*][C](=[O])[O][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH3]|[*][OH]|[*][OH]|[*][OH]	78.3	Inconclusive	0.8	single_structure	unchanged
+300	POSISO|C19H12O6|C19H10O2|[*][OH]|[*][OH]|[*][OH]|[*][OH]	78.2	Inconclusive	0.75	single_structure	unchanged
+2500	POSISO|C11H14N2O4|C6H4|[*][CH2][CH]([NH][C](=[O])[CH2][NH2])[C](=[O])[OH]|[*][OH]	76.1	Inconclusive	0.75	single_structure	unchanged
+1800	POSISO|C10H12O4|C6H3|[*][CH2][C](=[O])[OH]|[*][O][CH3]|[*][O][CH3]	76.0	Inconclusive	0.75	single_structure	unchanged
+4800	POSISO|C8H10O3|C6H3|[*][OH]|[*][O][CH3]|[*][O][CH3]	75.2	Inconclusive	0.75	single_structure	unchanged
+5000	POSISO|C6H6O4|C4H2O|[*][CH2][OH]|[*][C](=[O])[OH]	74.0	Inconclusive	0.7973	tanimoto_wcrs	unchanged
+1000	POSISO|C11H9NO2|C8H6N|[*][CH]=[CH][C](=[O])[OH]	71.0	Inconclusive	0.5952	tanimoto_wcrs	unchanged
+2700	POSISO|C15H10O2|C15H10O|[*][OH]	70.2	Inconclusive	0.6076	tanimoto_wcrs	unchanged
+1100	POSISO|C5H9NO2|C4H8N|[*][C](=[O])[OH]	63.7	Inconclusive	0.9167	single_structure	unchanged
+6100	DRIVXEVMDWCWLI	60.8	Inconclusive	0.4	tanimoto_wcrs	unchanged
+3800	POSISO|C4H4N2O2|C4H4N2|[*][OH]|[*][OH]	59.5	Inconclusive	0.8333	single_structure	unchanged
+2800	POSISO|C8H9NO2|C6H4|[*][NH][C]([CH3])=[O]|[*][OH]	55.3	Inconclusive	0.8176	tanimoto_wcrs	unchanged
+400	POSISO|C9H12N2O6|C8H7N2O|[*][CH2][OH]|[*][OH]|[*][OH]|[*][OH]|[*][OH]	54.0	Inconsistent evidence	0.776	tanimoto_wcrs	unchanged
+2300	POSISO|C10H8N2|C8H6N|[*][CH2][C]#[N]	44.9	Inconsistent evidence	0.5294	tanimoto_wcrs	unchanged
+6800	SLKDGVPOSSLUAI	39.5	Inconsistent evidence	0.3	tanimoto_wcrs	unchanged
+6700	RFVFQQWKPSOBED	39.0	Inconsistent evidence	0.6	tanimoto_wcrs	unchanged
+6300	PSVRFUPOQYJOOZ	29.0	Inconsistent evidence	0.1	tanimoto_wcrs	unchanged
+5400	CZOSTDZGCCEZTJ	28.2	Inconsistent evidence	0.1111	tanimoto_wcrs	unchanged
+1600	UNKNOWN_STRUCTURE_110	23.5	Inconsistent evidence	0.25	tanimoto_wcrs	unchanged
+5900	UNKNOWN_STRUCTURE_446	18.1	Structure unknown	0.3333	structure_agreement_fallback	unchanged
+5200	UNKNOWN_STRUCTURE_378	14.3	Structure unknown	0.1	structure_agreement_fallback	unchanged
+5300	UNKNOWN_STRUCTURE_388	14.3	Structure unknown	0.1	structure_agreement_fallback	unchanged
+6900	UNKNOWN_STRUCTURE_537	14.3	Structure unknown	0.1	structure_agreement_fallback	unchanged
+6000	UNKNOWN_STRUCTURE_449	14.2	Structure unknown	0.1	structure_agreement_fallback	unchanged
+6400	UNKNOWN_STRUCTURE_489	14.2	Structure unknown	0.1	structure_agreement_fallback	unchanged
+6600	UNKNOWN_STRUCTURE_507	14.2	Structure unknown	0.1	structure_agreement_fallback	unchanged
+7000	UNKNOWN_STRUCTURE_547	14.2	Structure unknown	0.1	structure_agreement_fallback	unchanged
+5600	UNKNOWN_STRUCTURE_416	14.1	Structure unknown	0.1	structure_agreement_fallback	unchanged
+5800	UNKNOWN_STRUCTURE_436	13.9	Structure unknown	0.1	structure_agreement_fallback	unchanged
+6200	UNKNOWN_STRUCTURE_469	13.9	Structure unknown	0.1	structure_agreement_fallback	unchanged
+5500	UNKNOWN_STRUCTURE_407	13.2	Structure unknown	0.1111	structure_agreement_fallback	unchanged
+5100	UNKNOWN_STRUCTURE_368	12.9	Structure unknown	0.1	structure_agreement_fallback	unchanged
+6500	UNKNOWN_STRUCTURE_499	12.6	Structure unknown	0.125	structure_agreement_fallback	unchanged
+5700	UNKNOWN_STRUCTURE_426	12.5	Structure unknown	0.1	structure_agreement_fallback	unchanged
+3901	POSISO|C17H20N4O6|C10H3N4|[*][CH2][CH]([OH])[CH]([OH])[CH]([OH])[CH2][OH]|[*][CH3]|[*][CH3]|[*][OH]|[*][OH]	89.7	Consistent evidence	0.9167	single_structure	noise_50
+2101	POSISO|C20H23N|C15H12|[*][CH2][CH2][CH2][N]([CH3])[CH3]	89.6	Consistent evidence	0.9167	single_structure	noise_50
+701	POSISO|C16H18O9|C15H12O|[*][C](=[O])[OH]|[*][OH]|[*][OH]|[*][OH]|[*][OH]|[*][OH]|[*][OH]	89.0	Consistent evidence	0.9167	single_structure	noise_50
+601	WHUUTDBJXJRKMK	88.7	Consistent evidence	0.9167	single_structure	noise_50
+101	POSISO|C27H30O16|C26H17O5|[*][CH3]|[*][OH]|[*][OH]|[*][OH]|[*][OH]|[*][OH]|[*][OH]|[*][OH]|[*][OH]|[*][OH]|[*][OH]|[*][OH]	88.4	Consistent evidence	0.9167	single_structure	noise_50
+1501	POSISO|C15H16O9|C14H9O3|[*][CH2][OH]|[*][OH]|[*][OH]|[*][OH]|[*][OH]|[*][OH]	88.0	Consistent evidence	0.9	single_structure	noise_50
+1901	QUOGESRFPZDMMT	87.7	Consistent evidence	0.9167	single_structure	noise_50
+2401	POSISO|C14H16N2O2|C10H8N2|[*][CH3]|[*][C](=[O])[O][CH2][CH3]	87.6	Consistent evidence	0.9167	single_structure	noise_50
+3601	POSISO|C14H13N3O4S2|C12H6N3S2|[*][CH3]|[*][CH3]|[*][OH]|[*][OH]|[*][OH]|[*][OH]	87.5	Consistent evidence	0.9167	single_structure	noise_50
+1401	POSISO|C10H15N5O3|C5H2N4|[*][CH2][CH2][CH]([CH2][OH])[CH2][OH]|[*][NH2]|[*][OH]	87.1	Consistent evidence	0.9167	single_structure	noise_50
+3401	POSISO|C16H12O4|C15H8O|[*][OH]|[*][OH]|[*][O][CH3]	86.9	Consistent evidence	0.9167	single_structure	noise_50
+2901	POSISO|C18H16O3|C15H9O|[*][OH]|[*][O][CH]([CH3])[CH3]	86.5	Consistent evidence	0.9167	single_structure	noise_50
+2201	POSISO|C11H16N2O2|C8H8N2O|[*][CH2][CH3]|[*][CH3]|[*][OH]	85.9	Consistent evidence	0.9167	single_structure	noise_50
+4001	POSISO|C33H40N2O9|C26H22N2O|[*][C](=[O])[O][CH3]|[*][OH]|[*][O][CH3]|[*][O][CH3]|[*][O][CH3]|[*][O][CH3]|[*][O][CH3]	85.8	Consistent evidence	0.9167	single_structure	noise_50
+2601	POSISO|C10H12N2O|C9H9N2|[*][CH3]|[*][OH]	85.6	Consistent evidence	0.9167	single_structure	noise_50
+4301	POSISO|C9H7NO2|C8H6N|[*][C](=[O])[OH]	85.3	Consistent evidence	0.9	tanimoto_wcrs	noise_50
+201	POSISO|C23H28ClN3O5S|C22H25N3S|[*][Cl]|[*][OH]|[*][OH]|[*][OH]|[*][OH]|[*][O][CH3]	85.0	Consistent evidence	0.8889	single_structure	noise_50
+3301	POSISO|C15H22O|C10H11|[*][CH3]|[*][CH3]|[*][C](=[CH2])[CH3]|[*][OH]	83.8	Consistent evidence	0.9167	single_structure	noise_50
+801	POSISO|C8H15N7O2S3|C3HNS|[*][CH2][S][CH2][CH2][C](=[NH])[NH][S]([NH2])(=[O])=[O]|[*][NH][C](=[NH])[NH2]	81.3	Consistent evidence	0.8571	single_structure	noise_50
+3101	PYGXAGIECVVIOZ	81.3	Consistent evidence	0.8333	single_structure	noise_50
+1701	POSISO|C20H21FN2O|C14H9O|[*][CH2][CH2][CH2][N]([CH3])[CH3]|[*][C]#[N]|[*][F]	80.9	Consistent evidence	0.875	single_structure	noise_50
+4201	POSISO|C19H22N2O|C17H18N2|[*][CH]=[CH2]|[*][OH]	79.4	Inconclusive	0.8571	single_structure	noise_50
+2001	POSISO|C9H10O4|C6H3|[*][C](=[O])[OH]|[*][O][CH3]|[*][O][CH3]	78.2	Inconclusive	0.8	single_structure	noise_50
+5001	POSISO|C6H6O4|C4H2O|[*][CH2][OH]|[*][C](=[O])[OH]	77.3	Inconclusive	0.8	single_structure	noise_50
+3501	POSISO|C19H30O5|C6H2|[*][C](=[O])[O][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH3]|[*][OH]|[*][OH]|[*][OH]	77.2	Inconclusive	0.8	single_structure	noise_50
+4501	NUCLJNSWZCHRKL	77.2	Inconclusive	0.8	single_structure	noise_50
+3701	SNEIUMQYRCDYCH	76.9	Inconclusive	0.8	tanimoto_wcrs	noise_50
+3201	POSISO|C25H22O10|C23H12O3|[*][CH2][OH]|[*][OH]|[*][OH]|[*][OH]|[*][OH]|[*][OH]|[*][O][CH3]	76.8	Inconclusive	0.8	single_structure	noise_50
+2501	POSISO|C11H14N2O4|C6H4|[*][CH2][CH]([NH][C](=[O])[CH2][NH2])[C](=[O])[OH]|[*][OH]	74.7	Inconclusive	0.75	single_structure	noise_50
+4801	POSISO|C8H10O3|C6H3|[*][OH]|[*][O][CH3]|[*][O][CH3]	73.1	Inconclusive	0.75	single_structure	noise_50
+2701	POSISO|C15H10O2|C15H10O|[*][OH]	72.5	Inconclusive	0.7243	tanimoto_wcrs	noise_50
+1101	POSISO|C5H9NO2|C4H8N|[*][C](=[O])[OH]	62.6	Inconclusive	0.9167	single_structure	noise_50
+1001	POSISO|C11H9NO2|C9H5N|[*][CH3]|[*][C](=[O])[OH]	59.5	Inconclusive	0.5168	tanimoto_wcrs	noise_50
+2801	POSISO|C8H9NO2|C6H4|[*][NH][C]([CH3])=[O]|[*][OH]	53.9	Inconsistent evidence	0.8176	tanimoto_wcrs	noise_50
+2301	POSISO|C10H8N2|C8H6N|[*][CH2][C]#[N]	50.7	Inconsistent evidence	0.75	tanimoto_wcrs	noise_50
+4901	POSISO|C6H7NO|C6H4|[*][NH2]|[*][OH]	49.0	Inconsistent evidence	0.6667	single_structure	noise_50
+3801	POSISO|C4H4N2O2|C4H4N2|[*][OH]|[*][OH]	34.6	Inconsistent evidence	0.6667	single_structure	noise_50
+1601	UNKNOWN_STRUCTURE_79	22.3	Inconsistent evidence	0.25	tanimoto_wcrs	noise_50
+401	UNKNOWN_STRUCTURE_17	19.4	Structure unknown	1.0	structure_agreement_fallback	noise_50
+1503	POSISO|C15H16O9|C14H9O3|[*][CH2][OH]|[*][OH]|[*][OH]|[*][OH]|[*][OH]|[*][OH]	93.8	Consistent evidence	0.9167	single_structure	jitter_30
+703	POSISO|C16H18O9|C15H12O|[*][C](=[O])[OH]|[*][OH]|[*][OH]|[*][OH]|[*][OH]|[*][OH]|[*][OH]	93.7	Consistent evidence	0.9167	single_structure	jitter_30
+603	WHUUTDBJXJRKMK	92.7	Consistent evidence	0.9167	single_structure	jitter_30
+2603	POSISO|C10H12N2O|C9H9N2|[*][CH3]|[*][OH]	92.3	Consistent evidence	0.9167	single_structure	jitter_30
+4703	POSISO|C19H20FNO3|C19H20NO3|[*][F]	91.9	Consistent evidence	0.9167	single_structure	jitter_30
+1703	POSISO|C20H21FN2O|C14H9O|[*][CH2][CH2][CH2][N]([CH3])[CH3]|[*][C]#[N]|[*][F]	91.5	Consistent evidence	0.9167	single_structure	jitter_30
+1403	POSISO|C10H15N5O3|C5H2N4|[*][CH2][CH2][CH]([CH2][OH])[CH2][OH]|[*][NH2]|[*][OH]	91.3	Consistent evidence	0.9167	single_structure	jitter_30
+103	POSISO|C27H30O16|C26H17O5|[*][CH3]|[*][OH]|[*][OH]|[*][OH]|[*][OH]|[*][OH]|[*][OH]|[*][OH]|[*][OH]|[*][OH]|[*][OH]|[*][OH]	91.1	Consistent evidence	0.9167	single_structure	jitter_30
+2103	POSISO|C20H23N|C15H12|[*][CH2][CH2][CH2][N]([CH3])[CH3]	91.1	Consistent evidence	0.9167	single_structure	jitter_30
+203	POSISO|C23H28ClN3O5S|C22H25N3S|[*][Cl]|[*][OH]|[*][OH]|[*][OH]|[*][OH]|[*][O][CH3]	91.0	Consistent evidence	0.9167	single_structure	jitter_30
+3903	POSISO|C17H20N4O6|C10H3N4|[*][CH2][CH]([OH])[CH]([OH])[CH]([OH])[CH2][OH]|[*][CH3]|[*][CH3]|[*][OH]|[*][OH]	90.8	Consistent evidence	0.9167	single_structure	jitter_30
+3603	POSISO|C14H13N3O4S2|C12H6N3S2|[*][CH3]|[*][CH3]|[*][OH]|[*][OH]|[*][OH]|[*][OH]	90.5	Consistent evidence	0.9167	single_structure	jitter_30
+803	POSISO|C8H15N7O2S3|C3HNS|[*][CH2][S][CH2][CH2][C]([NH2])=[N][S]([NH2])(=[O])=[O]|[*][N]=[C]([NH2])[NH2]	90.4	Consistent evidence	0.9	single_structure	jitter_30
+3403	POSISO|C16H12O4|C15H8O|[*][OH]|[*][OH]|[*][O][CH3]	89.5	Consistent evidence	0.9167	single_structure	jitter_30
+1903	QUOGESRFPZDMMT	89.3	Consistent evidence	0.9167	single_structure	jitter_30
+1303	POSISO|C11H13N3O3S|C9H5N2OS|[*][CH3]|[*][CH3]|[*][NH2]|[*][OH]|[*][OH]	89.1	Consistent evidence	0.9167	single_structure	jitter_30
+2403	POSISO|C14H16N2O2|C10H8N2|[*][CH3]|[*][C](=[O])[O][CH2][CH3]	89.0	Consistent evidence	0.9167	single_structure	jitter_30
+4003	POSISO|C33H40N2O9|C26H22N2O|[*][C](=[O])[O][CH3]|[*][OH]|[*][O][CH3]|[*][O][CH3]|[*][O][CH3]|[*][O][CH3]|[*][O][CH3]	88.8	Consistent evidence	0.9167	single_structure	jitter_30
+2903	POSISO|C18H16O3|C15H9O|[*][OH]|[*][O][CH]([CH3])[CH3]	88.5	Consistent evidence	0.9167	single_structure	jitter_30
+4203	POSISO|C19H22N2O|C17H18N2|[*][CH]=[CH2]|[*][OH]	88.2	Consistent evidence	0.9167	single_structure	jitter_30
+4403	POSISO|C22H29FO5|C17H15|[*][CH3]|[*][CH3]|[*][CH3]|[*][C](=[O])[CH2][OH]|[*][F]|[*][OH]|[*][OH]|[*][OH]	88.0	Consistent evidence	0.9091	single_structure	jitter_30
+2203	POSISO|C11H16N2O2|C8H8N2O|[*][CH2][CH3]|[*][CH3]|[*][OH]	87.4	Consistent evidence	0.9167	single_structure	jitter_30
+4303	POSISO|C9H7NO2|C8H6N|[*][C](=[O])[OH]	86.7	Consistent evidence	0.9	tanimoto_wcrs	jitter_30
+4603	POSISO|C26H45NO6S|C17H23|[*][CH3]|[*][CH3]|[*][CH]([CH3])[CH2][CH2][C](=[O])[NH][CH2][CH2][S](=[O])(=[O])[OH]|[*][OH]|[*][OH]	86.3	Consistent evidence	0.9167	single_structure	jitter_30
+2003	POSISO|C9H10O4|C6H3|[*][C](=[O])[OH]|[*][O][CH3]|[*][O][CH3]	84.9	Consistent evidence	0.8889	single_structure	jitter_30
+4903	POSISO|C6H7NO|C6H4|[*][NH2]|[*][OH]	81.8	Consistent evidence	0.9042	tanimoto_wcrs	jitter_30
+3103	PYGXAGIECVVIOZ	81.2	Consistent evidence	0.8333	single_structure	jitter_30
+3203	POSISO|C25H22O10|C23H12O3|[*][CH2][OH]|[*][OH]|[*][OH]|[*][OH]|[*][OH]|[*][OH]|[*][O][CH3]	80.6	Consistent evidence	0.875	tanimoto_wcrs	jitter_30
+4503	NUCLJNSWZCHRKL	80.1	Consistent evidence	0.8333	single_structure	jitter_30
+5003	POSISO|C6H6O4|C4H2O|[*][CH2][OH]|[*][C](=[O])[OH]	79.2	Inconclusive	0.8	single_structure	jitter_30
+3703	SNEIUMQYRCDYCH	78.9	Inconclusive	0.8	tanimoto_wcrs	jitter_30
+3503	POSISO|C19H30O5|C6H2|[*][C](=[O])[O][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH3]|[*][OH]|[*][OH]|[*][OH]	78.7	Inconclusive	0.8	single_structure	jitter_30
+303	POSISO|C19H12O6|C19H10O2|[*][OH]|[*][OH]|[*][OH]|[*][OH]	77.4	Inconclusive	0.75	single_structure	jitter_30
+2503	POSISO|C11H14N2O4|C6H4|[*][CH2][CH]([NH][C](=[O])[CH2][NH2])[C](=[O])[OH]|[*][OH]	76.4	Inconclusive	0.75	single_structure	jitter_30
+2703	POSISO|C15H10O2|C15H10O|[*][OH]	76.2	Inconclusive	0.7243	tanimoto_wcrs	jitter_30
+1803	POSISO|C10H12O4|C6H3|[*][CH2][C](=[O])[OH]|[*][O][CH3]|[*][O][CH3]	75.8	Inconclusive	0.75	single_structure	jitter_30
+4803	POSISO|C8H10O3|C6H3|[*][OH]|[*][O][CH3]|[*][O][CH3]	75.2	Inconclusive	0.75	single_structure	jitter_30
+1003	POSISO|C11H9NO2|C8H6N|[*][CH]=[CH][C](=[O])[OH]	70.9	Inconclusive	0.5952	tanimoto_wcrs	jitter_30
+1103	POSISO|C5H9NO2|C4H8N|[*][C](=[O])[OH]	63.8	Inconclusive	0.9167	single_structure	jitter_30
+6103	DRIVXEVMDWCWLI	60.5	Inconclusive	0.4	tanimoto_wcrs	jitter_30
+3803	POSISO|C4H4N2O2|C4H4N2|[*][OH]|[*][OH]	59.8	Inconclusive	0.8333	single_structure	jitter_30
+3303	POSISO|C15H22O|C10H11|[*][CH3]|[*][CH3]|[*][C](=[CH2])[CH3]|[*][OH]	59.5	Inconclusive	0.9167	single_structure	jitter_30
+2803	POSISO|C8H9NO2|C6H4|[*][NH][C]([CH3])=[O]|[*][OH]	55.2	Inconclusive	0.8176	tanimoto_wcrs	jitter_30
+403	POSISO|C9H12N2O6|C8H7N2O|[*][CH2][OH]|[*][OH]|[*][OH]|[*][OH]|[*][OH]	54.0	Inconsistent evidence	0.776	tanimoto_wcrs	jitter_30
+2303	POSISO|C10H8N2|C8H6N|[*][CH2][C]#[N]	44.9	Inconsistent evidence	0.5294	tanimoto_wcrs	jitter_30
+6803	SLKDGVPOSSLUAI	39.4	Inconsistent evidence	0.3	tanimoto_wcrs	jitter_30
+6703	RFVFQQWKPSOBED	38.3	Inconsistent evidence	0.6	tanimoto_wcrs	jitter_30
+6303	PSVRFUPOQYJOOZ	29.0	Inconsistent evidence	0.1	tanimoto_wcrs	jitter_30
+5403	CZOSTDZGCCEZTJ	28.1	Inconsistent evidence	0.1111	tanimoto_wcrs	jitter_30
+1603	UNKNOWN_STRUCTURE_110	23.3	Inconsistent evidence	0.25	tanimoto_wcrs	jitter_30
+5903	UNKNOWN_STRUCTURE_446	18.2	Structure unknown	0.3333	structure_agreement_fallback	jitter_30
+5203	UNKNOWN_STRUCTURE_378	14.3	Structure unknown	0.1	structure_agreement_fallback	jitter_30
+5303	UNKNOWN_STRUCTURE_388	14.3	Structure unknown	0.1	structure_agreement_fallback	jitter_30
+6003	UNKNOWN_STRUCTURE_449	14.3	Structure unknown	0.1	structure_agreement_fallback	jitter_30
+6903	UNKNOWN_STRUCTURE_539	14.3	Structure unknown	0.1	structure_agreement_fallback	jitter_30
+6403	UNKNOWN_STRUCTURE_489	14.2	Structure unknown	0.1	structure_agreement_fallback	jitter_30
+6603	UNKNOWN_STRUCTURE_509	14.2	Structure unknown	0.1	structure_agreement_fallback	jitter_30
+7003	UNKNOWN_STRUCTURE_549	14.2	Structure unknown	0.1	structure_agreement_fallback	jitter_30
+5603	UNKNOWN_STRUCTURE_416	14.1	Structure unknown	0.1	structure_agreement_fallback	jitter_30
+5803	UNKNOWN_STRUCTURE_436	14.0	Structure unknown	0.1	structure_agreement_fallback	jitter_30
+6203	UNKNOWN_STRUCTURE_469	13.9	Structure unknown	0.1	structure_agreement_fallback	jitter_30
+5503	UNKNOWN_STRUCTURE_407	13.4	Structure unknown	0.1111	structure_agreement_fallback	jitter_30
+5703	UNKNOWN_STRUCTURE_426	13.2	Structure unknown	0.1	structure_agreement_fallback	jitter_30
+5103	UNKNOWN_STRUCTURE_368	12.4	Structure unknown	0.1	structure_agreement_fallback	jitter_30
+6503	UNKNOWN_STRUCTURE_499	10.9	Structure unknown	0.1	structure_agreement_fallback	jitter_30
+604	WHUUTDBJXJRKMK	92.8	Consistent evidence	0.9167	single_structure	dropout_25
+1704	POSISO|C20H21FN2O|C14H9O|[*][CH2][CH2][CH2][N]([CH3])[CH3]|[*][C]#[N]|[*][F]	91.5	Consistent evidence	0.9167	single_structure	dropout_25
+104	POSISO|C27H30O16|C26H17O5|[*][CH3]|[*][OH]|[*][OH]|[*][OH]|[*][OH]|[*][OH]|[*][OH]|[*][OH]|[*][OH]|[*][OH]|[*][OH]|[*][OH]	91.5	Consistent evidence	0.975	tanimoto_wcrs	dropout_25
+2604	POSISO|C10H12N2O|C9H9N2|[*][CH3]|[*][OH]	90.7	Consistent evidence	0.9167	single_structure	dropout_25
+2904	POSISO|C18H16O3|C15H9O|[*][OH]|[*][O][CH]([CH3])[CH3]	90.5	Consistent evidence	0.9167	single_structure	dropout_25
+804	POSISO|C8H15N7O2S3|C3HNS|[*][CH2][S][CH2][CH2][C]([NH2])=[N][S]([NH2])(=[O])=[O]|[*][N]=[C]([NH2])[NH2]	90.5	Consistent evidence	0.9	single_structure	dropout_25
+1304	POSISO|C11H13N3O3S|C9H5N2OS|[*][CH3]|[*][CH3]|[*][NH2]|[*][OH]|[*][OH]	90.0	Consistent evidence	0.9167	single_structure	dropout_25
+3404	POSISO|C16H12O4|C15H8O|[*][OH]|[*][OH]|[*][O][CH3]	88.7	Consistent evidence	0.9167	single_structure	dropout_25
+204	POSISO|C23H28ClN3O5S|C22H25N3S|[*][Cl]|[*][OH]|[*][OH]|[*][OH]|[*][OH]|[*][O][CH3]	88.6	Consistent evidence	0.8889	single_structure	dropout_25
+1504	POSISO|C15H16O9|C14H9O3|[*][CH2][OH]|[*][OH]|[*][OH]|[*][OH]|[*][OH]|[*][OH]	88.4	Consistent evidence	0.9091	single_structure	dropout_25
+704	POSISO|C16H18O9|C15H12O|[*][C](=[O])[OH]|[*][OH]|[*][OH]|[*][OH]|[*][OH]|[*][OH]|[*][OH]	88.1	Consistent evidence	0.9167	single_structure	dropout_25
+2404	POSISO|C14H16N2O2|C10H8N2|[*][CH3]|[*][C](=[O])[O][CH2][CH3]	88.0	Consistent evidence	0.9167	single_structure	dropout_25
+4704	POSISO|C19H20FNO3|C19H20NO3|[*][F]	87.9	Consistent evidence	0.9167	single_structure	dropout_25
+3604	POSISO|C14H13N3O4S2|C12H6N3S2|[*][CH3]|[*][CH3]|[*][OH]|[*][OH]|[*][OH]|[*][OH]	87.7	Consistent evidence	0.9167	single_structure	dropout_25
+2104	POSISO|C20H23N|C15H12|[*][CH2][CH2][CH2][N]([CH3])[CH3]	87.3	Consistent evidence	0.9167	single_structure	dropout_25
+4304	POSISO|C9H7NO2|C8H6N|[*][C](=[O])[OH]	86.6	Consistent evidence	0.9	tanimoto_wcrs	dropout_25
+4204	POSISO|C19H22N2O|C17H18N2|[*][CH]=[CH2]|[*][OH]	86.2	Consistent evidence	0.9167	single_structure	dropout_25
+4604	POSISO|C26H45NO6S|C17H23|[*][CH3]|[*][CH3]|[*][CH]([CH3])[CH2][CH2][C](=[O])[NH][CH2][CH2][S](=[O])(=[O])[OH]|[*][OH]|[*][OH]	85.9	Consistent evidence	0.9167	single_structure	dropout_25
+4004	POSISO|C33H40N2O9|C26H22N2O|[*][C](=[O])[O][CH3]|[*][OH]|[*][O][CH3]|[*][O][CH3]|[*][O][CH3]|[*][O][CH3]|[*][O][CH3]	81.6	Consistent evidence	0.8889	single_structure	dropout_25
+4404	POSISO|C22H29FO5|C17H15|[*][CH3]|[*][CH3]|[*][CH3]|[*][C](=[O])[CH2][OH]|[*][F]|[*][OH]|[*][OH]|[*][OH]	80.3	Consistent evidence	0.8333	single_structure	dropout_25
+3704	SNEIUMQYRCDYCH	78.3	Inconclusive	0.8	tanimoto_wcrs	dropout_25
+304	POSISO|C19H12O6|C19H10O2|[*][OH]|[*][OH]|[*][OH]|[*][OH]	78.2	Inconclusive	0.75	single_structure	dropout_25
+3904	POSISO|C17H20N4O6|C10H2N4|[*][CH2][CH]([OH])[CH]([OH])[CH]([OH])[CH2][OH]|[*][CH3]|[*][CH3]|[*][OH]|[*][OH]	75.6	Inconclusive	0.75	single_structure	dropout_25
+2504	POSISO|C11H14N2O4|C6H4|[*][CH2][CH]([NH][C](=[O])[CH2][NH2])[C](=[O])[OH]|[*][OH]	75.2	Inconclusive	0.75	single_structure	dropout_25
+3104	PYGXAGIECVVIOZ	75.0	Inconclusive	0.75	single_structure	dropout_25
+1004	POSISO|C11H9NO2|C8H6N|[*][CH]=[CH][C](=[O])[OH]	71.5	Inconclusive	0.5973	tanimoto_wcrs	dropout_25
+2704	POSISO|C15H10O2|C15H10O|[*][OH]	68.0	Inconclusive	0.6076	tanimoto_wcrs	dropout_25
+3304	POSISO|C15H22O|C10H11|[*][CH3]|[*][CH3]|[*][C](=[CH2])[CH3]|[*][OH]	60.0	Inconclusive	0.9167	single_structure	dropout_25
+6704	RFVFQQWKPSOBED	59.1	Inconclusive	0.6	tanimoto_wcrs	dropout_25
+3804	POSISO|C4H4N2O2|C4H4N2|[*][OH]|[*][OH]	53.7	Inconsistent evidence	0.75	single_structure	dropout_25
+5004	POSISO|C6H6O4|C4H2O|[*][CH2][OH]|[*][C](=[O])[OH]	53.7	Inconsistent evidence	0.6667	single_structure	dropout_25
+404	POSISO|C9H12N2O6|C8H7N2O|[*][CH2][OH]|[*][OH]|[*][OH]|[*][OH]|[*][OH]	50.4	Inconsistent evidence	0.676	tanimoto_wcrs	dropout_25
+4904	POSISO|C6H7NO|C6H4|[*][NH2]|[*][OH]	49.5	Inconsistent evidence	0.6667	single_structure	dropout_25
+2804	POSISO|C8H9NO2|C6H4|[*][NH][C]([CH3])=[O]|[*][OH]	47.7	Inconsistent evidence	0.6961	tanimoto_wcrs	dropout_25
+2304	POSISO|C10H8N2|C8H6N|[*][CH2][C]#[N]	45.1	Inconsistent evidence	0.5294	tanimoto_wcrs	dropout_25
+3204	POSISO|C25H22O10|C23H12O3|[*][CH2][OH]|[*][OH]|[*][OH]|[*][OH]|[*][OH]|[*][OH]|[*][O][CH3]	44.1	Inconsistent evidence	0.5	tanimoto_wcrs	dropout_25
+6804	SLKDGVPOSSLUAI	39.4	Inconsistent evidence	0.3	tanimoto_wcrs	dropout_25
+5404	CZOSTDZGCCEZTJ	28.2	Inconsistent evidence	0.1111	tanimoto_wcrs	dropout_25
+1604	UNKNOWN_STRUCTURE_86	23.8	Inconsistent evidence	0.25	tanimoto_wcrs	dropout_25
+6304	UNKNOWN_STRUCTURE_331	14.4	Structure unknown	0.1	structure_agreement_fallback	dropout_25
+5204	UNKNOWN_STRUCTURE_272	14.3	Structure unknown	0.1	structure_agreement_fallback	dropout_25
+6604	UNKNOWN_STRUCTURE_351	14.2	Structure unknown	0.1	structure_agreement_fallback	dropout_25
+7004	UNKNOWN_STRUCTURE_381	14.2	Structure unknown	0.1	structure_agreement_fallback	dropout_25
+5804	UNKNOWN_STRUCTURE_301	13.9	Structure unknown	0.1	structure_agreement_fallback	dropout_25
+6204	UNKNOWN_STRUCTURE_321	13.9	Structure unknown	0.1	structure_agreement_fallback	dropout_25
+6104	UNKNOWN_STRUCTURE_311	13.5	Structure unknown	0.1	structure_agreement_fallback	dropout_25
+5704	UNKNOWN_STRUCTURE_291	12.4	Structure unknown	0.1	structure_agreement_fallback	dropout_25
+6504	UNKNOWN_STRUCTURE_341	12.0	Structure unknown	0.1	structure_agreement_fallback	dropout_25
+5104	UNKNOWN_STRUCTURE_262	11.9	Structure unknown	0.1	structure_agreement_fallback	dropout_25
+1106	POSISO|C5H9NO2|C4H8N|[*][C](=[O])[OH]	91.1	Consistent evidence	0.9167	single_structure	precursor_7ppm
+3806	POSISO|C4H4N2O2|C4H4N2|[*][OH]|[*][OH]	85.0	Consistent evidence	0.8333	single_structure	precursor_7ppm
+2806	POSISO|C8H9NO2|C6H4|[*][NH][C]([CH3])=[O]|[*][OH]	79.0	Inconclusive	0.8176	tanimoto_wcrs	precursor_7ppm
+1506	POSISO|C15H16O9|C14H9O3|[*][CH2][OH]|[*][OH]|[*][OH]|[*][OH]|[*][OH]|[*][OH]	65.8	Inconclusive	0.9167	single_structure	precursor_7ppm
+706	POSISO|C16H18O9|C15H12O|[*][C](=[O])[OH]|[*][OH]|[*][OH]|[*][OH]|[*][OH]|[*][OH]|[*][OH]	65.0	Inconclusive	0.9167	single_structure	precursor_7ppm
+606	WHUUTDBJXJRKMK	64.9	Inconclusive	0.9167	single_structure	precursor_7ppm
+2606	POSISO|C10H12N2O|C9H9N2|[*][CH3]|[*][OH]	64.6	Inconclusive	0.9167	single_structure	precursor_7ppm
+106	POSISO|C27H30O16|C26H17O5|[*][CH3]|[*][OH]|[*][OH]|[*][OH]|[*][OH]|[*][OH]|[*][OH]|[*][OH]|[*][OH]|[*][OH]|[*][OH]|[*][OH]	64.3	Inconclusive	0.9167	single_structure	precursor_7ppm
+2306	POSISO|C10H8N2|C8H6N|[*][CH2][C]#[N]	64.2	Inconclusive	0.5294	tanimoto_wcrs	precursor_7ppm
+1706	POSISO|C20H21FN2O|C14H9O|[*][CH2][CH2][CH2][N]([CH3])[CH3]|[*][C]#[N]|[*][F]	64.1	Inconclusive	0.9167	single_structure	precursor_7ppm
+3906	POSISO|C17H20N4O6|C10H3N4|[*][CH2][CH]([OH])[CH]([OH])[CH]([OH])[CH2][OH]|[*][CH3]|[*][CH3]|[*][OH]|[*][OH]	63.9	Inconclusive	0.9167	single_structure	precursor_7ppm
+206	POSISO|C23H28ClN3O5S|C22H25N3S|[*][Cl]|[*][OH]|[*][OH]|[*][OH]|[*][OH]|[*][O][CH3]	63.8	Inconclusive	0.9167	single_structure	precursor_7ppm
+1406	POSISO|C10H15N5O3|C5H2N4|[*][CH2][CH2][CH]([CH2][OH])[CH2][OH]|[*][NH2]|[*][OH]	63.8	Inconclusive	0.9167	single_structure	precursor_7ppm
+4706	POSISO|C19H20FNO3|C19H20NO3|[*][F]	63.8	Inconclusive	0.9167	single_structure	precursor_7ppm
+2106	POSISO|C20H23N|C15H12|[*][CH2][CH2][CH2][N]([CH3])[CH3]	63.6	Inconclusive	0.9167	single_structure	precursor_7ppm
+806	POSISO|C8H15N7O2S3|C3HNS|[*][CH2][S][CH2][CH2][C]([NH2])=[N][S]([NH2])(=[O])=[O]|[*][N]=[C]([NH2])[NH2]	63.3	Inconclusive	0.9	single_structure	precursor_7ppm
+3406	POSISO|C16H12O4|C15H8O|[*][OH]|[*][OH]|[*][O][CH3]	63.0	Inconclusive	0.9167	single_structure	precursor_7ppm
+3606	POSISO|C14H13N3O4S2|C12H6N3S2|[*][CH3]|[*][CH3]|[*][OH]|[*][OH]|[*][OH]|[*][OH]	62.7	Inconclusive	0.9167	single_structure	precursor_7ppm
+1906	QUOGESRFPZDMMT	62.3	Inconclusive	0.9167	single_structure	precursor_7ppm
+4006	POSISO|C33H40N2O9|C26H22N2O|[*][C](=[O])[O][CH3]|[*][OH]|[*][O][CH3]|[*][O][CH3]|[*][O][CH3]|[*][O][CH3]|[*][O][CH3]	62.3	Inconclusive	0.9167	single_structure	precursor_7ppm
+1306	POSISO|C11H13N3O3S|C9H5N2OS|[*][CH3]|[*][CH3]|[*][NH2]|[*][OH]|[*][OH]	62.2	Inconclusive	0.9167	single_structure	precursor_7ppm
+2406	POSISO|C14H16N2O2|C10H8N2|[*][CH3]|[*][C](=[O])[O][CH2][CH3]	62.2	Inconclusive	0.9167	single_structure	precursor_7ppm
+4406	POSISO|C22H29FO5|C17H15|[*][CH3]|[*][CH3]|[*][CH3]|[*][C](=[O])[CH2][OH]|[*][F]|[*][OH]|[*][OH]|[*][OH]	62.2	Inconclusive	0.9	single_structure	precursor_7ppm
+2906	POSISO|C18H16O3|C15H9O|[*][OH]|[*][O][CH]([CH3])[CH3]	62.1	Inconclusive	0.9167	single_structure	precursor_7ppm
+2206	POSISO|C11H16N2O2|C8H8N2O|[*][CH2][CH3]|[*][CH3]|[*][OH]	61.3	Inconclusive	0.9167	single_structure	precursor_7ppm
+4206	POSISO|C19H22N2O|C17H18N2|[*][CH]=[CH2]|[*][OH]	61.3	Inconclusive	0.9167	single_structure	precursor_7ppm
+4606	POSISO|C26H45NO6S|C17H23|[*][CH3]|[*][CH3]|[*][CH]([CH3])[CH2][CH2][C](=[O])[NH][CH2][CH2][S](=[O])(=[O])[OH]|[*][OH]|[*][OH]	60.7	Inconclusive	0.9167	single_structure	precursor_7ppm
+4306	POSISO|C9H7NO2|C8H6N|[*][C](=[O])[OH]	60.2	Inconclusive	0.9	tanimoto_wcrs	precursor_7ppm
+2006	POSISO|C9H10O4|C6H3|[*][C](=[O])[OH]|[*][O][CH3]|[*][O][CH3]	59.3	Inconclusive	0.8889	single_structure	precursor_7ppm
+3306	POSISO|C15H22O|C10H11|[*][CH3]|[*][CH3]|[*][C](=[CH2])[CH3]|[*][OH]	59.0	Inconclusive	0.9167	single_structure	precursor_7ppm
+3106	PYGXAGIECVVIOZ	57.4	Inconclusive	0.8333	single_structure	precursor_7ppm
+4906	POSISO|C6H7NO|C6H4|[*][NH2]|[*][OH]	57.2	Inconclusive	0.9042	tanimoto_wcrs	precursor_7ppm
+3206	POSISO|C25H22O10|C23H12O3|[*][CH2][OH]|[*][OH]|[*][OH]|[*][OH]|[*][OH]|[*][OH]|[*][O][CH3]	56.5	Inconclusive	0.875	tanimoto_wcrs	precursor_7ppm
+6806	SLKDGVPOSSLUAI	56.5	Inconclusive	0.3	tanimoto_wcrs	precursor_7ppm
+4506	NUCLJNSWZCHRKL	55.7	Inconclusive	0.8333	single_structure	precursor_7ppm
+3706	SNEIUMQYRCDYCH	55.4	Inconclusive	0.8	tanimoto_wcrs	precursor_7ppm
+3506	POSISO|C19H30O5|C6H2|[*][C](=[O])[O][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH3]|[*][OH]|[*][OH]|[*][OH]	54.8	Inconsistent evidence	0.8	single_structure	precursor_7ppm
+306	POSISO|C19H12O6|C19H10O2|[*][OH]|[*][OH]|[*][OH]|[*][OH]	54.7	Inconsistent evidence	0.75	single_structure	precursor_7ppm
+406	POSISO|C9H12N2O6|C8H7N2O|[*][CH2][OH]|[*][OH]|[*][OH]|[*][OH]|[*][OH]	54.0	Inconsistent evidence	0.776	tanimoto_wcrs	precursor_7ppm
+2506	POSISO|C11H14N2O4|C6H4|[*][CH2][CH]([NH][C](=[O])[CH2][NH2])[C](=[O])[OH]|[*][OH]	53.3	Inconsistent evidence	0.75	single_structure	precursor_7ppm
+1806	POSISO|C10H12O4|C6H3|[*][CH2][C](=[O])[OH]|[*][O][CH3]|[*][O][CH3]	53.2	Inconsistent evidence	0.75	single_structure	precursor_7ppm
+4806	POSISO|C8H10O3|C6H3|[*][OH]|[*][O][CH3]|[*][O][CH3]	52.6	Inconsistent evidence	0.75	single_structure	precursor_7ppm
+5006	POSISO|C6H6O4|C4H2O|[*][CH2][OH]|[*][C](=[O])[OH]	51.8	Inconsistent evidence	0.7973	tanimoto_wcrs	precursor_7ppm
+1006	POSISO|C11H9NO2|C8H6N|[*][CH]=[CH][C](=[O])[OH]	49.7	Inconsistent evidence	0.5952	tanimoto_wcrs	precursor_7ppm
+2706	POSISO|C15H10O2|C15H10O|[*][OH]	49.1	Inconsistent evidence	0.6076	tanimoto_wcrs	precursor_7ppm
+6106	DRIVXEVMDWCWLI	46.0	Inconsistent evidence	0.5	tanimoto_wcrs	precursor_7ppm
+6706	RFVFQQWKPSOBED	39.0	Inconsistent evidence	0.6	tanimoto_wcrs	precursor_7ppm
+1606	UNKNOWN_STRUCTURE_110	23.5	Inconsistent evidence	0.25	tanimoto_wcrs	precursor_7ppm
+6306	PSVRFUPOQYJOOZ	20.3	Inconsistent evidence	0.1	tanimoto_wcrs	precursor_7ppm
+5406	CZOSTDZGCCEZTJ	19.7	Inconsistent evidence	0.1111	tanimoto_wcrs	precursor_7ppm
+5906	UNKNOWN_STRUCTURE_446	12.7	Structure unknown	0.3333	structure_agreement_fallback	precursor_7ppm
+5206	UNKNOWN_STRUCTURE_378	10.0	Structure unknown	0.1	structure_agreement_fallback	precursor_7ppm
+5306	UNKNOWN_STRUCTURE_388	10.0	Structure unknown	0.1	structure_agreement_fallback	precursor_7ppm
+6006	UNKNOWN_STRUCTURE_449	10.0	Structure unknown	0.1	structure_agreement_fallback	precursor_7ppm
+6906	UNKNOWN_STRUCTURE_537	10.0	Structure unknown	0.1	structure_agreement_fallback	precursor_7ppm
+5606	UNKNOWN_STRUCTURE_416	9.9	Structure unknown	0.1	structure_agreement_fallback	precursor_7ppm
+6406	UNKNOWN_STRUCTURE_489	9.9	Structure unknown	0.1	structure_agreement_fallback	precursor_7ppm
+6606	UNKNOWN_STRUCTURE_507	9.9	Structure unknown	0.1	structure_agreement_fallback	precursor_7ppm
+7006	UNKNOWN_STRUCTURE_547	9.9	Structure unknown	0.1	structure_agreement_fallback	precursor_7ppm
+6206	UNKNOWN_STRUCTURE_469	9.8	Structure unknown	0.1	structure_agreement_fallback	precursor_7ppm
+5806	UNKNOWN_STRUCTURE_436	9.7	Structure unknown	0.1	structure_agreement_fallback	precursor_7ppm
+5506	UNKNOWN_STRUCTURE_407	9.2	Structure unknown	0.1111	structure_agreement_fallback	precursor_7ppm
+5106	UNKNOWN_STRUCTURE_368	9.1	Structure unknown	0.1	structure_agreement_fallback	precursor_7ppm
+6506	UNKNOWN_STRUCTURE_499	8.8	Structure unknown	0.125	structure_agreement_fallback	precursor_7ppm
+5706	UNKNOWN_STRUCTURE_426	8.7	Structure unknown	0.1	structure_agreement_fallback	precursor_7ppm
+1507	POSISO|C15H16O9|C14H9O3|[*][CH2][OH]|[*][OH]|[*][OH]|[*][OH]|[*][OH]|[*][OH]	65.8	Inconclusive	0.9167	single_structure	precursor_20ppm
+707	POSISO|C16H18O9|C15H12O|[*][C](=[O])[OH]|[*][OH]|[*][OH]|[*][OH]|[*][OH]|[*][OH]|[*][OH]	65.0	Inconclusive	0.9167	single_structure	precursor_20ppm
+607	WHUUTDBJXJRKMK	64.9	Inconclusive	0.9167	single_structure	precursor_20ppm
+2607	POSISO|C10H12N2O|C9H9N2|[*][CH3]|[*][OH]	64.6	Inconclusive	0.9167	single_structure	precursor_20ppm
+107	POSISO|C27H30O16|C26H17O5|[*][CH3]|[*][OH]|[*][OH]|[*][OH]|[*][OH]|[*][OH]|[*][OH]|[*][OH]|[*][OH]|[*][OH]|[*][OH]|[*][OH]	64.3	Inconclusive	0.9167	single_structure	precursor_20ppm
+1707	POSISO|C20H21FN2O|C14H9O|[*][CH2][CH2][CH2][N]([CH3])[CH3]|[*][C]#[N]|[*][F]	64.1	Inconclusive	0.9167	single_structure	precursor_20ppm
+3907	POSISO|C17H20N4O6|C10H3N4|[*][CH2][CH]([OH])[CH]([OH])[CH]([OH])[CH2][OH]|[*][CH3]|[*][CH3]|[*][OH]|[*][OH]	63.9	Inconclusive	0.9167	single_structure	precursor_20ppm
+207	POSISO|C23H28ClN3O5S|C22H25N3S|[*][Cl]|[*][OH]|[*][OH]|[*][OH]|[*][OH]|[*][O][CH3]	63.8	Inconclusive	0.9167	single_structure	precursor_20ppm
+1407	POSISO|C10H15N5O3|C5H2N4|[*][CH2][CH2][CH]([CH2][OH])[CH2][OH]|[*][NH2]|[*][OH]	63.8	Inconclusive	0.9167	single_structure	precursor_20ppm
+4707	POSISO|C19H20FNO3|C19H20NO3|[*][F]	63.8	Inconclusive	0.9167	single_structure	precursor_20ppm
+1107	POSISO|C5H9NO2|C4H8N|[*][C](=[O])[OH]	63.7	Inconclusive	0.9167	single_structure	precursor_20ppm
+2107	POSISO|C20H23N|C15H12|[*][CH2][CH2][CH2][N]([CH3])[CH3]	63.6	Inconclusive	0.9167	single_structure	precursor_20ppm
+807	POSISO|C8H15N7O2S3|C3HNS|[*][CH2][S][CH2][CH2][C]([NH2])=[N][S]([NH2])(=[O])=[O]|[*][N]=[C]([NH2])[NH2]	63.3	Inconclusive	0.9	single_structure	precursor_20ppm
+3407	POSISO|C16H12O4|C15H8O|[*][OH]|[*][OH]|[*][O][CH3]	63.0	Inconclusive	0.9167	single_structure	precursor_20ppm
+3607	POSISO|C14H13N3O4S2|C12H6N3S2|[*][CH3]|[*][CH3]|[*][OH]|[*][OH]|[*][OH]|[*][OH]	62.7	Inconclusive	0.9167	single_structure	precursor_20ppm
+1907	QUOGESRFPZDMMT	62.3	Inconclusive	0.9167	single_structure	precursor_20ppm
+4007	POSISO|C33H40N2O9|C26H22N2O|[*][C](=[O])[O][CH3]|[*][OH]|[*][O][CH3]|[*][O][CH3]|[*][O][CH3]|[*][O][CH3]|[*][O][CH3]	62.3	Inconclusive	0.9167	single_structure	precursor_20ppm
+1307	POSISO|C11H13N3O3S|C9H5N2OS|[*][CH3]|[*][CH3]|[*][NH2]|[*][OH]|[*][OH]	62.2	Inconclusive	0.9167	single_structure	precursor_20ppm
+2407	POSISO|C14H16N2O2|C10H8N2|[*][CH3]|[*][C](=[O])[O][CH2][CH3]	62.2	Inconclusive	0.9167	single_structure	precursor_20ppm
+4407	POSISO|C22H29FO5|C17H15|[*][CH3]|[*][CH3]|[*][CH3]|[*][C](=[O])[CH2][OH]|[*][F]|[*][OH]|[*][OH]|[*][OH]	62.2	Inconclusive	0.9	single_structure	precursor_20ppm
+2907	POSISO|C18H16O3|C15H9O|[*][OH]|[*][O][CH]([CH3])[CH3]	62.1	Inconclusive	0.9167	single_structure	precursor_20ppm
+2207	POSISO|C11H16N2O2|C8H8N2O|[*][CH2][CH3]|[*][CH3]|[*][OH]	61.3	Inconclusive	0.9167	single_structure	precursor_20ppm
+4207	POSISO|C19H22N2O|C17H18N2|[*][CH]=[CH2]|[*][OH]	61.3	Inconclusive	0.9167	single_structure	precursor_20ppm
+4607	POSISO|C26H45NO6S|C17H23|[*][CH3]|[*][CH3]|[*][CH]([CH3])[CH2][CH2][C](=[O])[NH][CH2][CH2][S](=[O])(=[O])[OH]|[*][OH]|[*][OH]	60.7	Inconclusive	0.9167	single_structure	precursor_20ppm
+4307	POSISO|C9H7NO2|C8H6N|[*][C](=[O])[OH]	60.2	Inconclusive	0.9	tanimoto_wcrs	precursor_20ppm
+3807	POSISO|C4H4N2O2|C4H4N2|[*][OH]|[*][OH]	59.5	Inconclusive	0.8333	single_structure	precursor_20ppm
+2007	POSISO|C9H10O4|C6H3|[*][C](=[O])[OH]|[*][O][CH3]|[*][O][CH3]	59.3	Inconclusive	0.8889	single_structure	precursor_20ppm
+3307	POSISO|C15H22O|C10H11|[*][CH3]|[*][CH3]|[*][C](=[CH2])[CH3]|[*][OH]	59.0	Inconclusive	0.9167	single_structure	precursor_20ppm
+3107	PYGXAGIECVVIOZ	57.4	Inconclusive	0.8333	single_structure	precursor_20ppm
+4907	POSISO|C6H7NO|C6H4|[*][NH2]|[*][OH]	57.2	Inconclusive	0.9042	tanimoto_wcrs	precursor_20ppm
+3207	POSISO|C25H22O10|C23H12O3|[*][CH2][OH]|[*][OH]|[*][OH]|[*][OH]|[*][OH]|[*][OH]|[*][O][CH3]	56.5	Inconclusive	0.875	tanimoto_wcrs	precursor_20ppm
+4507	NUCLJNSWZCHRKL	55.7	Inconclusive	0.8333	single_structure	precursor_20ppm
+3707	SNEIUMQYRCDYCH	55.4	Inconclusive	0.8	tanimoto_wcrs	precursor_20ppm
+2807	POSISO|C8H9NO2|C6H4|[*][NH][C]([CH3])=[O]|[*][OH]	55.3	Inconclusive	0.8176	tanimoto_wcrs	precursor_20ppm
+3507	POSISO|C19H30O5|C6H2|[*][C](=[O])[O][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH3]|[*][OH]|[*][OH]|[*][OH]	54.8	Inconsistent evidence	0.8	single_structure	precursor_20ppm
+307	POSISO|C19H12O6|C19H10O2|[*][OH]|[*][OH]|[*][OH]|[*][OH]	54.7	Inconsistent evidence	0.75	single_structure	precursor_20ppm
+407	POSISO|C9H12N2O6|C8H7N2O|[*][CH2][OH]|[*][OH]|[*][OH]|[*][OH]|[*][OH]	54.0	Inconsistent evidence	0.776	tanimoto_wcrs	precursor_20ppm
+2507	POSISO|C11H14N2O4|C6H4|[*][CH2][CH]([NH][C](=[O])[CH2][NH2])[C](=[O])[OH]|[*][OH]	53.3	Inconsistent evidence	0.75	single_structure	precursor_20ppm
+1807	POSISO|C10H12O4|C6H3|[*][CH2][C](=[O])[OH]|[*][O][CH3]|[*][O][CH3]	53.2	Inconsistent evidence	0.75	single_structure	precursor_20ppm
+4807	POSISO|C8H10O3|C6H3|[*][OH]|[*][O][CH3]|[*][O][CH3]	52.6	Inconsistent evidence	0.75	single_structure	precursor_20ppm
+5007	POSISO|C6H6O4|C4H2O|[*][CH2][OH]|[*][C](=[O])[OH]	51.8	Inconsistent evidence	0.7973	tanimoto_wcrs	precursor_20ppm
+1007	POSISO|C11H9NO2|C8H6N|[*][CH]=[CH][C](=[O])[OH]	49.7	Inconsistent evidence	0.5952	tanimoto_wcrs	precursor_20ppm
+2707	POSISO|C15H10O2|C15H10O|[*][OH]	49.1	Inconsistent evidence	0.6076	tanimoto_wcrs	precursor_20ppm
+2307	POSISO|C10H8N2|C8H6N|[*][CH2][C]#[N]	44.9	Inconsistent evidence	0.5294	tanimoto_wcrs	precursor_20ppm
+6807	SLKDGVPOSSLUAI	43.3	Inconsistent evidence	0.4	tanimoto_wcrs	precursor_20ppm
+6107	DRIVXEVMDWCWLI	42.6	Inconsistent evidence	0.4	tanimoto_wcrs	precursor_20ppm
+6707	RFVFQQWKPSOBED	41.4	Inconsistent evidence	0.6	tanimoto_wcrs	precursor_20ppm
+1607	UNKNOWN_STRUCTURE_110	23.5	Inconsistent evidence	0.25	tanimoto_wcrs	precursor_20ppm
+6307	PSVRFUPOQYJOOZ	20.3	Inconsistent evidence	0.1	tanimoto_wcrs	precursor_20ppm
+5407	CZOSTDZGCCEZTJ	19.7	Inconsistent evidence	0.1111	tanimoto_wcrs	precursor_20ppm
+5907	UNKNOWN_STRUCTURE_446	12.7	Structure unknown	0.3333	structure_agreement_fallback	precursor_20ppm
+5207	UNKNOWN_STRUCTURE_378	10.0	Structure unknown	0.1	structure_agreement_fallback	precursor_20ppm
+5307	UNKNOWN_STRUCTURE_388	10.0	Structure unknown	0.1	structure_agreement_fallback	precursor_20ppm
+6007	UNKNOWN_STRUCTURE_449	10.0	Structure unknown	0.1	structure_agreement_fallback	precursor_20ppm
+6907	UNKNOWN_STRUCTURE_538	10.0	Structure unknown	0.1	structure_agreement_fallback	precursor_20ppm
+7007	UNKNOWN_STRUCTURE_548	10.0	Structure unknown	0.1	structure_agreement_fallback	precursor_20ppm
+5607	UNKNOWN_STRUCTURE_416	9.9	Structure unknown	0.1	structure_agreement_fallback	precursor_20ppm
+6407	UNKNOWN_STRUCTURE_489	9.9	Structure unknown	0.1	structure_agreement_fallback	precursor_20ppm
+6607	UNKNOWN_STRUCTURE_508	9.9	Structure unknown	0.1	structure_agreement_fallback	precursor_20ppm
+6207	UNKNOWN_STRUCTURE_469	9.8	Structure unknown	0.1	structure_agreement_fallback	precursor_20ppm
+5807	UNKNOWN_STRUCTURE_436	9.7	Structure unknown	0.1	structure_agreement_fallback	precursor_20ppm
+5507	UNKNOWN_STRUCTURE_407	9.2	Structure unknown	0.1111	structure_agreement_fallback	precursor_20ppm
+5107	UNKNOWN_STRUCTURE_368	9.1	Structure unknown	0.1	structure_agreement_fallback	precursor_20ppm
+5707	UNKNOWN_STRUCTURE_426	8.7	Structure unknown	0.1	structure_agreement_fallback	precursor_20ppm
+6507	UNKNOWN_STRUCTURE_499	8.5	Structure unknown	0.1111	structure_agreement_fallback	precursor_20ppm
+1508	POSISO|C15H16O9|C14H9O3|[*][CH2][OH]|[*][OH]|[*][OH]|[*][OH]|[*][OH]|[*][OH]	94.0	Consistent evidence	0.9167	single_structure	fragment_0.01Da
+708	POSISO|C16H18O9|C15H12O|[*][C](=[O])[OH]|[*][OH]|[*][OH]|[*][OH]|[*][OH]|[*][OH]|[*][OH]	92.8	Consistent evidence	0.9167	single_structure	fragment_0.01Da
+608	WHUUTDBJXJRKMK	92.7	Consistent evidence	0.9167	single_structure	fragment_0.01Da
+2608	POSISO|C10H12N2O|C9H9N2|[*][CH3]|[*][OH]	92.3	Consistent evidence	0.9167	single_structure	fragment_0.01Da
+108	POSISO|C27H30O16|C26H17O5|[*][CH3]|[*][OH]|[*][OH]|[*][OH]|[*][OH]|[*][OH]|[*][OH]|[*][OH]|[*][OH]|[*][OH]|[*][OH]|[*][OH]	91.9	Consistent evidence	0.9167	single_structure	fragment_0.01Da
+1708	POSISO|C20H21FN2O|C14H9O|[*][CH2][CH2][CH2][N]([CH3])[CH3]|[*][C]#[N]|[*][F]	91.6	Consistent evidence	0.9167	single_structure	fragment_0.01Da
+3908	POSISO|C17H20N4O6|C10H3N4|[*][CH2][CH]([OH])[CH]([OH])[CH]([OH])[CH2][OH]|[*][CH3]|[*][CH3]|[*][OH]|[*][OH]	91.3	Consistent evidence	0.9167	single_structure	fragment_0.01Da
+1408	POSISO|C10H15N5O3|C5H2N4|[*][CH2][CH2][CH]([CH2][OH])[CH2][OH]|[*][NH2]|[*][OH]	91.2	Consistent evidence	0.9167	single_structure	fragment_0.01Da
+4708	POSISO|C19H20FNO3|C19H20NO3|[*][F]	91.2	Consistent evidence	0.9167	single_structure	fragment_0.01Da
+2108	POSISO|C20H23N|C15H12|[*][CH2][CH2][CH2][N]([CH3])[CH3]	90.9	Consistent evidence	0.9167	single_structure	fragment_0.01Da
+208	POSISO|C23H28ClN3O5S|C22H25N3S|[*][Cl]|[*][OH]|[*][OH]|[*][OH]|[*][OH]|[*][O][CH3]	90.8	Consistent evidence	0.9167	single_structure	fragment_0.01Da
+808	POSISO|C8H15N7O2S3|C3HNS|[*][CH2][S][CH2][CH2][C]([NH2])=[N][S]([NH2])(=[O])=[O]|[*][N]=[C]([NH2])[NH2]	90.5	Consistent evidence	0.9	single_structure	fragment_0.01Da
+3408	POSISO|C16H12O4|C15H8O|[*][OH]|[*][OH]|[*][O][CH3]	90.0	Consistent evidence	0.9167	single_structure	fragment_0.01Da
+3608	POSISO|C14H13N3O4S2|C12H6N3S2|[*][CH3]|[*][CH3]|[*][OH]|[*][OH]|[*][OH]|[*][OH]	89.9	Consistent evidence	0.9167	single_structure	fragment_0.01Da
+1908	QUOGESRFPZDMMT	89.1	Consistent evidence	0.9167	single_structure	fragment_0.01Da
+4008	POSISO|C33H40N2O9|C26H22N2O|[*][C](=[O])[O][CH3]|[*][OH]|[*][O][CH3]|[*][O][CH3]|[*][O][CH3]|[*][O][CH3]|[*][O][CH3]	89.1	Consistent evidence	0.9167	single_structure	fragment_0.01Da
+1308	POSISO|C11H13N3O3S|C9H5N2OS|[*][CH3]|[*][CH3]|[*][NH2]|[*][OH]|[*][OH]	88.9	Consistent evidence	0.9167	single_structure	fragment_0.01Da
+2408	POSISO|C14H16N2O2|C10H8N2|[*][CH3]|[*][C](=[O])[O][CH2][CH3]	88.9	Consistent evidence	0.9167	single_structure	fragment_0.01Da
+4408	POSISO|C22H29FO5|C17H15|[*][CH3]|[*][CH3]|[*][CH3]|[*][C](=[O])[CH2][OH]|[*][F]|[*][OH]|[*][OH]|[*][OH]	88.9	Consistent evidence	0.9	single_structure	fragment_0.01Da
+2908	POSISO|C18H16O3|C15H9O|[*][OH]|[*][O][CH]([CH3])[CH3]	88.8	Consistent evidence	0.9167	single_structure	fragment_0.01Da
+2208	POSISO|C11H16N2O2|C8H8N2O|[*][CH2][CH3]|[*][CH3]|[*][OH]	87.6	Consistent evidence	0.9167	single_structure	fragment_0.01Da
+4208	POSISO|C19H22N2O|C17H18N2|[*][CH]=[CH2]|[*][OH]	87.6	Consistent evidence	0.9167	single_structure	fragment_0.01Da
+4608	POSISO|C26H45NO6S|C17H23|[*][CH3]|[*][CH3]|[*][CH]([CH3])[CH2][CH2][C](=[O])[NH][CH2][CH2][S](=[O])(=[O])[OH]|[*][OH]|[*][OH]	86.7	Consistent evidence	0.9167	single_structure	fragment_0.01Da
+4308	POSISO|C9H7NO2|C8H6N|[*][C](=[O])[OH]	86.1	Consistent evidence	0.9	tanimoto_wcrs	fragment_0.01Da
+2008	POSISO|C9H10O4|C6H3|[*][C](=[O])[OH]|[*][O][CH3]|[*][O][CH3]	84.6	Consistent evidence	0.8889	single_structure	fragment_0.01Da
+3308	POSISO|C15H22O|C10H11|[*][CH3]|[*][CH3]|[*][C](=[CH2])[CH3]|[*][OH]	84.2	Consistent evidence	0.9167	single_structure	fragment_0.01Da
+4908	POSISO|C6H7NO|C6H4|[*][NH2]|[*][OH]	82.0	Consistent evidence	0.9042	tanimoto_wcrs	fragment_0.01Da
+3108	PYGXAGIECVVIOZ	82.0	Consistent evidence	0.8333	single_structure	fragment_0.01Da
+3208	POSISO|C25H22O10|C23H12O3|[*][CH2][OH]|[*][OH]|[*][OH]|[*][OH]|[*][OH]|[*][OH]|[*][O][CH3]	81.9	Consistent evidence	0.8889	tanimoto_wcrs	fragment_0.01Da
+4508	NUCLJNSWZCHRKL	79.6	Inconclusive	0.8333	single_structure	fragment_0.01Da
+3708	SNEIUMQYRCDYCH	79.2	Inconclusive	0.8	tanimoto_wcrs	fragment_0.01Da
+3508	POSISO|C19H30O5|C6H2|[*][C](=[O])[O][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH3]|[*][OH]|[*][OH]|[*][OH]	78.3	Inconclusive	0.8	single_structure	fragment_0.01Da
+308	POSISO|C19H12O6|C19H10O2|[*][OH]|[*][OH]|[*][OH]|[*][OH]	78.2	Inconclusive	0.75	single_structure	fragment_0.01Da
+1808	POSISO|C10H12O4|C6H3|[*][CH2][C](=[O])[OH]|[*][O][CH3]|[*][O][CH3]	76.4	Inconclusive	0.75	single_structure	fragment_0.01Da
+2508	POSISO|C11H14N2O4|C6H4|[*][CH2][CH]([NH][C](=[O])[CH2][NH2])[C](=[O])[OH]|[*][OH]	76.1	Inconclusive	0.75	single_structure	fragment_0.01Da
+1008	POSISO|C11H9NO2|C8H6N|[*][CH]=[CH][C](=[O])[OH]	75.7	Inconclusive	0.6786	tanimoto_wcrs	fragment_0.01Da
+4808	POSISO|C8H10O3|C6H3|[*][OH]|[*][O][CH3]|[*][O][CH3]	75.2	Inconclusive	0.75	single_structure	fragment_0.01Da
+5008	POSISO|C6H6O4|C4H2O|[*][CH2][OH]|[*][C](=[O])[OH]	74.4	Inconclusive	0.7973	tanimoto_wcrs	fragment_0.01Da
+2708	POSISO|C15H10O2|C15H10O|[*][OH]	70.2	Inconclusive	0.6076	tanimoto_wcrs	fragment_0.01Da
+1108	POSISO|C5H9NO2|C4H8N|[*][C](=[O])[OH]	63.7	Inconclusive	0.9167	single_structure	fragment_0.01Da
+6108	DRIVXEVMDWCWLI	60.8	Inconclusive	0.4	tanimoto_wcrs	fragment_0.01Da
+3808	POSISO|C4H4N2O2|C4H4N2|[*][OH]|[*][OH]	59.5	Inconclusive	0.8333	single_structure	fragment_0.01Da
+2808	POSISO|C8H9NO2|C6H4|[*][NH][C]([CH3])=[O]|[*][OH]	55.3	Inconclusive	0.8176	tanimoto_wcrs	fragment_0.01Da
+408	POSISO|C9H12N2O6|C8H7N2O|[*][CH2][OH]|[*][OH]|[*][OH]|[*][OH]|[*][OH]	54.0	Inconsistent evidence	0.776	tanimoto_wcrs	fragment_0.01Da
+908	POSISO|C18H19Cl2NO4|C11H5N|[*][CH3]|[*][CH3]|[*][C](=[O])[O][CH2][CH3]|[*][C](=[O])[O][CH3]|[*][Cl]|[*][Cl]	52.6	Inconsistent evidence	0.6667	single_structure	fragment_0.01Da
+2308	POSISO|C10H8N2|C8H6N|[*][CH2][C]#[N]	44.9	Inconsistent evidence	0.5294	tanimoto_wcrs	fragment_0.01Da
+6808	SLKDGVPOSSLUAI	44.0	Inconsistent evidence	0.4	tanimoto_wcrs	fragment_0.01Da
+6708	RFVFQQWKPSOBED	39.0	Inconsistent evidence	0.6	tanimoto_wcrs	fragment_0.01Da
+6308	PSVRFUPOQYJOOZ	29.0	Inconsistent evidence	0.1	tanimoto_wcrs	fragment_0.01Da
+5408	CZOSTDZGCCEZTJ	27.4	Inconsistent evidence	0.1	tanimoto_wcrs	fragment_0.01Da
+1608	UNKNOWN_STRUCTURE_111	23.5	Inconsistent evidence	0.25	tanimoto_wcrs	fragment_0.01Da
+5908	UNKNOWN_STRUCTURE_450	18.1	Structure unknown	0.3333	structure_agreement_fallback	fragment_0.01Da
+5308	UNKNOWN_STRUCTURE_390	14.3	Structure unknown	0.1	structure_agreement_fallback	fragment_0.01Da
+6908	UNKNOWN_STRUCTURE_540	14.3	Structure unknown	0.1	structure_agreement_fallback	fragment_0.01Da
+5208	UNKNOWN_STRUCTURE_380	14.2	Structure unknown	0.1	structure_agreement_fallback	fragment_0.01Da
+6008	UNKNOWN_STRUCTURE_453	14.2	Structure unknown	0.1	structure_agreement_fallback	fragment_0.01Da
+6608	UNKNOWN_STRUCTURE_510	14.2	Structure unknown	0.1	structure_agreement_fallback	fragment_0.01Da
+7008	UNKNOWN_STRUCTURE_550	14.2	Structure unknown	0.1	structure_agreement_fallback	fragment_0.01Da
+5608	UNKNOWN_STRUCTURE_420	14.1	Structure unknown	0.1	structure_agreement_fallback	fragment_0.01Da
+6408	UNKNOWN_STRUCTURE_493	14.1	Structure unknown	0.1	structure_agreement_fallback	fragment_0.01Da
+5808	UNKNOWN_STRUCTURE_440	13.9	Structure unknown	0.1	structure_agreement_fallback	fragment_0.01Da
+6208	UNKNOWN_STRUCTURE_473	13.9	Structure unknown	0.1	structure_agreement_fallback	fragment_0.01Da
+6508	UNKNOWN_STRUCTURE_503	13.2	Structure unknown	0.1429	structure_agreement_fallback	fragment_0.01Da
+5508	UNKNOWN_STRUCTURE_410	12.8	Structure unknown	0.1	structure_agreement_fallback	fragment_0.01Da
+5708	UNKNOWN_STRUCTURE_430	12.5	Structure unknown	0.1	structure_agreement_fallback	fragment_0.01Da
+5108	UNKNOWN_STRUCTURE_370	12.3	Structure unknown	0.1	structure_agreement_fallback	fragment_0.01Da
+609	WHUUTDBJXJRKMK	89.3	Consistent evidence	0.9167	single_structure	chimera_75_25
+2009	POSISO|C9H10O4|C6H3|[*][C](=[O])[OH]|[*][O][CH3]|[*][O][CH3]	88.4	Consistent evidence	0.9167	single_structure	chimera_75_25
+1909	QUOGESRFPZDMMT	87.7	Consistent evidence	0.9167	single_structure	chimera_75_25
+2409	POSISO|C14H16N2O2|C10H8N2|[*][CH3]|[*][C](=[O])[O][CH2][CH3]	86.8	Consistent evidence	0.9167	single_structure	chimera_75_25
+4609	POSISO|C26H45NO6S|C17H23|[*][CH3]|[*][CH3]|[*][CH]([CH3])[CH2][CH2][C](=[O])[NH][CH2][CH2][S](=[O])(=[O])[OH]|[*][OH]|[*][OH]	86.7	Consistent evidence	0.9167	single_structure	chimera_75_25
+2609	POSISO|C10H12N2O|C9H9N2|[*][CH3]|[*][OH]	86.5	Consistent evidence	0.9167	single_structure	chimera_75_25
+2909	POSISO|C18H16O3|C15H9O|[*][OH]|[*][O][CH]([CH3])[CH3]	86.4	Consistent evidence	0.9167	single_structure	chimera_75_25
+4209	POSISO|C19H22N2O|C17H18N2|[*][CH]=[CH2]|[*][OH]	86.0	Consistent evidence	0.9167	single_structure	chimera_75_25
+4309	POSISO|C9H7NO2|C8H6N|[*][C](=[O])[OH]	85.5	Consistent evidence	0.9	tanimoto_wcrs	chimera_75_25
+2209	POSISO|C11H16N2O2|C8H8N2O|[*][CH2][CH3]|[*][CH3]|[*][OH]	85.3	Consistent evidence	0.9167	single_structure	chimera_75_25
+109	POSISO|C27H30O16|C26H17O5|[*][CH3]|[*][OH]|[*][OH]|[*][OH]|[*][OH]|[*][OH]|[*][OH]|[*][OH]|[*][OH]|[*][OH]|[*][OH]|[*][OH]	84.5	Consistent evidence	0.9754	tanimoto_wcrs	chimera_75_25
+3109	PYGXAGIECVVIOZ	79.6	Inconclusive	0.8333	single_structure	chimera_75_25
+4509	NUCLJNSWZCHRKL	78.5	Inconclusive	0.8333	single_structure	chimera_75_25
+4709	POSISO|C19H20FNO3|C19H20NO3|[*][F]	75.0	Inconclusive	0.75	single_structure	chimera_75_25
+3409	POSISO|C16H12O4|C15H8O|[*][OH]|[*][OH]|[*][O][CH3]	74.8	Inconclusive	0.75	single_structure	chimera_75_25
+5009	POSISO|C6H6O4|C4H2O|[*][CH2][OH]|[*][C](=[O])[OH]	74.7	Inconclusive	0.7973	tanimoto_wcrs	chimera_75_25
+4909	POSISO|C6H7NO|C6H4|[*][NH2]|[*][OH]	67.0	Inconclusive	0.6806	tanimoto_wcrs	chimera_75_25
+2709	POSISO|C15H10O2|C15H10O|[*][OH]	66.3	Inconclusive	0.6076	tanimoto_wcrs	chimera_75_25
+3809	POSISO|C4H4N2O2|C4H4N2|[*][OH]|[*][OH]	57.9	Inconclusive	0.8333	single_structure	chimera_75_25
+2809	POSISO|C8H9NO2|C6H4|[*][NH][C]([CH3])=[O]|[*][OH]	54.8	Inconsistent evidence	0.8176	tanimoto_wcrs	chimera_75_25
+1009	POSISO|C11H9NO2|C8H6N|[*][CH]=[CH][C](=[O])[OH]	51.6	Inconsistent evidence	0.6667	single_structure	chimera_75_25
+2309	POSISO|C10H8N2|C8H6N|[*][CH2][C]#[N]	50.7	Inconsistent evidence	0.75	tanimoto_wcrs	chimera_75_25
+409	POSISO|C9H12N2O6|C8H7N2O|[*][CH2][OH]|[*][OH]|[*][OH]|[*][OH]|[*][OH]	48.2	Inconsistent evidence	0.676	tanimoto_wcrs	chimera_75_25
+309	POSISO|C16H18O9|C15H12O|[*][C](=[O])[OH]|[*][OH]|[*][OH]|[*][OH]|[*][OH]|[*][OH]|[*][OH]	35.8	Inconsistent evidence	0.6667	single_structure	chimera_75_25
+3309	POSISO|C15H22O|C10H11|[*][CH3]|[*][CH3]|[*][C](=[CH2])[CH3]|[*][OH]	34.0	Inconsistent evidence	0.6667	single_structure	chimera_75_25
+1609	UNKNOWN_STRUCTURE_32	22.5	Inconsistent evidence	0.25	tanimoto_wcrs	chimera_75_25
+5309	UNKNOWN_STRUCTURE_174	14.2	Structure unknown	0.1	structure_agreement_fallback	chimera_75_25
+6409	UNKNOWN_STRUCTURE_220	14.2	Structure unknown	0.1	structure_agreement_fallback	chimera_75_25
+5909	UNKNOWN_STRUCTURE_203	14.0	Structure unknown	0.1429	structure_agreement_fallback	chimera_75_25
+6209	UNKNOWN_STRUCTURE_210	13.6	Structure unknown	0.1	structure_agreement_fallback	chimera_75_25
+5509	UNKNOWN_STRUCTURE_184	13.2	Structure unknown	0.1111	structure_agreement_fallback	chimera_75_25
+5709	UNKNOWN_STRUCTURE_193	11.5	Structure unknown	0.1	structure_agreement_fallback	chimera_75_25
+705	POSISO|C16H18O9|C15H12O|[*][C](=[O])[OH]|[*][OH]|[*][OH]|[*][OH]|[*][OH]|[*][OH]|[*][OH]	91.3	Consistent evidence	0.9167	single_structure	dropout_50
+2405	POSISO|C14H16N2O2|C10H8N2|[*][CH3]|[*][C](=[O])[O][CH2][CH3]	90.8	Consistent evidence	0.9167	single_structure	dropout_50
+3905	POSISO|C17H20N4O6|C10H3N4|[*][CH2][CH]([OH])[CH]([OH])[CH]([OH])[CH2][OH]|[*][CH3]|[*][CH3]|[*][OH]|[*][OH]	90.0	Consistent evidence	0.9167	single_structure	dropout_50
+1305	POSISO|C11H13N3O3S|C9H5N2OS|[*][CH3]|[*][CH3]|[*][NH2]|[*][OH]|[*][OH]	89.0	Consistent evidence	0.9167	single_structure	dropout_50
+2105	POSISO|C20H23N|C15H12|[*][CH2][CH2][CH2][N]([CH3])[CH3]	88.7	Consistent evidence	0.9167	single_structure	dropout_50
+3605	POSISO|C14H13N3O4S2|C12H6N3S2|[*][CH3]|[*][CH3]|[*][OH]|[*][OH]|[*][OH]|[*][OH]	86.3	Consistent evidence	0.9167	single_structure	dropout_50
+3305	POSISO|C15H22O|C10H11|[*][CH3]|[*][CH3]|[*][C](=[CH2])[CH3]|[*][OH]	85.2	Consistent evidence	0.9167	single_structure	dropout_50
+205	POSISO|C23H28ClN3O5S|C22H25N3S|[*][Cl]|[*][OH]|[*][OH]|[*][OH]|[*][OH]|[*][O][CH3]	84.8	Consistent evidence	0.8333	single_structure	dropout_50
+2705	POSISO|C15H10O2|C15H10O|[*][OH]	82.7	Consistent evidence	0.8333	single_structure	dropout_50
+4905	POSISO|C6H7NO|C6H4|[*][NH2]|[*][OH]	81.5	Consistent evidence	0.8571	single_structure	dropout_50
+1005	POSISO|C11H9NO2|C8H6N|[*][CH]=[CH][C](=[O])[OH]	80.2	Consistent evidence	0.8188	tanimoto_wcrs	dropout_50
+3705	SNEIUMQYRCDYCH	79.8	Inconclusive	0.8333	single_structure	dropout_50
+5005	POSISO|C6H6O4|C4H2O|[*][CH2][OH]|[*][C](=[O])[OH]	77.8	Inconclusive	0.75	single_structure	dropout_50
+4505	NUCLJNSWZCHRKL	76.7	Inconclusive	0.75	single_structure	dropout_50
+1805	POSISO|C10H12O4|C6H3|[*][CH2][C](=[O])[OH]|[*][O][CH3]|[*][O][CH3]	76.6	Inconclusive	0.75	single_structure	dropout_50
+2505	POSISO|C11H14N2O4|C6H4|[*][CH2][CH]([NH][C](=[O])[CH2][NH2])[C](=[O])[OH]|[*][OH]	76.2	Inconclusive	0.75	single_structure	dropout_50
+4705	POSISO|C19H20FNO3|C19H20NO3|[*][F]	73.9	Inconclusive	0.75	single_structure	dropout_50
+3205	POSISO|C25H22O10|C23H12O3|[*][CH2][OH]|[*][OH]|[*][OH]|[*][OH]|[*][OH]|[*][OH]|[*][O][CH3]	73.3	Inconclusive	0.75	tanimoto_wcrs	dropout_50
+1105	POSISO|C5H9NO2|C4H8N|[*][C](=[O])[OH]	61.3	Inconclusive	0.9024	tanimoto_wcrs	dropout_50
+3805	POSISO|C4H4N2O2|C4H4N2|[*][OH]|[*][OH]	54.8	Inconsistent evidence	0.75	single_structure	dropout_50
+805	POSISO|C8H15N7O2S3|C3HNS|[*][CH2][S][CH2][CH2][C]([NH2])=[N][S]([NH2])(=[O])=[O]|[*][N]=[C]([NH2])[NH2]	53.3	Inconsistent evidence	0.6667	single_structure	dropout_50
+2805	POSISO|C8H9NO2|C6H4|[*][NH][C]([CH3])=[O]|[*][OH]	53.1	Inconsistent evidence	0.7176	tanimoto_wcrs	dropout_50
+405	POSISO|C9H12N2O6|C8H6N2O|[*][CH2][OH]|[*][OH]|[*][OH]|[*][OH]|[*][OH]	52.2	Inconsistent evidence	0.6667	tanimoto_wcrs	dropout_50
+1905	QUOGESRFPZDMMT	49.7	Inconsistent evidence	0.6667	single_structure	dropout_50
+4605	POSISO|C26H45NO6S|C17H23|[*][CH3]|[*][CH3]|[*][CH]([CH3])[CH2][CH2][C](=[O])[NH][CH2][CH2][S](=[O])(=[O])[OH]|[*][OH]|[*][OH]	49.1	Inconsistent evidence	0.6667	single_structure	dropout_50
+2305	UNKNOWN_STRUCTURE_57	36.3	Inconsistent evidence	0.6667	single_structure	dropout_50
+4305	POSISO|C9H7NO2|C8H6N|[*][C](=[O])[OH]	35.2	Inconsistent evidence	0.6667	single_structure	dropout_50
+5405	CZOSTDZGCCEZTJ	31.6	Inconsistent evidence	0.1667	tanimoto_wcrs	dropout_50
+6305	UNKNOWN_STRUCTURE_182	14.4	Structure unknown	0.1	structure_agreement_fallback	dropout_50
+6905	UNKNOWN_STRUCTURE_212	14.3	Structure unknown	0.1	structure_agreement_fallback	dropout_50
+5305	UNKNOWN_STRUCTURE_137	14.2	Structure unknown	0.1	structure_agreement_fallback	dropout_50
+6005	UNKNOWN_STRUCTURE_172	14.2	Structure unknown	0.1	structure_agreement_fallback	dropout_50
+7005	UNKNOWN_STRUCTURE_222	14.2	Structure unknown	0.1	structure_agreement_fallback	dropout_50
+6405	UNKNOWN_STRUCTURE_192	14.1	Structure unknown	0.1	structure_agreement_fallback	dropout_50
+1605	UNKNOWN_STRUCTURE_41	13.9	Structure unknown	0.3333	structure_agreement_fallback	dropout_50
+5505	UNKNOWN_STRUCTURE_153	13.2	Structure unknown	0.1111	structure_agreement_fallback	dropout_50
+5705	UNKNOWN_STRUCTURE_162	12.6	Structure unknown	0.1	structure_agreement_fallback	dropout_50
+6505	UNKNOWN_STRUCTURE_202	12.2	Structure unknown	0.1	structure_agreement_fallback	dropout_50
+2010	POSISO|C9H10O4|C6H3|[*][C](=[O])[OH]|[*][O][CH3]|[*][O][CH3]	88.6	Consistent evidence	0.9167	single_structure	chimera_50_50
+4610	POSISO|C26H45NO6S|C17H23|[*][CH3]|[*][CH3]|[*][CH]([CH3])[CH2][CH2][C](=[O])[NH][CH2][CH2][S](=[O])(=[O])[OH]|[*][OH]|[*][OH]	87.8	Consistent evidence	0.9167	single_structure	chimera_50_50
+610	HOKKHZGPKSLGJE	82.9	Consistent evidence	0.8552	tanimoto_wcrs	chimera_50_50
+4310	POSISO|C9H7NO2|C8H6N|[*][C](=[O])[OH]	81.1	Consistent evidence	0.875	tanimoto_wcrs	chimera_50_50
+1910	QUOGESRFPZDMMT	79.8	Inconclusive	0.8914	tanimoto_wcrs	chimera_50_50
+5010	POSISO|C6H6O4|C4H2O|[*][CH2][OH]|[*][C](=[O])[OH]	74.2	Inconclusive	0.7973	tanimoto_wcrs	chimera_50_50
+3410	POSISO|C10H12N4O5|C9H7N4O|[*][CH2][OH]|[*][OH]|[*][OH]|[*][OH]	61.6	Inconclusive	0.9167	single_structure	chimera_50_50
+410	POSISO|C9H12N2O6|C8H6N2O|[*][CH2][OH]|[*][OH]|[*][OH]|[*][OH]|[*][OH]	54.7	Inconsistent evidence	0.75	single_structure	chimera_50_50
+2810	POSISO|C8H9NO2|C6H4|[*][NH][C]([CH3])=[O]|[*][OH]	52.8	Inconsistent evidence	0.8176	tanimoto_wcrs	chimera_50_50
+1010	POSISO|C11H9NO2|C8H6N|[*][CH]=[CH][C](=[O])[OH]	49.6	Inconsistent evidence	0.6667	single_structure	chimera_50_50
+4510	NUCLJNSWZCHRKL	48.7	Inconsistent evidence	0.6667	single_structure	chimera_50_50
+310	POSISO|C16H18O9|C15H12O|[*][C](=[O])[OH]|[*][OH]|[*][OH]|[*][OH]|[*][OH]|[*][OH]|[*][OH]	34.6	Inconsistent evidence	0.6667	single_structure	chimera_50_50
+5910	UNKNOWN_STRUCTURE_96	14.2	Structure unknown	0.1429	structure_agreement_fallback	chimera_50_50
+6410	UNKNOWN_STRUCTURE_113	14.2	Structure unknown	0.1	structure_agreement_fallback	chimera_50_50
+5310	UNKNOWN_STRUCTURE_77	14.1	Structure unknown	0.1	structure_agreement_fallback	chimera_50_50
+5510	UNKNOWN_STRUCTURE_87	13.5	Structure unknown	0.1111	structure_agreement_fallback	chimera_50_50
+6210	UNKNOWN_STRUCTURE_103	12.9	Structure unknown	0.1	structure_agreement_fallback	chimera_50_50
+2102	POSISO|C20H23N|C15H12|[*][CH2][CH2][CH2][N]([CH3])[CH3]	89.5	Consistent evidence	0.9167	single_structure	noise_200
+3902	POSISO|C17H20N4O6|C10H3N4|[*][CH2][CH]([OH])[CH]([OH])[CH]([OH])[CH2][OH]|[*][CH3]|[*][CH3]|[*][OH]|[*][OH]	88.5	Consistent evidence	0.9167	single_structure	noise_200
+1902	QUOGESRFPZDMMT	87.1	Consistent evidence	0.9167	single_structure	noise_200
+3402	POSISO|C16H12O4|C15H8O|[*][OH]|[*][OH]|[*][O][CH3]	87.1	Consistent evidence	0.9167	single_structure	noise_200
+2402	POSISO|C14H16N2O2|C10H8N2|[*][CH3]|[*][C](=[O])[O][CH2][CH3]	86.3	Consistent evidence	0.9167	single_structure	noise_200
+2902	POSISO|C18H16O3|C15H9O|[*][OH]|[*][O][CH]([CH3])[CH3]	86.0	Consistent evidence	0.9167	single_structure	noise_200
+2202	POSISO|C11H16N2O2|C8H8N2O|[*][CH2][CH3]|[*][CH3]|[*][OH]	85.5	Consistent evidence	0.9167	single_structure	noise_200
+3602	POSISO|C14H13N3O4S2|C12H6N3S2|[*][CH3]|[*][CH3]|[*][OH]|[*][OH]|[*][OH]|[*][OH]	85.0	Consistent evidence	0.9167	single_structure	noise_200
+4302	POSISO|C9H7NO2|C8H6N|[*][C](=[O])[OH]	84.8	Consistent evidence	0.9	tanimoto_wcrs	noise_200
+3302	POSISO|C15H22O|C10H11|[*][CH3]|[*][CH3]|[*][C](=[CH2])[CH3]|[*][OH]	83.5	Consistent evidence	0.9167	single_structure	noise_200
+3102	PYGXAGIECVVIOZ	80.3	Consistent evidence	0.8333	single_structure	noise_200
+3702	SNEIUMQYRCDYCH	79.6	Inconclusive	0.8889	tanimoto_wcrs	noise_200
+2002	POSISO|C9H10O4|C6H3|[*][C](=[O])[OH]|[*][O][CH3]|[*][O][CH3]	78.3	Inconclusive	0.8	single_structure	noise_200
+5002	POSISO|C6H6O4|C4H2O|[*][CH2][OH]|[*][C](=[O])[OH]	77.2	Inconclusive	0.8	single_structure	noise_200
+4502	NUCLJNSWZCHRKL	76.1	Inconclusive	0.8	single_structure	noise_200
+2502	POSISO|C11H14N2O4|C6H4|[*][CH2][CH]([NH][C](=[O])[CH2][NH2])[C](=[O])[OH]|[*][OH]	73.5	Inconclusive	0.75	single_structure	noise_200
+3502	POSISO|C19H30O5|C6H2|[*][C](=[O])[O][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH3]|[*][OH]|[*][OH]|[*][OH]	73.0	Inconclusive	0.75	single_structure	noise_200
+4802	POSISO|C8H10O3|C6H3|[*][OH]|[*][O][CH3]|[*][O][CH3]	72.9	Inconclusive	0.75	single_structure	noise_200
+2802	POSISO|C8H9NO2|C6H4|[*][NH][C]([CH3])=[O]|[*][OH]	53.7	Inconsistent evidence	0.8176	tanimoto_wcrs	noise_200
+2302	POSISO|C10H8N2|C8H6N|[*][CH2][C]#[N]	47.1	Inconsistent evidence	0.6667	tanimoto_wcrs	noise_200
+2702	YRRKLBAKDXSTNC	42.4	Inconsistent evidence	0.7	tanimoto_wcrs	noise_200
+1602	UNKNOWN_STRUCTURE_0	21.9	Inconsistent evidence	0.25	tanimoto_wcrs	noise_200
+3711	SNEIUMQYRCDYCH	82.8	Consistent evidence	0.875	single_structure	decoy
+5911	UNKNOWN_STRUCTURE_56	21.4	Structure unknown	0.5	structure_agreement_fallback	decoy
+6011	UNKNOWN_STRUCTURE_58	13.7	Structure unknown	0.1	structure_agreement_fallback	decoy
+5711	UNKNOWN_STRUCTURE_36	13.4	Structure unknown	0.1	structure_agreement_fallback	decoy
+5811	UNKNOWN_STRUCTURE_46	13.1	Structure unknown	0.1	structure_agreement_fallback	decoy
+6211	UNKNOWN_STRUCTURE_68	13.1	Structure unknown	0.1	structure_agreement_fallback	decoy
+5111	UNKNOWN_STRUCTURE_6	12.8	Structure unknown	0.1	structure_agreement_fallback	decoy
+5311	UNKNOWN_STRUCTURE_16	12.4	Structure unknown	0.1	structure_agreement_fallback	decoy
+6411	UNKNOWN_STRUCTURE_88	12.0	Structure unknown	0.1	structure_agreement_fallback	decoy
+6611	UNKNOWN_STRUCTURE_98	11.4	Structure unknown	0.1	structure_agreement_fallback	decoy
+6311	UNKNOWN_STRUCTURE_78	11.2	Structure unknown	0.1	structure_agreement_fallback	decoy
+5611	UNKNOWN_STRUCTURE_26	10.5	Structure unknown	0.1	structure_agreement_fallback	decoy
+700	POSISO|C16H18O9|C15H12O|[*][C](=[O])[OH]|[*][OH]|[*][OH]|[*][OH]|[*][OH]|[*][OH]|[*][OH]	89.3	Consistent evidence	0.9167	single_structure	correct_removed
+1300	POSISO|C11H13N3O3S|C9H5N2OS|[*][CH3]|[*][CH3]|[*][NH2]|[*][OH]|[*][OH]	87.9	Consistent evidence	0.9167	single_structure	correct_removed
+4600	POSISO|C26H45NO6S|C17H23|[*][CH3]|[*][CH3]|[*][CH]([CH3])[CH2][CH2][C](=[O])[NH][CH2][CH2][S](=[O])(=[O])[OH]|[*][OH]|[*][OH]	85.7	Consistent evidence	0.9167	single_structure	correct_removed
+2000	POSISO|C9H10O4|C6H3|[*][C](=[O])[OH]|[*][O][CH3]|[*][O][CH3]	84.6	Consistent evidence	0.8889	single_structure	correct_removed
+3300	POSISO|C15H22O|C10H11|[*][CH3]|[*][CH3]|[*][C](=[CH2])[CH3]|[*][OH]	84.2	Consistent evidence	0.9167	single_structure	correct_removed
+4900	POSISO|C6H7NO|C6H4|[*][NH2]|[*][OH]	81.5	Consistent evidence	0.9042	tanimoto_wcrs	correct_removed
+1500	POSISO|C15H16O9|C14H9O3|[*][CH2][OH]|[*][OH]|[*][OH]|[*][OH]|[*][OH]|[*][OH]	80.5	Consistent evidence	0.75	single_structure	correct_removed
+2100	POSISO|C20H23N|C16H13|[*][CH2][CH2][CH2][NH][CH3]	73.5	Inconclusive	0.8	tanimoto_wcrs	correct_removed
+3200	POSISO|C25H22O10|C23H12O3|[*][CH2][OH]|[*][OH]|[*][OH]|[*][OH]|[*][OH]|[*][OH]|[*][O][CH3]	69.8	Inconclusive	0.6667	tanimoto_wcrs	correct_removed
+2300	POSISO|C10H8N2|C10H8N2|	66.9	Inconclusive	0.6667	tanimoto_wcrs	correct_removed
+1000	POSISO|C11H9NO2|C9H6N|[*][CH2][C](=[O])[OH]	65.5	Inconclusive	0.6513	tanimoto_wcrs	correct_removed
+3400	POSISO|C16H12O4|C15H8O|[*][OH]|[*][OH]|[*][O][CH3]	63.2	Inconclusive	0.6724	tanimoto_wcrs	correct_removed
+400	POSISO|C9H12N2O6|C8H7N2O|[*][CH2][OH]|[*][OH]|[*][OH]|[*][OH]|[*][OH]	62.8	Inconclusive	0.9	tanimoto_wcrs	correct_removed
+4300	POSISO|C9H7NO2|C9H6N|[*][OH]|[*][OH]	61.8	Inconclusive	0.5476	tanimoto_wcrs	correct_removed
+2700	POSISO|C15H10O2|C14H7|[*][CH3]|[*][OH]|[*][OH]	59.0	Inconclusive	0.4462	tanimoto_wcrs	correct_removed
+100	POSISO|C27H31O16|C26H17O5|[*][CH3]|[*][OH]|[*][OH]|[*][OH]|[*][OH]|[*][OH]|[*][OH]|[*][OH]|[*][OH]|[*][OH]|[*][OH]|[*][OH]	58.4	Inconclusive	0.4878	tanimoto_wcrs	correct_removed
+6700	LJARBVLDSOWRJT	56.9	Inconclusive	0.5	tanimoto_wcrs	correct_removed
+1900	VEYYWZRYIYDQJM	52.2	Inconsistent evidence	0.75	single_structure	correct_removed
+2800	POSISO|C8H9NO2|C8H9N|[*][OH]|[*][OH]	44.7	Inconsistent evidence	0.5417	tanimoto_wcrs	correct_removed
+1100	SNDPXSYFESPGGJ	36.5	Inconsistent evidence	0.6667	single_structure	correct_removed
+5000	POSISO|C5H6N2O3|C3H2N2|[*][CH3]|[*][C](=[O])[OH]|[*][OH]	34.7	Inconsistent evidence	0.6667	single_structure	correct_removed
+4000	UNKNOWN_STRUCTURE_110	28.3	Inconsistent evidence	0.1667	tanimoto_wcrs	correct_removed
+1600	UNKNOWN_STRUCTURE_51	26.3	Inconsistent evidence	0.3333	tanimoto_wcrs	correct_removed
+3700	UNKNOWN_STRUCTURE_108	21.6	Structure unknown	0.5	structure_agreement_fallback	correct_removed
+5900	UNKNOWN_STRUCTURE_220	18.1	Structure unknown	0.3333	structure_agreement_fallback	correct_removed
+6300	UNKNOWN_STRUCTURE_253	14.4	Structure unknown	0.1	structure_agreement_fallback	correct_removed
+5200	UNKNOWN_STRUCTURE_153	14.3	Structure unknown	0.1	structure_agreement_fallback	correct_removed
+5300	UNKNOWN_STRUCTURE_163	14.3	Structure unknown	0.1	structure_agreement_fallback	correct_removed
+6900	UNKNOWN_STRUCTURE_311	14.3	Structure unknown	0.1	structure_agreement_fallback	correct_removed
+6000	UNKNOWN_STRUCTURE_223	14.2	Structure unknown	0.1	structure_agreement_fallback	correct_removed
+6400	UNKNOWN_STRUCTURE_263	14.2	Structure unknown	0.1	structure_agreement_fallback	correct_removed
+6600	UNKNOWN_STRUCTURE_281	14.2	Structure unknown	0.1	structure_agreement_fallback	correct_removed
+7000	UNKNOWN_STRUCTURE_321	14.2	Structure unknown	0.1	structure_agreement_fallback	correct_removed
+5600	UNKNOWN_STRUCTURE_190	14.1	Structure unknown	0.1	structure_agreement_fallback	correct_removed
+5400	UNKNOWN_STRUCTURE_173	14.0	Structure unknown	0.125	structure_agreement_fallback	correct_removed
+5800	UNKNOWN_STRUCTURE_210	13.9	Structure unknown	0.1	structure_agreement_fallback	correct_removed
+6100	UNKNOWN_STRUCTURE_233	13.3	Structure unknown	0.1	structure_agreement_fallback	correct_removed
+6200	UNKNOWN_STRUCTURE_243	13.3	Structure unknown	0.1	structure_agreement_fallback	correct_removed
+5500	UNKNOWN_STRUCTURE_181	13.2	Structure unknown	0.1111	structure_agreement_fallback	correct_removed
+5100	UNKNOWN_STRUCTURE_143	12.9	Structure unknown	0.1	structure_agreement_fallback	correct_removed
+6500	UNKNOWN_STRUCTURE_273	12.6	Structure unknown	0.125	structure_agreement_fallback	correct_removed
+5700	UNKNOWN_STRUCTURE_200	12.5	Structure unknown	0.1	structure_agreement_fallback	correct_removed
+6800	UNKNOWN_STRUCTURE_301	8.9	Structure unknown	0.1	structure_agreement_fallback	correct_removed

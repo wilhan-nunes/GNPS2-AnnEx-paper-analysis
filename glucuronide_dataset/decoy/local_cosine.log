@@ -1,0 +1,8 @@
+library spectra within precursor tolerance: 61409
+calibration: 468 control queries with an EB hit; correlation 0.073; |local - EB| <= 0.05 in 53.6%; local lower by > 0.05 in 41.7%
+decoys: 4680 | max local cosine over all decoys: 0.738
+  decoys with local cosine >= 0.3 (>= 4 matched peaks): 50
+  decoys with local cosine >= 0.4 (>= 4 matched peaks): 29
+  decoys with local cosine >= 0.5 (>= 4 matched peaks): 13
+  decoys with local cosine >= 0.6 (>= 4 matched peaks): 7
+  decoys with local cosine >= 0.7 (>= 4 matched peaks): 2

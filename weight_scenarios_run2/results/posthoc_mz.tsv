@@ -1,0 +1,22 @@
+set	scoring	wrong	correct	auc	flag10	flag20
+P3	S0, as run	26	44	0.699	0.115	0.423
+P3	max cosine only, as run	26	44	0.815	0.154	0.715
+P3	S0, QTOF 15 ppm for lipids	26	44	0.705	0.192	0.423
+P3	max cosine only, QTOF 15 ppm for lipids	26	44	0.854	0.285	0.846
+P3	S0, no penalty	26	44	0.706	0.192	0.462
+P3	max cosine only, no penalty	26	44	0.847	0.731	0.808
+P3	cosine baseline	26	44	0.847	0.731	0.808
+P1	S0, as run	5	44	0.573	0.0	0.2
+P1	max cosine only, as run	5	44	0.795	0.0	0.56
+P1	S0, QTOF 15 ppm for lipids	5	44	0.582	0.2	0.2
+P1	max cosine only, QTOF 15 ppm for lipids	5	44	0.841	0.2	0.8
+P1	S0, no penalty	5	44	0.573	0.0	0.0
+P1	max cosine only, no penalty	5	44	0.773	0.6	0.8
+P1	cosine baseline	5	44	0.773	0.6	0.8
+stress	S0, as run	32	218	0.547	0.062	0.188
+stress	max cosine only, as run	32	218	0.629	0.344	0.406
+stress	S0, QTOF 15 ppm for lipids	32	218	0.556	0.125	0.312
+stress	max cosine only, QTOF 15 ppm for lipids	32	218	0.648	0.344	0.406
+stress	S0, no penalty	32	218	0.552	0.094	0.188
+stress	max cosine only, no penalty	32	218	0.66	0.125	0.281
+stress	cosine baseline	32	218	0.66	0.125	0.281

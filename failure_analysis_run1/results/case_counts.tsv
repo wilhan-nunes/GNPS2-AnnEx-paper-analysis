@@ -1,0 +1,10 @@
+set	annotator	cases	correct	unassessed	no hit	wrong
+P3	checker	140	44	38	32	26
+P3	top	140	43	40	32	25
+P3	entropy	140	46	40	32	22
+P1	checker	70	44	16	5	5
+P1	top	70	43	16	5	6
+P1	entropy	70	46	16	5	3
+stress	checker	498	218	93	155	32
+stress	top	498	211	93	155	39
+stress	entropy	498	218	97	155	28

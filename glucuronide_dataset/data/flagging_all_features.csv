@@ -1,0 +1,5 @@
+mode,level,wrong,correct,wrong_flagged_pct,correct_flagged_pct,auc_app,auc_app_lo,auc_app_hi,auc_cosine,auc_cosine_lo,auc_cosine_hi,auc_gap,auc_gap_lo,auc_gap_hi,app_minus_cosine,app_minus_cosine_lo,app_minus_cosine_hi,app_minus_gap,app_minus_gap_lo,app_minus_gap_hi
+pos,formula,10.5,455.5,52.4,25.7,0.652,0.471,0.806,0.69,0.444,0.906,0.656,0.482,0.837,-0.038,-0.281,0.243,-0.004,-0.159,0.169
+pos,exact,95.0,371.0,49.5,20.4,0.668,0.608,0.728,0.673,0.605,0.74,0.648,0.59,0.709,-0.005,-0.084,0.07,0.02,-0.051,0.094
+neg,formula,3.0,263.0,100.0,31.8,0.921,0.785,0.994,0.505,0.056,0.974,0.384,0.358,0.409,0.416,0.013,0.749,0.537,0.401,0.621
+neg,exact,58.2,207.8,50.2,27.6,0.651,0.572,0.73,0.543,0.46,0.623,0.683,0.612,0.751,0.108,0.015,0.205,-0.032,-0.148,0.095

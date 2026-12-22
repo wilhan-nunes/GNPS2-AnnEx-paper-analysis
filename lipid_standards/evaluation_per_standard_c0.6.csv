@@ -1,0 +1,56 @@
+mode,feature,standard,true_class,true_formula,file,ce,hit,n_hits,top_cosine,label,score,app_name,top_name,top_library,app_class,top_class,app_formula,top_formula,app_planar,top_planar,app_has_structure,correct_in_hits
+pos,1,LysoPC(0,glycerophospholipid,C26H54NO7P,Lipid_186_187_pos.mzML,20.0,True,10.0,0.98,Inconsistent evidence,28.9,1-Stearoyl-2-hydroxy-sn-glycero-3-phosph,Spectral Match to 1-Stearoyl-2-hydroxy-s,GNPS-NIST14-MATCHES.mgf,True,True,True,True,False,False,True,False
+pos,2,Glyceryl tripalmitoleate,glyceride,C51H92O6,Lipid_102_103_pos2.mzML,20.0,True,10.0,0.933,Structure unknown,14.1,TG 16:1/16:1/16:1 [M+NH3+H]+,TG 16:1/16:1/16:1 [M+NH3+H]+,PNNL-LIPIDS-POSITIVE.mgf,True,True,False,False,False,False,False,False
+pos,3,PC(16,glycerophospholipid,C42H82NO8P,Lipid_183_185_pos.mzML,20.0,True,10.0,0.974,Structure unknown,14.4,PC 16:0/18:1 [M+H]+,PC 16:0/18:1 [M+H]+,PNNL-LIPIDS-POSITIVE.mgf,True,True,False,False,False,False,False,False
+pos,11,"1,2-Dierucoyl-sn-glycero-3-phosphocholine",glycerophospholipid,C52H100NO8P,Lipid_86_87_pos_160402041449.mzML,60.0,False,,,,,,,,,,,,,,,
+pos,14,Tricaprylin (C8,glyceride,C27H50O6,Lipid_124_132_pos3.mzML,20.0,True,2.0,0.852,Structure unknown,23.1,Glycerol Tri-n-octanoate - 40.0 eV [Unkn,Glycerol Tri-n-octanoate - 40.0 eV [Unkn,BIRMINGHAM-UHPLC-MS-POS.mgf,False,False,False,False,False,False,False,False
+pos,15,Tricaprin (C10,glyceride,C33H62O6,Lipid_124_132_pos3.mzML,20.0,False,,,,,,,,,,,,,,,
+pos,18,Glyceryl trioleate,glyceride,C57H104O6,Lipid_124_132_pos3.mzML,20.0,True,10.0,0.939,Inconsistent evidence,52.9,TG 18:1_18:1_18:1 [M+NH3+H]+,TG 18:1/18:1/18:1 [M+NH3+H]+,PNNL-LIPIDS-POSITIVE.mgf,True,True,True,False,False,False,True,False
+pos,21,TAG(50,glyceride,C53H100O6,Lipid_190_191_pos.mzML,20.0,True,10.0,0.938,Structure unknown,14.1,TG 16:0/16:0/18:1 [M+NH3+H]+,TG 16:0/16:0/18:1 [M+NH3+H]+,PNNL-LIPIDS-POSITIVE.mgf,True,True,False,False,False,False,False,False
+pos,25,D-ribo-Phytosphingosine,sphingolipid,C18H39NO3,Lipid_159_160_pos.mzML,20.0,True,10.0,0.956,Consistent evidence,91.5,Phytosphingosine [M+H]+,Phytosphingosine [M+H]+,MSNLIB-POSITIVE.mgf,True,True,True,True,True,True,True,True
+pos,27,Ceramide (d18,sphingolipid,C36H71NO3,Lipid_163_164_pos.mzML,20.0,False,,,,,,,,,,,,,,,
+pos,40,Ceramide (d18,sphingolipid,C34H67NO3,Lipid_157_158_pos.mzML,20.0,True,2.0,0.811,Inconsistent evidence,44.7,Ceramide (18:1/16:0) [M+H]+,Ceramide (18:1/16:0) [M+H]+,GNPS-LIBRARY.mgf,True,True,True,True,True,True,True,True
+pos,45,Tricaproin (C6,glyceride,C21H38O6,Lipid_124_132_pos3.mzML,20.0,True,7.0,0.897,Consistent evidence,86.6,Tricaproin [M+NH3+H]+,Tricaproin [M+NH3+H]+,BIRMINGHAM-UHPLC-MS-POS.mgf,True,True,True,True,True,True,True,True
+pos,58,C18 Dihydroceramide (d18,sphingolipid,C36H73NO3,Lipid_153_154_pos.mzML,20.0,True,10.0,0.952,Structure unknown,14.2,Cer(d18:0/18:0); [M+H]+ C36H74N1O3 [M+H],Cer(d18:0/18:0); [M+H]+ C36H74N1O3 [M+H],PNNL-LIPIDS-POSITIVE.mgf,True,True,False,False,False,False,False,False
+pos,67,"1,2-Dierucoyl-sn-glycero-3-phosphoethanolamine",glycerophospholipid,C49H94NO8P,Lipid_86_87_pos_160402041449.mzML,60.0,False,,,,,,,,,,,,,,,
+pos,75,CL(61,glycerophospholipid,C70H134O17P2,Lipid_199_pos-410.mzML,20.0,False,,,,,,,,,,,,,,,
+pos,82,CL(57,glycerophospholipid,C66H120O17P2,Lipid_199_pos-410.mzML,20.0,False,,,,,,,,,,,,,,,
+pos,146,Lactosyl(ß) C12 Ceramide,sphingolipid,C30H59NO3,Lipid_197_pos-411.mzML,20.0,False,,,,,,,,,,,,,,,
+pos,187,MAG,other long-chain,C21H40O4,Lipid_190_191_pos.mzML,20.0,False,,,,,,,,,,,,,,,
+pos,246,Glyceryl trimyristate,glyceride,C45H86O6,Lipid_std82_123_mix_vendor_100xDil.mzML,35.0,True,1.0,0.736,Structure unknown,24.8,TAG(14:0/14:0/14:0) [M+NH4]+,TAG(14:0/14:0/14:0) [M+NH4]+,USER-CONTRIBUTED-GNPS2.mgf,True,True,False,False,False,False,False,False
+pos,339,Lactosyl (ß) C12 Ceramide,sphingolipid,C42H79NO13,Lipid_197_pos-411.mzML,20.0,False,,,,,,,,,,,,,,,
+pos,340,SPHINGOMYELIN,glycerophospholipid,C41H84N2O6P,Lipid_161_162_pos.mzML,20.0,True,10.0,0.972,Structure unknown,14.4,SM(d18:1/18:0); [M+H]+ C41H84N2O6P1 [M+H,SM(d18:1/18:0); [M+H]+ C41H84N2O6P1 [M+H,PNNL-LIPIDS-POSITIVE.mgf,False,False,False,False,False,False,False,False
+pos,416,Phytosphingosine-1-P,sphingoid base phosphate,C18H40NO6P,Lipid_155_156_pos.mzML,20.0,False,,,,,,,,,,,,,,,
+pos,433,PE(18,glycerophospholipid,C41H82NO8P,Lipid_Std_mix_pos_82_99-379.mzML,40.0,True,1.0,0.619,Structure unknown,16.9,MGDG(32:0) [M+NH4]+,MGDG(32:0) [M+NH4]+,USER-CONTRIBUTED-GNPS2.mgf,False,False,False,False,False,False,False,False
+pos,522,N-C18,sphingolipid,C36H73NO4,Lipid_163_164_pos.mzML,20.0,False,,,,,,,,,,,,,,,
+pos,557,Tripalmitin,glyceride,C51H98O6,Lipid_std82_123_mix_vendor_100xDil.mzML,35.0,True,1.0,0.641,Structure unknown,24.0,TAG(16:0/16:0/16:0) [M+NH4]+,TAG(16:0/16:0/16:0) [M+NH4]+,USER-CONTRIBUTED-GNPS2.mgf,True,True,False,False,False,False,False,False
+pos,580,Sphingosine (C17 base),sphingolipid,C17H35NO2,Lipid_197_pos-411.mzML,20.0,True,3.0,0.98,Consistent evidence,84.3,C17 Sphingosine [M+H]+,C17 Sphingosine [M+H]+,GNPS-NIST14-MATCHES.mgf,True,True,True,True,True,True,True,True
+pos,771,Glucosyl(ß) C12 Ceramide,sphingolipid,C30H60NO6P,Lipid_197_pos-411.mzML,20.0,False,,,,,,,,,,,,,,,
+pos,1636,Sphingosine-1-Phosphate (C17 base),sphingoid base phosphate,C17H36NO5P,Lipid_197_pos-411.mzML,20.0,False,,,,,,,,,,,,,,,
+pos,1674,Sphinganine-1-phosphate (C17 base),sphingoid base phosphate,C17H38NO5P,Lipid_197_pos-411.mzML,20.0,False,,,,,,,,,,,,,,,
+pos,1832,DOCOSAHEXAENOIC ACID,fatty acid,C22H32O2,Lipid_114_115_pos6.mzML,20.0,False,,,,,,,,,,,,,,,
+pos,2569,Cerebroside,sphingolipid,C40H77NO8,Lipid_161_162_pos.mzML,20.0,True,10.0,0.969,Structure unknown,14.3,SM(d18:1/17:0); [M+H]+ C40H82N2O6P1 [M+H,SM(d18:1/17:0); [M+H]+ C40H82N2O6P1 [M+H,PNNL-LIPIDS-POSITIVE.mgf,True,True,False,False,False,False,False,False
+pos,3220,Myristic acid,fatty acid,C14H28O2,Lipid_122_123_pos2.mzML,20.0,True,4.0,0.632,Inconclusive,76.6,Sclareolide [M+H]+,Sclareolide [M+H]+,BERKELEY-LAB.mgf,False,False,False,False,False,False,True,False
+pos,19855,Sphinganine (d18,sphingolipid,C18H39NO2,Lipid_std82_123_mix_vendor_100xDil.mzML,35.0,False,,,,,,,,,,,,,,,
+pos,37545,Pentadecanoic acid,fatty acid,C15H30O2,Lipid_104_105_pos3.mzML,20.0,False,,,,,,,,,,,,,,,
+neg,2,Myristic acid,fatty acid,C14H28O2,Dipali_Lipid_std_7PC_liver_neg-468.mzML,33.33,False,,,,,,,,,,,,,,,
+neg,4,Stearic acid,fatty acid,C18H36O2,Dipali_Lipid_std_7PC_liver_neg-468.mzML,33.33,False,,,,,,,,,,,,,,,
+neg,5,Palmitic acid,fatty acid,C16H32O2,Dipali_Lipid_std_7PC_liver_neg-468.mzML,33.33,False,,,,,,,,,,,,,,,
+neg,6,"1,2-Dierucoyl-sn-glycero-3-phosphoethanolamine",glycerophospholipid,C49H94NO8P,Lipid_Std_mix_neg_82_99-383.mzML,40.0,False,,,,,,,,,,,,,,,
+neg,8,"1,2-Dierucoyl-sn-glycero-3-phosphocholine",glycerophospholipid,C52H100NO8P,Lipid_Std_mix_neg_82_99-383.mzML,40.0,False,,,,,,,,,,,,,,,
+neg,11,MAG,other long-chain,C21H40O4,Lipid_Std_mix_neg_82_99-383.mzML,40.0,False,,,,,,,,,,,,,,,
+neg,38,PE(18,glycerophospholipid,C41H82NO8P,Lipid_Std_mix_neg_82_99-383.mzML,40.0,True,1.0,0.794,Structure unknown,27.3,"(2-aminoethoxy)[2,3-bis(octadecanoyloxy)","(2-aminoethoxy)[2,3-bis(octadecanoyloxy)",GNPS-LIBRARY.mgf,False,False,False,False,False,False,False,False
+neg,67,Pentadecanoic acid,fatty acid,C15H30O2,Dipali_Lipid_std_7PC_liver_neg-468.mzML,33.33,False,,,,,,,,,,,,,,,
+neg,82,Heneicosanoic acid,fatty acid,C21H42O2,Dipali_Lipid_std_7PC_liver_neg-468.mzML,33.33,False,,,,,,,,,,,,,,,
+neg,117,Lignoceric acid,fatty acid,C24H48O2,Dipali_Lipid_std_7PC_liver_neg-468.mzML,33.33,False,,,,,,,,,,,,,,,
+neg,126,Petroselinic acid 1,fatty acid,C18H34O2,Dipali_Lipid_std_7PC_liver_neg-468.mzML,33.33,False,,,,,,,,,,,,,,,
+neg,155,PC(16,glycerophospholipid,C42H82NO8P,Dipali_Lipid_std_7PC_liver_neg-468.mzML,33.33,True,2.0,0.748,Inconsistent evidence,52.3,PC 34:1 [M+CH3COOH-H]-,PC 34:1 [M+CH3COOH-H]-,MASSBANK.mgf,True,True,True,True,True,True,True,True
+neg,202,Arachidic acid,fatty acid,C20H40O2,Dipali_Lipid_std_7PC_liver_neg-468.mzML,33.33,False,,,,,,,,,,,,,,,
+neg,231,Tridecanoic acid,fatty acid,C13H26O2,Dipali_Lipid_std_7PC_liver_neg-468.mzML,33.33,False,,,,,,,,,,,,,,,
+neg,252,TRICOSANOIC ACID,fatty acid,C23H46O2,Dipali_Lipid_std_7PC_liver_neg-468.mzML,33.33,False,,,,,,,,,,,,,,,
+neg,265,Behenic acid,fatty acid,C22H44O2,Dipali_Lipid_std_7PC_liver_neg-468.mzML,33.33,False,,,,,,,,,,,,,,,
+neg,294,Glucosyl(ß) C12 Ceramide,sphingolipid,C30H60NO6P,Lipid_Std_mix_neg_Avanti_197-386.mzML,40.0,False,,,,,,,,,,,,,,,
+neg,534,HEPTADECANOATE,fatty acid,C17H34O2,Dipali_Lipid_std_7PC_liver_neg-468.mzML,33.33,False,,,,,,,,,,,,,,,
+neg,1447,Arachidonic acid,fatty acid,C20H32O2,Dipali_Lipid_std_7PC_liver_neg-468.mzML,33.33,False,,,,,,,,,,,,,,,
+neg,1664,Lactosyl (ß) C12 Ceramide,sphingolipid,C42H79NO13,Dipali_Lipid_std_7PC_liver_neg-468.mzML,33.33,False,,,,,,,,,,,,,,,
+neg,1891,LAUROYLCARNITINE,acylcarnitine,C19H37NO4,PG_std_Neg_50ppm_fresh-450.mzML,30.0,False,,,,,,,,,,,,,,,

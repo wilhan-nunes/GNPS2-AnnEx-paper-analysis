@@ -1,0 +1,8 @@
+	correct_consistent	wrong_consistent	wrong_other	maximum
+support_fraction	36.2	35.3	22.7	40.0
+tanimoto_score	13.6	13.4	9.7	15.0
+cosine_consistency	19.2	19.1	16.7	20.0
+max_cosine	14.3	13.0	12.7	15.0
+shared_peaks_score	2.9	2.0	2.2	5.0
+library_diversity_score	3.2	2.0	1.5	5.0
+cases	25.0	11.0	15.0	

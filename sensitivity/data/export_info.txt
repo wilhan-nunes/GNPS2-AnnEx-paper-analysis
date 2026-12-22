@@ -1,0 +1,4 @@
+app sha256: d7dd36c4849089be8d0cc8c67e2af5a0bcddf1b48028aeaab4e58679092ea3b9
+exported: 2026-11-30
+standards: task fe83e1b8c6a0494f85eaf6933f6d4bdf; Scored 185 scan(s).; RDKit.js 2026.09.3
+plusrise: task b22ff1bc41624e29a28cf6e12fe17ad5; Scored 1348 scan(s).; RDKit.js 2026.09.3

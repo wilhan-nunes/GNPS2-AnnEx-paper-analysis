@@ -1,0 +1,7 @@
+set	evidence_class	cases	correct	share_correct	lo	hi
+P1	Consistent evidence	29	25	0.862	0.724	0.966
+P1	Inconclusive	14	14	1.0	1.0	1.0
+P1	Inconsistent evidence	6	5	0.833	0.5	1.0
+P3	Consistent evidence	36	25	0.694	0.525	0.871
+P3	Inconclusive	24	14	0.583	0.4	0.76
+P3	Inconsistent evidence	10	5	0.5	0.2	0.8

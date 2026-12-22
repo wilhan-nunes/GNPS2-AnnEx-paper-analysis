@@ -1,0 +1,49 @@
+compound_id,name,PLATE,NROW,NCOL,samples,confidence,expected_from_platemap
+37,GLYCINE,1,D,1,1. PoolE_neg,D - not detected in target sample,1. PoolD_neg
+38,METHIONINE,1,D,2,1. PoolE_neg,C - present but not specific,1. PoolD_neg
+39,TETRAHYDROFOLATE,1,D,3,1. PoolE_neg,D - not detected in target sample,1. PoolD_neg
+40,2-PHOSPHOGLYCERATE,1,D,4,1. PoolE_neg,"A - specific, confirmed",1. PoolD_neg
+41,METHYLTHIOADENOSINE,1,D,5,1. PoolE_neg,"A - specific, confirmed",1. PoolD_neg
+42,THYMIDINE,1,D,6,1. PoolE_neg,"A - specific, confirmed",1. PoolD_neg
+43,CYS-GLY,1,D,7,1. PoolE_neg,"B - specific, single adduct",1. PoolD_neg
+44,AMINOISOBUTANOATE,1,D,8,1. PoolE_neg,C - present but not specific,1. PoolD_neg
+45,GULOSE,1,D,9,1. PoolE_neg,"A - specific, confirmed",1. PoolD_neg
+46,XANTHINE,1,D,10,1. PoolE_neg,"A - specific, confirmed",1. PoolD_neg
+47,DIHYDROFOLATE,1,D,11,1. PoolE_neg,D - not detected in target sample,1. PoolD_neg
+48,CYSTINE,1,D,12,1. PoolE_neg,C - present but not specific,1. PoolD_neg
+49,L-ALANINE,1,E,1,1. PoolD_neg,C - present but not specific,1. PoolE_neg
+50,DIETHANOLAMINE,1,E,2,1. PoolD_neg,D - not detected in target sample,1. PoolE_neg
+51,URIDINE MONOPHOSPHATE,1,E,3,1. PoolD_neg,C - present but not specific,1. PoolE_neg
+52,PROLINE,1,E,4,1. PoolD_neg,D - not detected in target sample,1. PoolE_neg
+53,THYMINE,1,E,5,1. PoolD_neg,"B - specific, single adduct",1. PoolE_neg
+54,SUCCINATE SEMIALDEHYDE,1,E,6,1. PoolD_neg,D - not detected in target sample,1. PoolE_neg
+55,LACTATE,1,E,7,1. PoolD_neg,C - present but not specific,1. PoolE_neg
+56,URIDINE,1,E,8,1. PoolD_neg,"A - specific, confirmed",1. PoolE_neg
+57,FRUCTOSE BISPHOSPHATE,1,E,9,1. PoolD_neg,"B - specific, single adduct",1. PoolE_neg
+58,CARNOSINE,1,E,10,1. PoolD_neg,"A - specific, confirmed",1. PoolE_neg
+59,NICOTINAMIDE,1,E,11,1. PoolD_neg,D - not detected in target sample,1. PoolE_neg
+60,SHIKIMATE,1,E,12,1. PoolD_neg,"A - specific, confirmed",1. PoolE_neg
+169,NICOTINIC ACID ADENINE DINUCLEOTIDE PHOSPHATE,2,G,1,2. PoolG_neg_20230316211343,"B - specific, single adduct",2. PoolG_neg
+170,N-ACETYLASPARAGINE,2,G,2,2. PoolG_neg_20230316211343,"A - specific, confirmed",2. PoolG_neg
+171,PIPECOLATE,2,G,3,2. PoolG_neg_20230316211343,D - not detected in target sample,2. PoolG_neg
+172,GLUCOSE 6-PHOSPHATE,2,G,4,2. PoolG_neg_20230316211343,C - present but not specific,2. PoolG_neg
+173,NADP,2,G,5,2. PoolG_neg_20230316211343,"A - specific, confirmed",2. PoolG_neg
+174,6-PHOSPHOGLUCONATE,2,G,6,2. PoolG_neg_20230316211343,"A - specific, confirmed",2. PoolG_neg
+175,ISOPENTENYL PYROPHOSPHATE,2,G,7,2. PoolG_neg_20230316211343,"B - specific, single adduct",2. PoolG_neg
+176,GUANOSINE TRIPHOSPHATE,2,G,8,2. PoolG_neg_20230316211343,D - not detected in target sample,2. PoolG_neg
+177,DTDP-D-GLUCOSE,2,G,9,2. PoolG_neg_20230316211343,"A - specific, confirmed",2. PoolG_neg
+178,AGMATINE SULFATE,2,G,10,2. PoolG_neg_20230316211343,D - not detected in target sample,2. PoolG_neg
+179,GLYCOLALDEHYDE DIMER,2,G,11,2. PoolG_neg_20230316211343,D - not detected in target sample,2. PoolG_neg
+180,DGTP,2,G,12,2. PoolG_neg_20230316211343,D - no matching m/z,2. PoolG_neg
+517,OXOGLUTARATE,6,D,1,6. PoolC_Neg_20240416210252,"B - specific, single adduct",6. PoolD_neg
+518,ETHYL 3-INDOLEACETATE,6,D,2,6. PoolC_Neg_20240416210252,D - not detected in target sample,6. PoolD_neg
+519,"3-ALPHA,11-BETA,17,21-TETRAHYDROXY- 5-BETA-PREGNAN-20-ONE",6,D,3,6. PoolC_Neg_20240416210252,"A - specific, confirmed",6. PoolD_neg
+520,"N,N-DIMETHYL-1,4-PHENYLENEDIAMINE",6,D,4,6. PoolC_Neg_20240416210252,D - not detected in target sample,6. PoolD_neg
+521,HOMOGENTISATE,6,D,5,6. PoolC_Neg_20240416210252,"A - specific, confirmed",6. PoolD_neg
+522,INDOLEACETALDEHYDE,6,D,6,6. PoolC_Neg_20240416210252,"B - specific, single adduct",6. PoolD_neg
+523,4-HYDROXY-3-METHOXYPHENYLGLYCOL,6,D,7,6. PoolC_Neg_20240416210252,C - present but not specific,6. PoolD_neg
+524,3-HYDROXYPHENYLACETATE,6,D,8,6. PoolC_Neg_20240416210252,"A - specific, confirmed",6. PoolD_neg
+525,4-METHYLCATECHOL,6,D,9,6. PoolC_Neg_20240416210252,C - present but not specific,6. PoolD_neg
+526,PYRIDOXAL,6,D,10,6. PoolC_Neg_20240416210252,"A - specific, confirmed",6. PoolD_neg
+527,SALICYLATE,6,D,11,6. PoolC_Neg_20240416210252,"B - specific, single adduct",6. PoolD_neg
+528,SEBACATE,6,D,12,6. PoolC_Neg_20240416210252,"A - specific, confirmed",6. PoolD_neg

@@ -1,0 +1,61 @@
+compound,level,category,rate
+Hippurate,organism,algae,0.022
+Hippurate,organism,fungi,0.097
+Hippurate,organism,pool_QC,0.347
+Hippurate,organism,plant,0.498
+Hippurate,organism,environmental,0.633
+Hippurate,organism,missing value,0.817
+Hippurate,organism,culture_fungal,1.454
+Hippurate,organism,blank_analysis,1.77
+Hippurate,organism,blank_QC,1.921
+Hippurate,organism,blank_extraction,3.474
+Hippurate,organism,animal,4.085
+Hippurate,organism,built_environment,5.161
+Hippurate,organism,food,6.955
+Hippurate,organism,reference material,8.179
+Hippurate,organism,beverage,12.968
+Hippurate,tissue,gallbladder,1.316
+Hippurate,tissue,esophagus,1.807
+Hippurate,tissue,feces,2.107
+Hippurate,tissue,alveolar system,2.743
+Hippurate,tissue,bile,3.004
+Hippurate,tissue,placenta,4.918
+Hippurate,tissue,anal region,5.714
+Hippurate,tissue,adrenal gland,6.0
+Hippurate,tissue,semen,6.452
+Hippurate,tissue,saliva,7.992
+Hippurate,tissue,blood serum,8.806
+Hippurate,tissue,vagina,10.256
+Hippurate,tissue,kidney,13.55
+Hippurate,tissue,urine,16.48
+Hippurate,tissue,milk,37.297
+Histamine,organism,culture_fungal,0.0
+Histamine,organism,culture_bacterial,0.0
+Histamine,organism,reference material,0.0
+Histamine,organism,blank_extraction,0.0
+Histamine,organism,blank_culturemedia,0.0
+Histamine,organism,beverage,0.0
+Histamine,organism,built_environment,0.0
+Histamine,organism,environmental,0.008
+Histamine,organism,blank_analysis,0.009
+Histamine,organism,algae,0.027
+Histamine,organism,blank_QC,0.038
+Histamine,organism,fungi,0.048
+Histamine,organism,missing value,0.053
+Histamine,organism,plant,0.056
+Histamine,organism,animal,0.205
+Histamine,tissue,blood serum,0.012
+Histamine,tissue,liver,0.015
+Histamine,tissue,brain,0.031
+Histamine,tissue,heart,0.039
+Histamine,tissue,blood plasma,0.039
+Histamine,tissue,milk,0.073
+Histamine,tissue,saliva,0.118
+Histamine,tissue,feces,0.142
+Histamine,tissue,epithelial cell,0.148
+Histamine,tissue,missing value,0.149
+Histamine,tissue,skin of trunk,0.221
+Histamine,tissue,root,0.372
+Histamine,tissue,bone tissue,3.309
+Histamine,tissue,ovary,3.773
+Histamine,tissue,head,29.791

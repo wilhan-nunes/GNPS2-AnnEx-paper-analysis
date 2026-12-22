@@ -1,0 +1,21 @@
+dataset,penalty,tolerance,changed_vs_current_pct,Consistent,Inconclusive,Inconsistent,Structure unknown
+standards,none,5,16.2,160,22,3,0
+standards,step,2,33.5,76,98,11,0
+standards,step,5,0.0,130,52,3,0
+standards,step,15,16.2,160,22,3,0
+standards,step,25,16.2,160,22,3,0
+standards,gaussian,2,14.6,157,25,3,0
+standards,gaussian,5,15.7,159,23,3,0
+standards,gaussian,15,16.2,160,22,3,0
+standards,gaussian,25,16.2,160,22,3,0
+standards,exponential,5,64.9,45,102,38,0
+plusrise,none,5,9.9,645,355,296,52
+plusrise,step,2,24.9,329,518,449,52
+plusrise,step,5,0.0,555,401,340,52
+plusrise,step,15,6.5,616,367,313,52
+plusrise,step,25,7.3,621,368,307,52
+plusrise,gaussian,2,5.3,586,397,313,52
+plusrise,gaussian,5,6.5,610,378,308,52
+plusrise,gaussian,15,7.3,620,370,306,52
+plusrise,gaussian,25,8.1,626,368,302,52
+plusrise,exponential,5,44.7,150,583,563,52

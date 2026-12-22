@@ -1,0 +1,13 @@
+penalty,evidence_class,matching,not_matching
+none,Consistent,158,2
+none,Inconclusive,19,3
+none,Inconsistent,3,0
+step,Consistent,130,0
+step,Inconclusive,47,5
+step,Inconsistent,3,0
+gaussian,Consistent,158,1
+gaussian,Inconclusive,19,4
+gaussian,Inconsistent,3,0
+exponential,Consistent,45,0
+exponential,Inconclusive,101,1
+exponential,Inconsistent,34,4

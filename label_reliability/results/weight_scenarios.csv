@@ -1,0 +1,43 @@
+set,scenario,labels_changed_pct,auc,wrong_flagged_80_pct,correct_flagged_80_pct,auc_change,sensitive
+glucuronide pos,default,0.0,0.666,48.4,20.8,0.0,False
+glucuronide pos,support_fraction +20%,3.4,0.668,47.4,21.8,0.002,False
+glucuronide pos,support_fraction -20%,2.4,0.665,46.3,20.2,-0.001,False
+glucuronide pos,cosine_consistency +20%,3.9,0.665,44.2,20.2,-0.001,False
+glucuronide pos,cosine_consistency -20%,5.2,0.669,48.4,22.9,0.003,False
+glucuronide pos,max_cosine +20%,2.1,0.669,47.4,20.5,0.003,False
+glucuronide pos,max_cosine -20%,3.0,0.663,47.4,21.8,-0.003,False
+glucuronide pos,tanimoto_score +20%,1.9,0.666,47.4,21.6,0.0,False
+glucuronide pos,tanimoto_score -20%,0.2,0.666,48.4,20.8,0.0,False
+glucuronide pos,shared_peaks_score +20%,1.1,0.663,47.4,21.6,-0.003,False
+glucuronide pos,shared_peaks_score -20%,1.1,0.669,47.4,20.2,0.003,False
+glucuronide pos,library_diversity_score +20%,1.3,0.665,48.4,22.1,-0.001,False
+glucuronide pos,library_diversity_score -20%,1.7,0.666,46.3,19.9,0.0,False
+glucuronide pos,equal weights,24.0,0.625,62.1,41.0,-0.041,True
+glucuronide neg,default,0.0,0.652,50.9,28.2,0.0,False
+glucuronide neg,support_fraction +20%,1.5,0.654,50.9,28.2,0.002,False
+glucuronide neg,support_fraction -20%,3.4,0.651,50.9,27.3,-0.001,False
+glucuronide neg,cosine_consistency +20%,4.5,0.653,50.9,25.8,0.001,False
+glucuronide neg,cosine_consistency -20%,3.4,0.652,50.9,30.1,0.0,False
+glucuronide neg,max_cosine +20%,3.4,0.652,50.9,26.8,0.0,False
+glucuronide neg,max_cosine -20%,1.5,0.653,50.9,29.2,0.001,False
+glucuronide neg,tanimoto_score +20%,0.0,0.653,50.9,28.2,0.001,False
+glucuronide neg,tanimoto_score -20%,0.8,0.653,50.9,28.2,0.001,False
+glucuronide neg,shared_peaks_score +20%,1.9,0.651,50.9,28.7,-0.001,False
+glucuronide neg,shared_peaks_score -20%,1.5,0.656,50.9,27.3,0.004,False
+glucuronide neg,library_diversity_score +20%,1.9,0.654,50.9,30.1,0.002,False
+glucuronide neg,library_diversity_score -20%,2.3,0.651,50.9,25.8,-0.001,False
+glucuronide neg,equal weights,35.3,0.648,77.2,58.4,-0.004,True
+PlusRise,default,0.0,,,,,False
+PlusRise,support_fraction +20%,1.9,,,,,False
+PlusRise,support_fraction -20%,2.2,,,,,False
+PlusRise,cosine_consistency +20%,2.8,,,,,False
+PlusRise,cosine_consistency -20%,6.0,,,,,False
+PlusRise,max_cosine +20%,2.4,,,,,False
+PlusRise,max_cosine -20%,1.8,,,,,False
+PlusRise,tanimoto_score +20%,0.5,,,,,False
+PlusRise,tanimoto_score -20%,1.1,,,,,False
+PlusRise,shared_peaks_score +20%,1.9,,,,,False
+PlusRise,shared_peaks_score -20%,1.0,,,,,False
+PlusRise,library_diversity_score +20%,1.9,,,,,False
+PlusRise,library_diversity_score -20%,1.2,,,,,False
+PlusRise,equal weights,31.3,,,,,True

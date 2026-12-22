@@ -1,0 +1,17 @@
+scenario	more_at_10_and_20	worst_subgroup	worst_change	verdict
+A1	False	support_libraries=3+	0.0	fails
+A2	True	support_libraries=3+	-0.01	candidate
+A3	False	fragments=<=6	0.0	fails
+A4	False	support_libraries=3+	-0.01	fails
+A5	True	support_libraries=3+	-0.021	candidate
+B1c	False	support_libraries=3+	-0.01	fails
+B1e	False	support_libraries=3+	-0.01	fails
+B2c	False	unchanged only	0.0	fails
+B2e	False	support_libraries=3+	-0.01	fails
+B3c	False	unchanged only	0.0	fails
+B3e	False	fragments=<=6	0.0	fails
+B4c	False	fragments=>6	-0.006	fails
+B4e	False	fragments=<=6	0.0	fails
+B5	False	fragments=<=6	0.0	fails
+B6c	True	support_libraries=1	0.014	supported
+B6e	True	support_libraries=3+	-0.01	candidate

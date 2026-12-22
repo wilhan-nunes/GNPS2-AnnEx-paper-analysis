@@ -1,0 +1,661 @@
+condition,query,family,cls,chain_resolved,compound,name,hit,n_hits,label,score,app_class,top_class,app_formula,top_formula,app_planar,top_planar,app_has_structure,correct_in_hits,f_app,f_cosine,f_gap,app_library
+present,1,GNPS-LIBRARY,acylcarnitine,False,FUJLYHJROOYKRA,LAUROYLCARNITINE - 40.0 eV M+H,True,10.0,Consistent evidence,94.2,True,True,True,True,True,True,True,True,5.799999999999997,0.03720000000000001,-1.0,GNPS-EMBL-MCF.mgf
+present,2,GNPS-LIBRARY,acylcarnitine,False,MJLXQSQYKZWZCB,Linoleyl Carnitine M+H,False,,,,,,,,,,,,,,,
+present,3,GNPS-LIBRARY,acylcarnitine,False,XOMRRQXKHMYMOC,Palmitoylcarnitine -  eV M+H,True,10.0,Consistent evidence,94.5,True,True,True,True,True,True,True,True,5.5,0.019000000000000017,-1.0,GNPS-MSMLS.mgf
+present,4,GNPS-LIBRARY,fatty acid,False,ABFLXZVYEZUBTD,Nicotianoside IV M+NH4,False,,,,,,,,,,,,,,,
+present,5,GNPS-LIBRARY,fatty acid,False,AQVOANKSGFAANH,4-hydroxy-3-tetratrenylbenzoic acid M+H,False,,,,,,,,,,,,,,,
+present,6,GNPS-LIBRARY,fatty acid,False,CMVHSAVSHMJYIU,"Dereplicator Identification - 6-(2,12-Dihydroxytridecyl)-2,4-dihydroxybenzoic_acid_12'-Deoxy,_4-Me_ether,_2'-Ac M+H",False,,,,,,,,,,,,,,,
+present,7,GNPS-LIBRARY,fatty acid,False,CSDAKHXEYAPDJI,N-(3-hydroxytetradecanoyl)-L-phenylalanine M+H,True,1.0,Inconclusive,55.5,True,True,True,True,True,True,True,True,44.5,0.04059999999999997,-1.0,3-HYDROXY-ACYL-AMIDES-LIBRARY.mgf
+present,8,GNPS-LIBRARY,fatty acid,False,CUOJDWBMJMRDHN,Plipastatin M+H,False,,,,,,,,,,,,,,,
+present,9,GNPS-LIBRARY,fatty acid,False,DTOSIQBPPRVQHS,Linolenic acid M+H,False,,,,,,,,,,,,,,,
+present,10,GNPS-LIBRARY,fatty acid,False,FOFMDMVEJPEQQX,Putative orfamide G M+H,False,,,,,,,,,,,,,,,
+present,11,GNPS-LIBRARY,fatty acid,False,FWGUGBNIAQFVCD,Arylomycin A4 M+H,False,,,,,,,,,,,,,,,
+present,12,GNPS-LIBRARY,fatty acid,False,GVPNSEUJUHCMNP,Lichenysin C15 M+H,True,1.0,Inconsistent evidence,53.3,True,True,True,True,False,False,True,False,46.7,0.15849999999999997,-1.0,DEREPLICATOR_IDENTIFIED_LIBRARY.mgf
+present,13,GNPS-LIBRARY,fatty acid,False,HHXMOTDTSDYYEI,4-Oxododecanedioic acid M+H,False,,,,,,,,,,,,,,,
+present,14,GNPS-LIBRARY,fatty acid,False,HPBKRTWLUQRMNA,Surfactin D M+H,False,,,,,,,,,,,,,,,
+present,15,GNPS-LIBRARY,fatty acid,False,INBIYAAZYRMBMY,(E)-octadec-5-enoylhomoserine M+H,True,3.0,Inconclusive,71.8,True,True,True,True,False,False,True,False,28.200000000000003,0.12090000000000001,0.07469999999999999,ECG-ACYL-AMIDES-C4-C24-LIBRARY.mgf
+present,16,GNPS-LIBRARY,fatty acid,False,JQXGCBKGIBTCHY,2-Hydroxylinolenic acid M+H,False,,,,,,,,,,,,,,,
+present,17,GNPS-LIBRARY,fatty acid,False,KXSOIYZLDANCPG,3-(myristoyloxy)palmitoyl lysine from Cohen et al Nature 549 48 53 2017 M+H,False,,,,,,,,,,,,,,,
+present,18,GNPS-LIBRARY,fatty acid,False,LLSJTZKYHAGGNT,BCFA_1 M+H,False,,,,,,,,,,,,,,,
+present,19,GNPS-LIBRARY,fatty acid,False,MFLIZIZGXXFQSC,Lichenysin C14 M+H,False,,,,,,,,,,,,,,,
+present,20,GNPS-LIBRARY,fatty acid,False,MGUXKTPWMQWLJV,Xanthomonic Acid M+H,False,,,,,,,,,,,,,,,
+present,21,GNPS-LIBRARY,fatty acid,False,MRUAUOIMASANKQ,Cocamidopropyl betaine M+H,True,10.0,Inconsistent evidence,47.7,True,True,True,False,False,False,True,False,52.3,0.0383,-0.0,MULTIPLEX-SYNTHESIS-LIBRARY-ALL-PARTITION-3.mgf
+present,22,GNPS-LIBRARY,fatty acid,False,MYAXJEBANUBRMO,(3-hydroxydodecanoyl)homoserine M+H,True,1.0,Inconsistent evidence,54.4,True,True,True,True,False,False,True,False,45.6,0.021599999999999953,-1.0,3-HYDROXY-ACYL-AMIDES-LIBRARY.mgf
+present,23,GNPS-LIBRARY,fatty acid,False,MZFBXPBSKNBNBC,pentadecanoylhomoserine M+H,True,5.0,Consistent evidence,84.7,True,True,True,True,False,False,True,False,15.299999999999997,0.07809999999999995,-1.0,ECG-ACYL-AMIDES-C4-C24-LIBRARY.mgf
+present,24,GNPS-LIBRARY,fatty acid,False,MZUHHHSFDVDBCZ,Putative (3-hydroxyhexadecanoyl)glycine (aka Commendamide) M+H,True,1.0,Inconsistent evidence,52.1,True,True,True,True,True,True,True,True,47.9,0.11980000000000002,-1.0,3-HYDROXY-ACYL-AMIDES-LIBRARY.mgf
+present,25,GNPS-LIBRARY,fatty acid,False,OJKZQAIICZVIPI,Putative orfamide D M+H,False,,,,,,,,,,,,,,,
+present,26,GNPS-LIBRARY,fatty acid,False,OOEOVXMORBPOKC,Fumifungin M+H,True,8.0,Consistent evidence,80.9,True,True,True,True,True,True,True,True,19.099999999999994,0.09160000000000001,-0.08850000000000002,MSNLIB-POSITIVE.mgf
+present,27,GNPS-LIBRARY,fatty acid,False,OYHQOLUKZRVURQ,Linoleic acid M+H,False,,,,,,,,,,,,,,,
+present,28,GNPS-LIBRARY,fatty acid,False,PDEJWCOMIACOMR,Putative (3-hydroxyoctadecanoyl)glycine M+H,False,,,,,,,,,,,,,,,
+present,29,GNPS-LIBRARY,fatty acid,False,PRWKYFMGTPUNRN,dodecanoylhomoserine M+H,True,3.0,Consistent evidence,80.2,True,True,True,True,False,False,True,False,19.799999999999997,0.030399999999999983,-1.0,GNPS-N-ACYL-LIPIDS-MASSQL.mgf
+present,30,GNPS-LIBRARY,fatty acid,False,QCIXJWJTYMNYKF,stearoylhomoserine M+H,True,3.0,Inconclusive,79.7,True,True,True,True,False,False,True,False,20.299999999999997,0.04379999999999995,-1.0,GNPS-N-ACYL-LIPIDS-MASSQL.mgf
+present,31,GNPS-LIBRARY,fatty acid,False,QQHJDPROMQRDLA,Thapsic acid M+H,False,,,,,,,,,,,,,,,
+present,32,GNPS-LIBRARY,fatty acid,False,RSJNQEQMNKVKLL,(E)-hexadec-7-enoylhomoserine M+H,True,4.0,Inconclusive,67.0,True,True,True,False,False,False,True,False,33.0,0.10050000000000003,0.0403,ECG-ACYL-AMIDES-C4-C24-LIBRARY.mgf
+present,33,GNPS-LIBRARY,fatty acid,False,STDTUHSFISWYFO,Putative orfamide C M+H,True,1.0,Inconsistent evidence,52.1,True,True,True,True,True,True,True,True,47.9,0.1775,-1.0,DEREPLICATOR_IDENTIFIED_LIBRARY.mgf
+present,34,GNPS-LIBRARY,fatty acid,False,UVBUBMSSQKOIBE,Fumonisin B1 M+H,True,3.0,Consistent evidence,80.1,True,True,True,True,True,True,True,True,19.900000000000006,0.07250000000000001,-1.0,MASSBANK.mgf
+present,35,GNPS-LIBRARY,fatty acid,False,VGZNPOHVJNZAOU,Dihydrobacillaene M+H,False,,,,,,,,,,,,,,,
+present,36,GNPS-LIBRARY,fatty acid,False,WBHHMMIMDMUBKC,Ricinoleic acid M+Na,False,,,,,,,,,,,,,,,
+present,37,GNPS-LIBRARY,fatty acid,False,WOIAAVJAGKBTTQ,(3-oxododecanoyl)homoserine M+H,False,,,,,,,,,,,,,,,
+present,38,GNPS-LIBRARY,fatty acid,False,WXVSRQQYJSWGRV,(3-oxohexadecanoyl)homoserine M+H,False,,,,,,,,,,,,,,,
+present,39,GNPS-LIBRARY,fatty acid,False,XRKHRWPJZDEFAP,(E)-(3-oxotetradec-5-enoyl)homoserine M+H,False,,,,,,,,,,,,,,,
+present,40,GNPS-LIBRARY,fatty acid,False,YKQKOGLJZIAXBT,(3-hydroxytetradecanoyl)homoserine M+H,True,1.0,Inconsistent evidence,54.0,True,True,True,True,False,False,True,False,46.0,0.04930000000000001,-1.0,3-HYDROXY-ACYL-AMIDES-LIBRARY.mgf
+present,41,GNPS-LIBRARY,fatty acid,False,YZXBAPSDXZZRGB,Arachidonic_acid M+H,False,,,,,,,,,,,,,,,
+present,42,GNPS-LIBRARY,fatty acid,False,ZQPPMHVWECSIRJ,Oleic_acid M+H,False,,,,,,,,,,,,,,,
+present,43,GNPS-LIBRARY,fatty acid,False,ZZOZWXMOQJGRKJ,tridecanoylhomoserine M+H,True,3.0,Inconclusive,79.2,True,True,True,True,False,False,True,False,20.799999999999997,0.06830000000000003,-1.0,GNPS-N-ACYL-LIPIDS-MASSQL.mgf
+present,44,GNPS-LIBRARY,glyceride,False,AMXRERGJDVUTMF,"(2S)-2,3-bis(tetradecanoyloxy)propyl hexadecanoate M+NH4",False,,,,,,,,,,,,,,,
+present,45,GNPS-LIBRARY,glyceride,True,BYLXXZYUDXCZFN,"Dereplicator Identification - DG(18:2(9Z,12Z)/18:4(6Z,9Z,12Z,15Z)/0:0) M+H",False,,,,,,,,,,,,,,,
+present,46,GNPS-LIBRARY,glyceride,True,FBFWDBGUSMGXPI,"TG(17:0_17:0_17:0) - 2,3-di(heptadecanoyloxy)propyl heptadecanoate M+NH4",False,,,,,,,,,,,,,,,
+present,47,GNPS-LIBRARY,glyceride,False,GXTVIPRLXUTROY,"(2R)-1-[(11Z)-icos-11-enoyloxy]-3-[(9Z)-octadec-9-enoyloxy]propan-2-yl (4Z,7Z,10Z,13Z,16Z)-docosa-4,7,10,13,16-pentaenoate M+NH4",False,,,,,,,,,,,,,,,
+present,48,GNPS-LIBRARY,glyceride,False,JOURDTSYZKYHFB,"2,3-bis[octadec-9-enoyloxy]propyl octadec-11-enoate M+NH4",True,10.0,Inconsistent evidence,29.0,True,True,True,True,True,True,True,True,71.0,0.0131,-1.0,GNPS-IOBA-NHC.mgf
+present,49,GNPS-LIBRARY,glyceride,True,KGLAHZTWGPHKFF,1-Palmitoyl-2-oleoyl-3-linoleoyl-rac-glycerol M+Na,False,,,,,,,,,,,,,,,
+present,50,GNPS-LIBRARY,glyceride,False,WOPXUTZTLHAOFJ,"(2S)-1-[(11Z)-octadec-11-enoyloxy]-3-[(9Z,12Z)-octadeca-9,12-dienoyloxy]propan-2-yl (9Z,12Z)-octadeca-9,12-dienoate M+NH4",False,,,,,,,,,,,,,,,
+present,51,GNPS-LIBRARY,glyceride,True,YEJYLHKQOBOSCP,DG(16:0_18:1_0:0) - 1-(hexadecanoyloxy)-3-hydroxypropan-2-yl-octadec-9-enoate M+H,False,,,,,,,,,,,,,,,
+present,52,GNPS-LIBRARY,glycerophospholipid,False,AEUCYCQYAUFAKH,"(2-{[2,3-bis[icos-11-enoyloxy]propyl phosphonato]oxy}ethyl)trimethylazanium M+H",True,10.0,Structure unknown,14.0,True,True,False,False,False,False,False,False,86.0,0.07720000000000005,-1.0,PNNL-LIPIDS-POSITIVE.mgf
+present,53,GNPS-LIBRARY,glycerophospholipid,False,AFGCQQMYOJWBDB,3-hydroxy-2-(tetracos-15-enamido)octadec-10-en-1-yl (2-(trimethylammonio)ethyl) phosphate M+H,True,10.0,Structure unknown,14.0,False,False,False,False,False,False,False,False,86.0,0.07399999999999995,-1.0,PNNL-LIPIDS-POSITIVE.mgf
+present,54,GNPS-LIBRARY,glycerophospholipid,False,ASWBNKHCZGQVJV,LysoPhosphatidylcholine_16_0 M+H,True,10.0,Inconsistent evidence,25.5,True,True,True,True,True,True,True,True,74.5,0.2471,-1.0,MASSBANK.mgf
+present,55,GNPS-LIBRARY,glycerophospholipid,False,CTYLTOVZVTVNPW,"(2S)-2-amino-3-({hydroxy[(2R)-3-[(5Z,8Z,11Z)-icosa-5,8,11-trienoyloxy]-2-(octadecanoyloxy)propoxy]phosphoryl}oxy)propanoic acid M+H",False,,,,,,,,,,,,,,,
+present,56,GNPS-LIBRARY,glycerophospholipid,True,DCIHLTIBNFDPMW,phosphatidylethanolamine (15:0/16:0) M+H,False,,,,,,,,,,,,,,,
+present,57,GNPS-LIBRARY,glycerophospholipid,False,DUAFKXOFBZQTQE,myristoylCoA M+H,False,,,,,,,,,,,,,,,
+present,58,GNPS-LIBRARY,glycerophospholipid,True,DZPKSVTWWIZUMS,"PC(18:2_18:0) - trimethyl(2-{[3-[octadeca-9,12-dienoyloxy]-2-(octadecanoyloxy)propyl phosphonato]oxy}ethyl)azanium M+Na",False,,,,,,,,,,,,,,,
+present,59,GNPS-LIBRARY,glycerophospholipid,True,FXNACVVCWBVCGD,phosphatidylethanolamine (14:0/16:0) M+H,False,,,,,,,,,,,,,,,
+present,60,GNPS-LIBRARY,glycerophospholipid,False,GTJWBKWRZBNEEQ,calyculinamide  M+H,False,,,,,,,,,,,,,,,
+present,61,GNPS-LIBRARY,glycerophospholipid,False,HZCLJRFPXMKWHR,2-dodecanamido-3-hydroxyoctadec-4-en-1-yl (2-(trimethylammonio)ethyl) phosphate M+H,True,3.0,Consistent evidence,82.6,True,True,True,True,True,True,True,True,17.400000000000006,0.07999999999999996,-1.0,GNPS-NIST14-MATCHES.mgf
+present,62,GNPS-LIBRARY,glycerophospholipid,False,IBUKXRINTKQBRQ,"[2,3-bis(hexadecanoyloxy)propoxy]({[2,3,4,5,6-pentahydroxycyclohexyl]oxy})phosphinic acid M+H",False,,,,,,,,,,,,,,,
+present,63,GNPS-LIBRARY,glycerophospholipid,False,LFHRMWNSMZHYES,Brominated Phosphatidylcholine mz 2+ C24H47BrNO8 - putative - Functions on the acyl moity have unknown location M+H,False,,,,,,,,,,,,,,,
+present,64,GNPS-LIBRARY,glycerophospholipid,False,LKQLRGMMMAHREN,3-hydroxy-2-stearamidooctadec-4-en-1-yl (2-(trimethylammonio)ethyl) phosphate M+H,True,10.0,Structure unknown,14.3,False,False,False,False,False,False,False,False,85.7,0.0343,-1.0,PNNL-LIPIDS-POSITIVE.mgf
+present,65,GNPS-LIBRARY,glycerophospholipid,False,LVNGJLRDBYCPGB,"(2-aminoethoxy)[2,3-bis(octadecanoyloxy)propoxy]phosphinic acid M+H",False,,,,,,,,,,,,,,,
+present,66,GNPS-LIBRARY,glycerophospholipid,False,MXODENYWDIJSEN,(2S)-2-amino-3-({[(2R)-2-(hexadecanoyloxy)-3-[(11Z)-octadec-11-enoyloxy]propoxy](hydroxy)phosphoryl}oxy)propanoic acid M+H,True,1.0,Structure unknown,25.3,True,True,False,False,False,False,False,False,74.7,0.2429,-1.0,PNNL-LIPIDS-POSITIVE.mgf
+present,67,GNPS-LIBRARY,glycerophospholipid,False,NEZDNQCXEZDCBI,"(2-aminoethoxy)[2,3-bis(tetradecanoyloxy)propoxy]phosphinic acid M+H",False,,,,,,,,,,,,,,,
+present,68,GNPS-LIBRARY,glycerophospholipid,True,NRJAVPSFFCBXDT,"PC(18:0_18:0) - 1,2-dioctadecanoyl-sn-glycero-3-phosphocholine M+H",False,,,,,,,,,,,,,,,
+present,69,GNPS-LIBRARY,glycerophospholipid,False,OPVZUEPSMJNLOM,[1-hexadecanoyloxy-3-phosphonooxypropan-2-yl]octadec-9-enoate M+Na,False,,,,,,,,,,,,,,,
+present,70,GNPS-LIBRARY,glycerophospholipid,False,OWIQDHDCLGBOFU,(2S)-2-amino-3-({hydroxy[(2R)-3-[(11Z)-octadec-11-enoyloxy]-2-(octadecanoyloxy)propoxy]phosphoryl}oxy)propanoic acid M+H,True,6.0,Structure unknown,13.8,True,True,False,False,False,False,False,False,86.2,0.29079999999999995,-1.0,PNNL-LIPIDS-POSITIVE.mgf
+present,71,GNPS-LIBRARY,glycerophospholipid,True,RTWAYAIMWLNAJW,"PC(17:0_17:0) - 1,2-diheptadecanoyl-sn-glycero-3-phosphocholine M+H",True,10.0,Structure unknown,13.8,True,True,False,False,False,False,False,False,86.2,0.05410000000000004,-1.0,PNNL-LIPIDS-POSITIVE.mgf
+present,72,GNPS-LIBRARY,glycerophospholipid,False,SDEURMLKLAEUAY,"(2-{[2,3-bis[docos-13-enoyloxy]propyl phosphonato]oxy}ethyl)trimethylazanium M+H",False,,,,,,,,,,,,,,,
+present,73,GNPS-LIBRARY,glycerophospholipid,False,TZCPCKNHXULUIY,"2-amino-3-({[2,3-bis(octadecanoyloxy)propoxy](hydroxy)phosphoryl}oxy)propanoic acid M+H",False,,,,,,,,,,,,,,,
+present,74,GNPS-LIBRARY,glycerophospholipid,False,URDBSUCIYKJPCG,"[2,3-dihydroxypropoxy][3-[octadec-9-enoyloxy]-2-(octadecanoyloxy)propoxy]phosphinic acid M+H",False,,,,,,,,,,,,,,,
+present,75,GNPS-LIBRARY,glycerophospholipid,False,UTSXKUOHAAGJOV,"(2S)-2-amino-3-({hydroxy[(2R)-3-[(5Z,8Z,11Z,14Z)-icosa-5,8,11,14-tetraenoyloxy]-2-(octadecanoyloxy)propoxy]phosphoryl}oxy)propanoic acid M+H",True,2.0,Structure unknown,20.1,True,True,False,False,False,False,False,False,79.9,0.29990000000000006,-1.0,PNNL-LIPIDS-POSITIVE.mgf
+present,76,GNPS-LIBRARY,glycerophospholipid,True,VQQFJLCUEFKGHJ,phosphatidylethanolamine (14:0/15:0) M+H,False,,,,,,,,,,,,,,,
+present,77,GNPS-LIBRARY,glycerophospholipid,False,WKJDWDLHIOUPPL,"2-amino-3-({[2,3-bis(tetradecanoyloxy)propoxy](hydroxy)phosphoryl}oxy)propanoic acid M+H",False,,,,,,,,,,,,,,,
+present,78,GNPS-LIBRARY,glycerophospholipid,False,XYLWKHKCYHMVMA,SphingomyelinSM_d18_0_18_1_9Z M+H,False,,,,,,,,,,,,,,,
+present,79,GNPS-LIBRARY,glycerophospholipid,False,XYYHNDVKALDFHQ,"(2-aminoethoxy)[(2R)-2-[(4Z,7Z,10Z,13Z,16Z,19Z)-docosa-4,7,10,13,16,19-hexaenoyloxy]-3-(octadecanoyloxy)propoxy]phosphinic acid M+H",False,,,,,,,,,,,,,,,
+present,80,GNPS-LIBRARY,glycerophospholipid,False,YAMUFBLWGFFICM,1_18_1_lysophosphatidylcholine M+H,False,,,,,,,,,,,,,,,
+present,81,GNPS-LIBRARY,glycerophospholipid,True,YNDYKPRNFWPPFU,PA(16:0_0:0) - [2-hydroxy-3-phosphonooxypropyl] hexadecanoate M+Na,False,,,,,,,,,,,,,,,
+present,82,GNPS-LIBRARY,sphingolipid,False,AERBNCYCJBRYDG,Phytosphingosine M+H,True,1.0,Inconsistent evidence,50.6,True,True,True,True,True,True,True,True,49.4,0.18730000000000002,-1.0,GNPS-NIST14-MATCHES.mgf
+present,83,GNPS-LIBRARY,sphingolipid,False,KFQUQCFJDMSIJF,C17-Sphinganine M+H,False,,,,,,,,,,,,,,,
+present,84,GNPS-LIBRARY,sphingolipid,False,KYBOBXNXZQTAKA,(+)-Prosopinine M+H,False,,,,,,,,,,,,,,,
+present,85,GNPS-LIBRARY,sphingolipid,False,RBEJCQPPFCKTRZ,C17_Sphingosine  M+H,True,2.0,Inconclusive,78.5,True,True,True,True,True,True,True,True,21.5,0.13890000000000002,-1.0,GNPS-NIST14-MATCHES.mgf
+present,86,GNPS-LIBRARY,sphingolipid,False,WWUZIQQURGPMPG,C18_Sphingosine M+H,True,10.0,Consistent evidence,84.5,True,True,True,True,True,True,True,True,15.5,0.05830000000000002,-1.0,MASSBANK.mgf
+present,87,GNPS-LIBRARY,sphingolipid,True,YDNKGFDKKRUKPY,Ceramide (18:1/16:0) M+H,False,,,,,,,,,,,,,,,
+present,88,GNPS-LIBRARY,sphingolipid,True,ZKRPGPZHULJLKJ,"Cer(d18:1_14:0) - N-(1,3-dihydroxyoctadec-4-en-2-yl)tetradecanamide M+H",False,,,,,,,,,,,,,,,
+present,89,IOBA-NHC,glyceride,True,ALDDTVYQXQKCAC,TG(16:0_16:1_18:1) - 2-[(9Z)-hexadec-9-enoyloxy]-3-(hexadecanoyloxy)propyl (11Z)-octadec-11-enoate M+NH4,True,10.0,Structure unknown,13.6,True,True,False,False,False,False,False,False,86.4,0.12660000000000005,-1.0,PNNL-LIPIDS-POSITIVE.mgf
+present,90,IOBA-NHC,glyceride,True,AOPORMDDGKGYTK,TG(17:1/18:1/18:1) - 1-((heptadec-8-enoyl)oxy)-3-(oleoyloxy)propan-2-yl octadec-8-enoate M+NH4,True,10.0,Structure unknown,13.5,True,True,False,False,False,False,False,False,86.5,0.14429999999999998,-1.0,PNNL-LIPIDS-POSITIVE.mgf
+present,91,IOBA-NHC,glyceride,True,BUBKDTQRUWZQHX,TG(16:0_18:1_18:1) - 1-(hexadecanoyloxy)-3-[octadec-9-enoyloxy]propan-2-yl octadec-11-enoate M+NH4,True,10.0,Structure unknown,13.6,True,True,False,False,False,False,False,False,86.4,0.12639999999999996,-1.0,PNNL-LIPIDS-POSITIVE.mgf
+present,92,IOBA-NHC,glyceride,True,CKPPQLOZZCGGKP,TG(18:1_18:1_19:1) - 3-((nonadec-11-enoyl)oxy)propane-1.2-diyl dioleate M+NH4,True,6.0,Structure unknown,14.7,True,True,False,False,False,False,False,False,85.3,0.2025,-1.0,PNNL-LIPIDS-POSITIVE.mgf
+present,93,IOBA-NHC,glyceride,True,CTYHEFNQFHZLTL,TG(17:0_18:0_18:1) - 3-(heptadecanoyloxy)-2-(stearoyloxy)propyl oleate M+NH4,True,10.0,Structure unknown,11.6,True,True,False,False,False,False,False,False,88.4,0.19620000000000004,-1.0,PNNL-LIPIDS-POSITIVE.mgf
+present,94,IOBA-NHC,glyceride,True,DQKMNCLZNGAXNX,TG(16:0_16:0_18:0) - 2.3-bis(hexadecanoyloxy)propyl octadecanoate M+NH4,True,10.0,Structure unknown,12.0,True,True,False,False,False,False,False,False,88.0,0.24829999999999997,-1.0,PNNL-LIPIDS-POSITIVE.mgf
+present,95,IOBA-NHC,glyceride,True,DWCFTPUXGUZNMF,TG(16:0_17:1_18:1) - 2-((heptadec-9-enoyl)oxy)-3-(palmitoyloxy)propyl octadec-11-enoate M+NH4,True,10.0,Structure unknown,12.5,True,True,False,False,False,False,False,False,87.5,0.10970000000000002,-1.0,PNNL-LIPIDS-POSITIVE.mgf
+present,96,IOBA-NHC,glyceride,True,FEKLSEFRUGWUOS,TG(16:0_16:0_16:1) - 2.3-bis(hexadecanoyloxy)propyl-hexadec-9-enoate M+NH4,True,10.0,Structure unknown,13.3,True,True,False,False,False,False,False,False,86.7,0.11739999999999995,-1.0,PNNL-LIPIDS-POSITIVE.mgf
+present,97,IOBA-NHC,glyceride,True,FMPAQWQNEUZLDD,TG(18:1_18:1_24:2) - 3-((tetracosa-13.16-dienoyl)oxy)propane-1.2-diyl dioleate M+NH4,False,,,,,,,,,,,,,,,
+present,98,IOBA-NHC,glyceride,True,FWCKVZSIPSSAMI,TG(16:0_16:1_17:1) - 3-((hexadec-9-enoyl)oxy)-2-(palmitoyloxy)propyl heptadec-9-enoate M+NH4,True,10.0,Structure unknown,10.9,True,True,False,False,False,False,False,False,89.1,0.18200000000000005,-1.0,PNNL-LIPIDS-POSITIVE.mgf
+present,99,IOBA-NHC,glyceride,True,IKJIWAALGJUTLA,TG(18:1_18:1_20:1) - 3-[octadec-11-enoyloxy]-2-[octadec-9-enoyloxy]propyl icos-11-enoate M+NH4,False,,,,,,,,,,,,,,,
+present,100,IOBA-NHC,glyceride,True,JOURDTSYZKYHFB,TG(18:1_18:1_18:1) - 2.3-bis[octadec-9-enoyloxy]propyl octadec-11-enoate M+NH4,True,10.0,Inconsistent evidence,29.0,True,True,True,True,True,True,True,True,71.0,0.012900000000000023,-1.0,GNPS-LIBRARY.mgf
+present,101,IOBA-NHC,glyceride,True,JPZGZSPDZHKRKR,TG(18:1_18:1_20:3) - 2.3-bis[octadec-9-enoyloxy]propyl icosa-8.11.14-trienoate M+NH4,False,,,,,,,,,,,,,,,
+present,102,IOBA-NHC,glyceride,True,JQXUTAGWFYZQHV,TG(17:0_18:1_18:1) - 1-(heptadecanoyloxy)-3-(oleoyloxy)propan-2-yl octadec-8-enoate M+NH4,True,10.0,Structure unknown,11.3,True,True,False,False,False,False,False,False,88.7,0.2136,-1.0,PNNL-LIPIDS-POSITIVE.mgf
+present,103,IOBA-NHC,glyceride,True,JWVXCFSNEOMSHH,TG(14:0_16:0_16:0) - 1-(hexadecanoyloxy)-3-(tetradecanoyloxy)propan-2-yl hexadecanoate M+NH4,True,10.0,Structure unknown,13.5,True,True,False,False,False,False,False,False,86.5,0.14600000000000002,-1.0,PNNL-LIPIDS-POSITIVE.mgf
+present,104,IOBA-NHC,glyceride,True,JYICXCHHKWVGEI,TG(14:0_16:0_16:1) - 2-(hexadecanoyloxy)-3-(tetradecanoyloxy)propyl-hexadec-9-enoate M+NH4,True,10.0,Structure unknown,13.7,True,True,False,False,False,False,False,False,86.3,0.11150000000000004,-1.0,PNNL-LIPIDS-POSITIVE.mgf
+present,105,IOBA-NHC,glyceride,True,KUGMHZMPMPRONI,TG(14:1_16:1_16:1) - 1-[hexadec-9-enoyloxy]-3-[tetradec-9-enoyloxy]propan-2-yl-hexadec-9-enoate M+NH4,False,,,,,,,,,,,,,,,
+present,106,IOBA-NHC,glyceride,True,LENVSGZKXZZWKN,TG(18:1_18:1_21:1) - 3-((octadec-11-enoyl)oxy)-2-(oleoyloxy)propyl henicos-11-enoate M+NH4,False,,,,,,,,,,,,,,,
+present,107,IOBA-NHC,glyceride,True,MGFTVBFRGRHBJX,TG(16:1_18:1_18:1) - 1-[hexadec-9-enoyloxy]-3-[octadec-9-enoyloxy]propan-2-yl octadec-11-enoate M+NH4,True,10.0,Structure unknown,13.6,True,True,False,False,False,False,False,False,86.4,0.13539999999999996,-1.0,PNNL-LIPIDS-POSITIVE.mgf
+present,108,IOBA-NHC,glyceride,True,MLHXDLRLDMFNPU,TG(18:1_18:1_22:2) - 2.3-bis[octadec-9-enoyloxy]propyl docosa-13.16-dienoate M+NH4,True,3.0,Structure unknown,17.2,True,True,False,False,False,False,False,False,82.8,0.2864,-1.0,PNNL-LIPIDS-POSITIVE.mgf
+present,109,IOBA-NHC,glyceride,True,NPCZZYKITFKRQZ,TG(16:0_18:0_18:1) - 3-(hexadecanoyloxy)-2-(octadecanoyloxy)propyl octadec-9-enoate M+NH4,True,10.0,Structure unknown,12.9,True,True,False,False,False,False,False,False,87.1,0.16290000000000004,-1.0,PNNL-LIPIDS-POSITIVE.mgf
+present,110,IOBA-NHC,glyceride,True,NSQPPAVFSXGRRL,TG(16:1_16:1_18:1) - 2.3-bis[(9Z)-hexadec-9-enoyloxy]propyl (11Z)-octadec-11-enoate M+NH4,True,10.0,Structure unknown,13.0,True,True,False,False,False,False,False,False,87.0,0.15810000000000002,-1.0,PNNL-LIPIDS-POSITIVE.mgf
+present,111,IOBA-NHC,glyceride,True,NVHZAUOTNHDJSP,TG(18:1_18:1_22:4) - 3-[octadec-11-enoyloxy]-2-[octadec-9-enoyloxy]propyl docosa-7.10.13.16-tetraenoate M+NH4,True,1.0,Structure unknown,25.0,True,True,False,False,False,False,False,False,75.0,0.26570000000000005,-1.0,PNNL-LIPIDS-POSITIVE.mgf
+present,112,IOBA-NHC,glyceride,True,QCXWVNLJUPSHQY,TG(15:0_16:1_16:1) - 1-[hexadec-9-enoyloxy]-3-(pentadecanoyloxy)propan-2-yl-hexadec-9-enoate M+NH4,True,1.0,Structure unknown,24.4,True,True,False,False,False,False,False,False,75.6,0.29159999999999997,-1.0,PNNL-LIPIDS-POSITIVE.mgf
+present,113,IOBA-NHC,glyceride,True,QPPZZTLYXDKQSK,TG(16:1_16:1_17:1) - 2-((hexadec-8-enoyl)oxy)-3-((hexadec-9-enoyl)oxy)propyl heptadec-9-enoate M+NH4,False,,,,,,,,,,,,,,,
+present,114,IOBA-NHC,glyceride,True,QSSFEHLDOLWIDL,TG(18:0_18:1_18:1) - 2-[octadec-9-enoyloxy]-3-(octadecanoyloxy)propyl octadec-11-enoate M+NH4,True,10.0,Structure unknown,13.1,True,True,False,False,False,False,False,False,86.9,0.19940000000000002,-1.0,PNNL-LIPIDS-POSITIVE.mgf
+present,115,IOBA-NHC,glyceride,True,RCYIETYFTUBXFK,TG(15:0_16:0_16:1) - 2-(hexadecanoyloxy)-3-(pentadecanoyloxy)propyl (9Z)-hexadec-9-enoate M+NH4,True,8.0,Structure unknown,11.5,True,True,False,False,False,False,False,False,88.5,0.2329,-1.0,PNNL-LIPIDS-POSITIVE.mgf
+present,116,IOBA-NHC,glyceride,True,RISGEJYMQVSSRS,TG(16:1_17:1_18:1) - 2-((heptadec-9-enoyl)oxy)-3-((hexadec-7-enoyl)oxy)propyl octadec-11-enoate M+NH4,True,4.0,Structure unknown,16.2,True,True,False,False,False,False,False,False,83.8,0.17959999999999998,-1.0,PNNL-LIPIDS-POSITIVE.mgf
+present,117,IOBA-NHC,glyceride,True,RKPVLJWMLADBIO,TG(18:1_18:1_18:2) - 3-[octadec-11-enoyloxy]-2-[octadec-9-enoyloxy]propyl octadeca-9.12-dienoate M+NH4,True,10.0,Structure unknown,12.8,True,True,False,False,False,False,False,False,87.2,0.18710000000000004,-1.0,PNNL-LIPIDS-POSITIVE.mgf
+present,118,IOBA-NHC,glyceride,True,RUOVJPPUXXFZPC,TG(16:0_16:1_16:1) - 1-[hexadec-9-enoyloxy]-3-(hexadecanoyloxy)propan-2-yl-hexadec-9-enoate M+NH4,True,10.0,Structure unknown,12.7,True,True,False,False,False,False,False,False,87.3,0.1815,-1.0,PNNL-LIPIDS-POSITIVE.mgf
+present,119,IOBA-NHC,glyceride,True,SDNYRTVJOFMYIW,TG(16:0_18:0_18:0) - 1-(hexadecanoyloxy)-3-(octadecanoyloxy)propan-2-yl octadecanoate M+NH4,True,10.0,Structure unknown,12.8,True,True,False,False,False,False,False,False,87.2,0.18279999999999996,-1.0,PNNL-LIPIDS-POSITIVE.mgf
+present,120,IOBA-NHC,glyceride,True,SKGWNZXOCSYJQL,TG(16:1_16:1_16:1) - 1.3-bis[hexadec-9-enoyloxy]propan-2-yl-hexadec-9-enoate M+NH4,True,7.0,Structure unknown,13.9,True,True,False,False,False,False,False,False,86.1,0.21760000000000002,-1.0,PNNL-LIPIDS-POSITIVE.mgf
+present,121,IOBA-NHC,glyceride,True,SQBMPFCSSGSZFV,TG(18:1_18:1_20:2) - 2.3-bis[octadec-9-enoyloxy]propyl icosa-11.14-dienoate M+NH4,False,,,,,,,,,,,,,,,
+present,122,IOBA-NHC,glyceride,True,UZLGGKDLJGDGEY,TG(14:0_14:0_16:1) - 2.3-bis(tetradecanoyloxy)propyl-hexadec-9-enoate M+NH4,True,4.0,Structure unknown,15.2,True,True,False,False,False,False,False,False,84.8,0.245,-1.0,PNNL-LIPIDS-POSITIVE.mgf
+present,123,IOBA-NHC,glyceride,True,VYYGQDOPVVYUKW,TG(16:0_16:0_17:1) -  3-(heptadec-9-enoyloxy)propane-1.2-diyl dipalmitate M+NH4,True,10.0,Structure unknown,11.5,True,True,False,False,False,False,False,False,88.5,0.16210000000000002,-1.0,PNNL-LIPIDS-POSITIVE.mgf
+present,124,IOBA-NHC,glyceride,True,XUEMVUXNOCIHLG,TG(14:0_16:1_16:1) - 1-[hexadec-9-enoyloxy]-3-(tetradecanoyloxy)propan-2-yl-hexadec-9-enoate M+NH4,True,10.0,Structure unknown,11.3,True,True,False,False,False,False,False,False,88.7,0.1986,-1.0,PNNL-LIPIDS-POSITIVE.mgf
+present,125,IOBA-NHC,glyceride,True,YAHSICZWUXFHOQ,TG(18:1_18:1_22:5) - 2.3-bis[octadec-9-enoyloxy]propyl docosa-4.7.10.13.16-pentaenoate M+NH4,True,2.0,Structure unknown,20.7,True,True,False,False,False,False,False,False,79.3,0.27390000000000003,-1.0,PNNL-LIPIDS-POSITIVE.mgf
+present,126,IOBA-NHC,glyceride,True,YDUMAGSXUKGSTE,TG(16:0_16:0_19:1) - 3-(nonadec-10-enoyloxy)propane-1.2-diyl dipalmitate M+NH4,True,10.0,Structure unknown,11.0,True,True,False,False,False,False,False,False,89.0,0.20930000000000004,-1.0,PNNL-LIPIDS-POSITIVE.mgf
+present,127,IOBA-NHC,glycerophospholipid,True,AEPBKRNQLLRJTA,PC(16:1_17:1) - 2-((heptadec-9-enoyl)oxy)-3-((hexadec-9-enoyl)oxy)propyl (2-(trimethylammonio)ethyl) phosphate M+H,True,10.0,Structure unknown,14.1,True,True,False,False,False,False,False,False,85.9,0.05810000000000004,-1.0,PNNL-LIPIDS-POSITIVE.mgf
+present,128,IOBA-NHC,glycerophospholipid,True,AFRDXDOQWNVNPX,PS(18:1_18:1) - 2-amino-3-({hydroxy[3-[octadec-11-enoyloxy]-2-[octadec-9-enoyloxy]propoxy]phosphoryl}oxy)propanoic acid M+H,False,,,,,,,,,,,,,,,
+present,129,IOBA-NHC,glycerophospholipid,True,AMKOUQLHUASJMB,PE(18:1_20:5) - (2-aminoethoxy)[2-[icosa-5.8.11.14.17-pentaenoyloxy]-3-[octadec-9-enoyloxy]propoxy]phosphinic acid M+H,False,,,,,,,,,,,,,,,
+present,130,IOBA-NHC,glycerophospholipid,True,ASFWPRURQHKRSL,PC(16:0_17:1) - 2-(heptadec-9-enoyloxy)-3-(palmitoyloxy)propyl (2-(trimethylammonio)ethyl) phosphate M+H,True,10.0,Structure unknown,13.2,True,True,False,False,False,False,False,False,86.8,0.09589999999999999,-1.0,PNNL-LIPIDS-POSITIVE.mgf
+present,131,IOBA-NHC,glycerophospholipid,True,BBUSRIKDKFLVPF,SM(d18:0_24:3) - 3-hydroxy-2-(tetracosa-11.13.15-trienamido)octadecyl (2-(trimethylammonio)ethyl) phosphate M+H,True,8.0,Structure unknown,15.0,False,False,False,False,False,False,False,False,85.0,0.05730000000000002,-1.0,PNNL-LIPIDS-POSITIVE.mgf
+present,132,IOBA-NHC,glycerophospholipid,True,BCZGOEFOLXPUNQ,PE(18:1_22:3) - 1-(((2-aminoethoxy)(hydroxy)phosphoryl)oxy)-3-(oleoyloxy)propan-2-yl-docosa-9.11.13-trienoate M+H,False,,,,,,,,,,,,,,,
+present,133,IOBA-NHC,glycerophospholipid,True,DACOGJMBYLZYDH,SM(d18:2_24:0) - (2-{[3-hydroxy-2-tetracosanamidooctadeca-4.14-dien-1-yl phosphono]oxy}ethyl)trimethylazanium M+Na,True,1.0,Structure unknown,26.7,False,False,False,False,False,False,False,False,73.3,0.2238,-1.0,GNPS-NIST14-MATCHES.mgf
+present,134,IOBA-NHC,glycerophospholipid,True,FHQVHHIBKUMWTI,PE(16:0_18:1) - (2-aminoethoxy)[3-(hexadecanoyloxy)-2-[octadec-9-enoyloxy]propoxy]phosphinic acid M+H,True,10.0,Inconsistent evidence,26.7,True,True,False,False,False,False,False,True,73.3,0.1664,-0.031200000000000006,PNNL-LIPIDS-POSITIVE.mgf
+present,135,IOBA-NHC,glycerophospholipid,True,GPWHCUUIQMGELX,PC(16:1_16:1) - (2-{[2.3-bis[hexadec-9-enoyloxy]propyl phosphonato]oxy}ethyl)trimethylazanium M+Na,False,,,,,,,,,,,,,,,
+present,136,IOBA-NHC,glycerophospholipid,True,IKNYBQRADNMEDT,PC(20:0_18:1) - (2-{[3-(icosanoyloxy)-2-[octadec-9-enoyloxy]propyl phosphonato]oxy}ethyl)trimethylazanium M+H,True,10.0,Structure unknown,13.4,True,True,False,False,False,False,False,False,86.6,0.09189999999999998,-1.0,PNNL-LIPIDS-POSITIVE.mgf
+present,137,IOBA-NHC,glycerophospholipid,True,JAEYQNFAPYDIJI,PC-O(16:1_18:1) - 3-((hexadec-7-en-1-yl)oxy)-2-((octadec-8-enoyl)oxy)propyl (2-(trimethylammonio)ethyl) phosphate M+H,False,,,,,,,,,,,,,,,
+present,138,IOBA-NHC,glycerophospholipid,True,JLDQDLKBBDQYDE,PC(18:1_20:1) - (2-{[2-[icos-11-enoyloxy]-3-[octadec-9-enoyloxy]propyl phosphonato]oxy}ethyl)trimethylazanium M+H,True,10.0,Structure unknown,14.2,True,True,False,False,False,False,False,False,85.8,0.04859999999999998,-1.0,PNNL-LIPIDS-POSITIVE.mgf
+present,139,IOBA-NHC,glycerophospholipid,True,KMPUODCMAGXMDR,PS(18:0_22:5) - 2-amino-3-({[2-[docosa-4.7.10.13.16-pentaenoyloxy]-3-(octadecanoyloxy)propoxy](hydroxy)phosphoryl}oxy)propanoic acid M+H,False,,,,,,,,,,,,,,,
+present,140,IOBA-NHC,glycerophospholipid,True,LJIFHMULTXIFNU,PE(18:1_20:4) - (2-aminoethoxy)[2-[icosa-5.8.11.14-tetraenoyloxy]-3-[octadec-11-enoyloxy]propoxy]phosphinic acid M+H,True,1.0,Structure unknown,26.3,True,True,False,False,False,False,False,False,73.7,0.29810000000000003,-1.0,PNNL-LIPIDS-NEGATIVE.mgf
+present,141,IOBA-NHC,glycerophospholipid,True,LLHISNQVRRYJGL,PC(15:0_16:0) - (2-{[2-(hexadecanoyloxy)-3-(pentadecanoyloxy)propyl phosphonato]oxy}ethyl)trimethylazanium M+H,True,10.0,Structure unknown,14.1,True,True,False,False,False,False,False,False,85.9,0.06659999999999999,-1.0,PNNL-LIPIDS-POSITIVE.mgf
+present,142,IOBA-NHC,glycerophospholipid,True,MLQMHVBZROKIFK,PS(16:1_18:1) - 2-amino-3-({[3-[hexadec-9-enoyloxy]-2-[octadec-11-enoyloxy]propoxy](hydroxy)phosphoryl}oxy)propanoic acid M+H,True,2.0,Structure unknown,20.9,False,False,False,False,False,False,False,False,79.1,0.19979999999999998,-1.0,GNPS-LIBRARY.mgf
+present,143,IOBA-NHC,glycerophospholipid,True,NXASLICYTANYBI,PC(14:0_18:1) - trimethyl(2-{[2-[octadec-9-enoyloxy]-3-(tetradecanoyloxy)propyl phosphonato]oxy}ethyl)azanium M+H,True,10.0,Inconclusive,56.7,True,True,True,True,False,False,True,False,43.3,0.15380000000000005,-1.0,GNPS-NIST14-MATCHES.mgf
+present,144,IOBA-NHC,glycerophospholipid,True,PGPMCWZMPPZJML,PE(16:1_16:1) - (2-aminoethoxy)[2.3-bis[hexadec-9-enoyloxy]propoxy]phosphinic acid M+H,False,,,,,,,,,,,,,,,
+present,145,IOBA-NHC,glycerophospholipid,True,QFVHCMLUKNHDSH,PC(15:0_16:1) - (2-{[2-[hexadec-9-enoyloxy]-3-(pentadecanoyloxy)propyl phosphonato]oxy}ethyl)trimethylazanium M+H,False,,,,,,,,,,,,,,,
+present,146,IOBA-NHC,glycerophospholipid,True,QJWDAOSZZYVBJZ,PC(16:1_18:2) - (2-{[3-[hexadec-9-enoyloxy]-2-[-octadeca-9.12-dienoyloxy]propyl phosphonato]oxy}ethyl)trimethylazanium M+H,True,10.0,Structure unknown,10.9,True,True,False,False,False,False,False,False,89.1,0.22019999999999995,-1.0,PNNL-LIPIDS-POSITIVE.mgf
+present,147,IOBA-NHC,glycerophospholipid,True,RWKUXQNLWDTSLO,SM(d18:1_16:0) - (2-{[2-hexadecanamido-3-hydroxyoctadec-4-en-1-yl phosphono]oxy}ethyl)trimethylazanium M+H,True,10.0,Structure unknown,12.0,False,False,False,False,False,False,False,False,88.0,0.1603,-1.0,PNNL-LIPIDS-POSITIVE.mgf
+present,148,IOBA-NHC,glycerophospholipid,True,SSRRIJSEUKHYFB,PE(16:1_18:2) - (2-aminoethoxy)[3-[hexadec-9-enoyloxy]-2-[octadeca-9.12-dienoyloxy]propoxy]phosphinic acid M+H,False,,,,,,,,,,,,,,,
+present,149,IOBA-NHC,glycerophospholipid,True,SUGLKZVXTGKYMP,PE(18:1_18:2) - (2-aminoethoxy)[3-[octadec-11-enoyloxy]-2-[octadeca-9.12-dienoyloxy]propoxy]phosphinic acid M+H,False,,,,,,,,,,,,,,,
+present,150,IOBA-NHC,glycerophospholipid,True,SVSLBZPEDBYFGG,PC-O(18:0_16:1) - (2-{[3-[hexadec-9-en-1-yloxy]-2-(octadecanoyloxy)propyl phosphonato]oxy}ethyl)trimethylazanium M+H,True,10.0,Inconsistent evidence,28.3,True,True,False,False,False,False,False,False,71.7,0.057599999999999985,-0.01739999999999997,PNNL-LIPIDS-POSITIVE.mgf
+present,151,IOBA-NHC,glycerophospholipid,True,YBNAKFLXDDROCX,PC(18:1_18:2) - trimethyl(2-{[3-[octadec-11-enoyloxy]-2-[octadeca-9.12-dienoyloxy]propyl phosphonato]oxy}ethyl)azanium M+H,True,10.0,Structure unknown,13.9,True,True,False,False,False,False,False,False,86.1,0.04720000000000002,-1.0,PNNL-LIPIDS-POSITIVE.mgf
+present,152,IOBA-NHC,glycerophospholipid,True,ZTSRQLQWGSDQGP,PE(18:1_18:1) - (2-aminoethoxy)[2-[octadec-11-enoyloxy]-3-[octadec-9-enoyloxy]propoxy]phosphinic acid M+H,True,10.0,Inconsistent evidence,26.7,True,True,False,False,False,False,False,False,73.3,0.16149999999999998,-0.03760000000000008,PNNL-LIPIDS-POSITIVE.mgf
+present,153,MassBank+MoNA,acylcarnitine,False,FNPHNLNTJNMAEE,Massbank:RP025603 Stearoyl-L-Carnitine|stearoylcarnitine|3-octadecanoyloxy-4-(trimethylazaniumyl)butanoate M+H,False,,,,,,,,,,,,,,,
+present,154,MassBank+MoNA,acylcarnitine,False,FUJLYHJROOYKRA,LAUROYLCARNITINE M+H,True,10.0,Consistent evidence,92.7,True,True,True,True,True,True,True,True,7.299999999999997,0.03249999999999997,-1.0,MSNLIB-POSITIVE.mgf
+present,155,MassBank+MoNA,acylcarnitine,False,IPOLTUVFXFHAHI,Massbank:RP025103 Oleoyl-L-Carnitine|(3R)-3-[(Z)-octadec-9-enoyl]oxy-4-(trimethylazaniumyl)butanoate M+H,True,7.0,Consistent evidence,88.9,True,True,True,True,True,True,True,True,11.099999999999994,0.08709999999999996,-1.0,GNPS-NIST14-MATCHES.mgf
+present,156,MassBank+MoNA,acylcarnitine,False,PSHXNVGSVNEJBD,Massbank:RP025402 Tetradecanoyl-L-Carnitine|L-Myristoylcarnitine|(3R)-3-tetradecanoyloxy-4-(trimethylazaniumyl)butanoate M+H,True,10.0,Inconclusive,70.6,True,True,True,True,True,True,True,True,29.400000000000006,0.052100000000000035,-0.18569999999999998,GNPS-LIBRARY.mgf
+present,157,MassBank+MoNA,acylcarnitine,False,XOMRRQXKHMYMOC,Palmitoylcarnitine [M+H]+,True,10.0,Consistent evidence,88.2,True,True,True,True,True,True,True,True,11.799999999999997,0.02859999999999996,-1.0,MSNLIB-POSITIVE.mgf
+present,158,MassBank+MoNA,fatty acid,False,AHRPEPPVBKPDJQ,Massbank:FIO00784 Myriocin-12-en M+H,False,,,,,,,,,,,,,,,
+present,159,MassBank+MoNA,fatty acid,False,BWSQDEWKZUMVIG,(E)-2-decylpent-2-enedioic acid [M+Na]+,False,,,,,,,,,,,,,,,
+present,160,MassBank+MoNA,fatty acid,False,CADNMISJDLVPCK,Roccellic Acid [M+H]+,False,,,,,,,,,,,,,,,
+present,161,MassBank+MoNA,fatty acid,False,CNVZJPUDSLNTQU,PETROSELINIC ACID M+H,False,,,,,,,,,,,,,,,
+present,162,MassBank+MoNA,fatty acid,False,CTXQVLLVFBNZKL,"Massbank:AC000010 AAL toxin TB|2-[2-[(3R,4R,5S,7S,14R,16S)-17-amino-4,14,16-trihydroxy-3,7-dimethylheptadecan-5-yl]oxy-2-oxoethyl]butanedioic acid M+H",False,,,,,,,,,,,,,,,
+present,163,MassBank+MoNA,fatty acid,False,DTOSIQBPPRVQHS,"Massbank:RP030403 ?-linolenic acid|linolenic acid|(9Z,12Z,15Z)-octadeca-9,12,15-trienoic acid M+H",True,3.0,Inconsistent evidence,43.4,True,True,False,False,False,False,True,False,56.6,0.21340000000000003,-0.0343,GNPS-NIST14-MATCHES.mgf
+present,164,MassBank+MoNA,fatty acid,False,GQCJWFPDXATUKS,"2-[2-[19-acetamido-6-(3,4-dicarboxybutanoyloxy)-16,18-dihydroxy-5,9-dimethylicosan-7-yl]oxy-2-oxoethyl]butanedioic aci [M+Na]+",True,1.0,Inconsistent evidence,53.7,True,True,True,True,True,True,True,True,46.3,0.15490000000000004,-1.0,GNPS-NIH-NATURALPRODUCTSLIBRARY_ROUND2_POSITIVE.mgf
+present,165,MassBank+MoNA,fatty acid,False,GWVCYAYKRPLWGK,"(2E,6E,10Z)-12-hydroxy-10-(hydroxymethyl)-6-methyl-2-(4-methylpent-3-enyl)dodeca-2,6,10-trienoic acid [M+NH4]+",False,,,,,,,,,,,,,,,
+present,166,MassBank+MoNA,fatty acid,False,ISQUNAAALVXWGI,"(2E,6E,10E)-14-[(2S,3R,4S,5S,6R)-4,5-dihydroxy-6-(hydroxymethyl)-3-[(2S,3R,4S,5S,6R)-3,4,5-trihydroxy-6-(hydroxymethyl)oxan-2-yl]oxyoxan-2-yl]oxy-4-hydroxy-2,6,10,14-tetramethylhexadeca-2,6,10,15-tetraenoic acid [M+Na]+",False,,,,,,,,,,,,,,,
+present,167,MassBank+MoNA,fatty acid,False,JAZBEHYOTPTENJ,"Massbank:RP030503 Eicosapentaenoic acid|(5Z,8Z,11Z,14Z,17Z)-icosa-5,8,11,14,17-pentaenoic acid M+H",True,7.0,Inconclusive,73.2,False,False,True,True,False,False,True,False,26.799999999999997,0.17879999999999996,0.0020000000000000018,AASDB.mgf
+present,168,MassBank+MoNA,fatty acid,False,KOLGVIJQEZBWIQ,2-decyl-3-hydroxypentanedioic acid [M+NH4]+,False,,,,,,,,,,,,,,,
+present,169,MassBank+MoNA,fatty acid,False,LKLLJYJTYPVCID,"(9Z,12E)-15,16-dihydroxyoctadeca-9,12-dienoic acid [M+Na]+",False,,,,,,,,,,,,,,,
+present,170,MassBank+MoNA,fatty acid,False,LUZSWWYKKLTDHU,Massbank:PR310794 FA 18:3+1O M+H,False,,,,,,,,,,,,,,,
+present,171,MassBank+MoNA,fatty acid,False,MEHUJCGAYMDLEL,Aleuretic Acid [M+H]+,False,,,,,,,,,,,,,,,
+present,172,MassBank+MoNA,fatty acid,False,MRUAUOIMASANKQ,Massbank:AU284903 Lauramidopropylbetaine|3-(Dodecanoylamino)propyl(carboxymethyl)dimethylammonium|carboxymethyl-[3-(dodecanoylamino)propyl]-dimethylazanium M+H,False,,,,,,,,,,,,,,,
+present,173,MassBank+MoNA,fatty acid,False,NNPPLRJHBQPBAQ,"(2Z)-2-[(E)-6-(hydroxymethyl)-2,4,8,10-tetramethyldodec-2-enylidene]-4-methylpentanedioic acid [M+NH4]+",False,,,,,,,,,,,,,,,
+present,174,MassBank+MoNA,fatty acid,False,NPDSHTNEKLQQIJ,"9-hydroxy-10,12-octadecadienoic acid [M+Na]+",False,,,,,,,,,,,,,,,
+present,175,MassBank+MoNA,fatty acid,False,OFVHHCDOMZQVQV,"Massbank:AC000649 Alternaric acid|(E,2S)-2-hydroxy-2-[(1R,2S)-1-hydroxy-2-methylbutyl]-9-[(6R)-6-methyl-2,4-dioxooxan-3-yl]-6-methylidene-9-oxonon-3-enoic acid M+Na",False,,,,,,,,,,,,,,,
+present,176,MassBank+MoNA,fatty acid,False,OYHQOLUKZRVURQ,"Massbank:EQ331601 Linoleic acid|(9Z,12Z)-octadeca-9,12-dienoic acid M+H",True,5.0,Inconclusive,77.6,True,True,False,True,False,False,True,False,22.400000000000006,0.28,0.10880000000000001,MULTIPLEX-SYNTHESIS-LIBRARY-FILTERED-PARTITION-2.mgf
+present,177,MassBank+MoNA,fatty acid,False,PQTARGHEXNJCRK,"(2E,4E)-12-[(10E,12E)-13-carboxy-3-[(2E,4E)-13-carboxy-12,14-dihydroxy-3,5,7-trimethyltetradeca-2,4-dienoyl]oxy-2-(hydroxymethyl)-8,10,12-trimethyltrideca-10,12-dienoyl]oxy-13-(hydroxymethyl)-3,5,7-trimethyltetradeca-2,4-dienedioic acid [M+Na]+",False,,,,,,,,,,,,,,,
+present,178,MassBank+MoNA,fatty acid,False,QOFWRHWADNWKSU,"(2E,6E,10E)-13-[(2R)-6-hydroxy-2,8-dimethyl-3,4-dihydrochromen-2-yl]-2,6,10-trimethyltrideca-2,6,10-trienoic acid M-H",False,,,,,,,,,,,,,,,
+present,179,MassBank+MoNA,fatty acid,False,RAFGELQLHMBRHD,Bixin [M+Na]+,False,,,,,,,,,,,,,,,
+present,180,MassBank+MoNA,fatty acid,False,RGTIBVZDHOMOKC,9-stearolic acid [M+NH4]+,False,,,,,,,,,,,,,,,
+present,181,MassBank+MoNA,fatty acid,False,RHOQRBVFJSAQTR,tetradec-5-ynoic acid [M+H]+,False,,,,,,,,,,,,,,,
+present,182,MassBank+MoNA,fatty acid,False,ROYIOVVKJBERGN,3-hydroxy-2-octylpentanedioic acid [M+H]+,False,,,,,,,,,,,,,,,
+present,183,MassBank+MoNA,fatty acid,False,SZHOJFHSIKHZHA,IS_TRIDECANOIC ACID M+H,False,,,,,,,,,,,,,,,
+present,184,MassBank+MoNA,fatty acid,False,TYWACVZIFBZIQZ,"Massbank:RP029802 N-Oleyl-Isoleucine|N-oleoyl isoleucine|(2S,3S)-3-methyl-2-[[(Z)-octadec-9-enoyl]amino]pentanoic acid M+H",True,10.0,Consistent evidence,87.4,True,True,True,True,False,False,True,False,12.599999999999994,0.07779999999999998,-0.033399999999999985,GNPS-N-ACYL-LIPIDS-MASSQL.mgf
+present,185,MassBank+MoNA,fatty acid,False,UMOAAMQGRRCHPA,Massbank:RP029703 N-Oleyl-Leucine|N-oleoyl leucine|(2S)-4-methyl-2-[[(Z)-octadec-9-enoyl]amino]pentanoic acid M+H,True,10.0,Consistent evidence,85.2,True,True,True,True,False,True,True,True,14.799999999999997,0.14859999999999995,0.06589999999999996,GNPS-N-ACYL-LIPIDS-MASSQL.mgf
+present,186,MassBank+MoNA,fatty acid,False,UVBUBMSSQKOIBE,Massbank:AC000472 Fumonisin B1|Macrofusine M+H,True,2.0,Inconclusive,78.0,True,True,True,True,True,True,True,True,22.0,0.07250000000000001,-1.0,GNPS-LIBRARY.mgf
+present,187,MassBank+MoNA,fatty acid,False,UWKNPULCJWBBDD,Massbank:RP029902 N-Oleoyl-Phenylalanine|N-oleoyl phenylalanine|(2S)-2-[[(Z)-octadec-9-enoyl]amino]-3-phenylpropanoic acid M+H,True,10.0,Consistent evidence,85.6,True,True,True,True,False,False,True,False,14.400000000000006,0.11509999999999998,-1.0,GNPS-N-ACYL-LIPIDS-MASSQL.mgf
+present,188,MassBank+MoNA,fatty acid,False,VZCCETWTMQHEPK,"Massbank:RP014301 gamma-Linolenic acid|(6Z,9Z,12Z)-octadeca-6,9,12-trienoic acid M+H",False,,,,,,,,,,,,,,,
+present,189,MassBank+MoNA,fatty acid,False,WQEPLUUGTLDZJY,PENTANEDECANOIC ACID M+H,False,,,,,,,,,,,,,,,
+present,190,MassBank+MoNA,fatty acid,False,WYYKRDVIBOEORL,Massbank:AC000660 Fumonisin B4 M+H,False,,,,,,,,,,,,,,,
+present,191,MassBank+MoNA,fatty acid,False,XKLJLHAPJBUBNL,Massbank:RP024702 12-Methyltetradecanoic acid M+H,False,,,,,,,,,,,,,,,
+present,192,MassBank+MoNA,fatty acid,False,XMVQWNRDPAAMJB,Chaulmoogric Acid [M+H]+,True,1.0,Inconsistent evidence,48.8,True,True,True,True,False,False,True,False,51.2,0.273,-1.0,BMDMS-NP.mgf
+present,193,MassBank+MoNA,fatty acid,False,YQDJUXPUIRGKNV,"(2E,6E,12E)-18-(2,6-dioxopiperidin-4-yl)-9,11-dihydroxy-8-methoxy-10,12,14-trimethyl-15-oxooctadeca-2,6,12-trienoic acid [M+NH4]+",True,3.0,Inconclusive,78.2,True,True,True,True,True,True,True,True,21.799999999999997,0.13529999999999998,-1.0,MSNLIB-POSITIVE.mgf
+present,194,MassBank+MoNA,fatty acid,False,YZXBAPSDXZZRGB,"Massbank:PR311033 Arachidonic acid (not validated)|5Z,8Z,11Z,14Z-Eicosatetraenoic acid M+H",False,,,,,,,,,,,,,,,
+present,195,MassBank+MoNA,fatty acid,False,ZDHCZVWCTKTBRY,OMEGA-HYDROXYDODECANOIC ACID M+H,True,1.0,Inconsistent evidence,50.7,True,True,True,True,True,True,True,True,49.3,0.17779999999999996,-1.0,BERKELEY-LAB.mgf
+present,196,MassBank+MoNA,fatty acid,False,ZOCYQVNGROEVLU,Massbank:RP024601 13-methylmyristic acid|13-methyltetradecanoic acid M+H,False,,,,,,,,,,,,,,,
+present,197,MassBank+MoNA,fatty acid,False,ZONJATNKKGGVSU,ISOPALMITIC ACID [M+NH4]+,False,,,,,,,,,,,,,,,
+present,198,MassBank+MoNA,glyceride,True,CKLUFKYOOVYBNN,MoNA:198579 Triacylglycerol 16:0-18:1-22:5 M+NH4,False,,,,,,,,,,,,,,,
+present,199,MassBank+MoNA,glyceride,True,CRYOBNPWDCXTLB,MoNA:38877 Triacylglycerol 18:1-18:1-20:4 M+NH4,False,,,,,,,,,,,,,,,
+present,200,MassBank+MoNA,glyceride,True,DCLPKYWRYCMQBW,MoNA:38511 Triacylglycerol 12:0-18:2-18:2 M+NH4,False,,,,,,,,,,,,,,,
+present,201,MassBank+MoNA,glyceride,True,DQKMNCLZNGAXNX,MoNA:198621 Triacylglycerol 16:0-16:0-18:0 M+NH4,False,,,,,,,,,,,,,,,
+present,202,MassBank+MoNA,glyceride,True,DWSYDIFXHASAJD,MoNA:61051 Triacylglycerol 18:1-18:1-18:2 M+NH4,False,,,,,,,,,,,,,,,
+present,203,MassBank+MoNA,glyceride,True,GVEDTRDLMYCMDC,MoNA:41422 Triacylglycerol 16:0-18:1-18:1 M+NH4,False,,,,,,,,,,,,,,,
+present,204,MassBank+MoNA,glyceride,True,KVLSXISIBOLLDR,MoNA:38672 Triacylglycerol 4:0-18:1-18:2 M+NH4,False,,,,,,,,,,,,,,,
+present,205,MassBank+MoNA,glyceride,True,OZNPZPANGNPSFZ,MoNA:37664 Triacylglycerol 4:0-16:0-18:1 M+NH4,False,,,,,,,,,,,,,,,
+present,206,MassBank+MoNA,glyceride,True,URECVIHFNYVHHN,MoNA:31940 Triacylglycerol 17:1-18:1-18:1 M+NH4,False,,,,,,,,,,,,,,,
+present,207,MassBank+MoNA,glyceride,True,ZCHDZACIKMGEJU,MoNA:198533 Triacylglycerol 12:0-16:0-16:0 M+NH4,False,,,,,,,,,,,,,,,
+present,208,MassBank+MoNA,glyceride,True,ZZRGFLVYILOXAK,MoNA:44189 Triacylglycerol 14:0-16:1-18:3 M+NH4,False,,,,,,,,,,,,,,,
+present,209,MassBank+MoNA,glycerophospholipid,True,ASWBNKHCZGQVJV,Massbank:RP012102 PC(16:0/0:0)|Palmitoyllysolectithin|(3-hexadecanoyloxy-2-hydroxypropyl) 2-(trimethylazaniumyl)ethyl phosphate M+H,True,10.0,Inconclusive,63.2,True,True,True,True,True,True,True,True,36.8,0.0736,-1.0,GNPS-NIST14-MATCHES.mgf
+present,210,MassBank+MoNA,glycerophospholipid,False,BWKILASWCLJPBO,"Massbank:PT108130 12:0 LysoPC|Phosphocholine,1-Lauroyl-2-Hydroxy-sn-Glycero-3-|[(2R)-3-dodecanoyloxy-2-hydroxypropyl] 2-trimethylazaniumylethyl phosphate|1-Dodecanoyllysolecithin|1-Lauroyl-2-Hydroxy-sn-Glycero-3-Phosph M+H",False,,,,,,,,,,,,,,,
+present,211,MassBank+MoNA,glycerophospholipid,False,DBHKHNGBVGWQJE,Massbank:PR310835 LPE 18:2 M+H,True,1.0,Inconsistent evidence,35.6,False,False,False,False,False,False,True,False,64.4,0.21389999999999998,-1.0,GNPS-NIH-NATURALPRODUCTSLIBRARY_ROUND2_POSITIVE.mgf
+present,212,MassBank+MoNA,glycerophospholipid,False,IHNKQIMGVNPMTC,Massbank:RP025803 1-Stearoyl-sn-glycero-3-phosphocholine|1-octadecanoyl-sn-glycero-3-phosphocholine|[(2R)-2-hydroxy-3-octadecanoyloxypropyl] 2-(trimethylazaniumyl)ethyl phosphate M+H,True,10.0,Inconclusive,72.1,True,True,True,True,True,True,True,True,27.900000000000006,0.03969999999999996,-1.0,GNPS-NIST14-MATCHES.mgf
+present,213,MassBank+MoNA,glycerophospholipid,False,MNNGEUSDGJJARF,Massbank:PR310849 Hexosyl LPE 18:2 M+H,False,,,,,,,,,,,,,,,
+present,214,MassBank+MoNA,glycerophospholipid,False,MRTUWVDDQVMUCR,Massbank:PR310840 LPC 18:3 M+H,True,6.0,Structure unknown,8.9,True,True,False,False,False,False,False,False,91.1,0.28059999999999996,-1.0,PNNL-LIPIDS-POSITIVE.mgf
+present,215,MassBank+MoNA,glycerophospholipid,False,QYXNIRQICOBIAE,Massbank:PR310834 LPE 18:3 M+H,False,,,,,,,,,,,,,,,
+present,216,MassBank+MoNA,glycerophospholipid,False,RJZVWDTYEWCUAR,Massbank:RP025901 1-pentadecanoyl-2-hydroxy-sn-glycero-3-phosphocholine|1-pentadecanoyl-sn-glycero-3-phosphocholine|[(2R)-2-hydroxy-3-pentadecanoyloxypropyl] 2-(trimethylazaniumyl)ethyl phosphate M+H,False,,,,,,,,,,,,,,,
+present,217,MassBank+MoNA,glycerophospholipid,False,SPJFYYJXNPEZDW,Massbank:PR310843 LPC 18:2 M+H,True,10.0,Structure unknown,12.4,True,True,False,False,False,False,False,False,87.6,0.0847,-1.0,PNNL-LIPIDS-POSITIVE.mgf
+present,218,MassBank+MoNA,glycerophospholipid,False,SRRQPVVYXBTRQK,Massbank:RP026201 1-heptadecanoyl-2-hydroxy-sn-glycero-3-phosphocholine|1-heptadecanoyl-sn-glycero-3-phosphocholine|[(2R)-3-heptadecanoyloxy-2-hydroxypropyl] 2-(trimethylazaniumyl)ethyl phosphate M+H,False,,,,,,,,,,,,,,,
+present,219,MassBank+MoNA,glycerophospholipid,False,UISOORRILGPHLE,Massbank:PR310848 Hexosyl LPE 16:0 M+H,False,,,,,,,,,,,,,,,
+present,220,MassBank+MoNA,glycerophospholipid,False,WKQNRCYKYCKESD,Massbank:PR310842 LPC 18:3 M+H,False,,,,,,,,,,,,,,,
+present,221,MassBank+MoNA,glycerophospholipid,False,WNRCJJWBAXNAPE,Massbank:RP026301 1-tridecanoyl-2-hydroxy-sn-glycero-3-phosphocholine|1-tridecanoyl-sn-glycero-3-phosphocholine|[(2R)-2-hydroxy-3-tridecanoyloxypropyl] 2-(trimethylazaniumyl)ethyl phosphate M+H,False,,,,,,,,,,,,,,,
+present,222,MassBank+MoNA,glycerophospholipid,False,YAMUFBLWGFFICM,Massbank:PR310846 LPC 18:1 M+H,True,10.0,Inconclusive,55.6,True,True,True,True,True,True,True,True,44.4,0.09689999999999999,-1.0,GNPS-NIST14-MATCHES.mgf
+present,223,MassBank+MoNA,glycerophospholipid,False,YVYMBNSKXOXSKW,Massbank:RP026103 1-palmitoyl-2-hydroxy-sn-glycero-3-phosphoethanolamine|1-palmitoyl-sn-glycero-3-phosphoethanolamine|2-azaniumylethyl [(2R)-3-hexadecanoyloxy-2-hydroxypropyl] phosphate M+H,True,10.0,Inconclusive,57.0,True,True,True,True,True,True,True,True,43.0,0.22209999999999996,-1.0,GNPS-NIST14-MATCHES.mgf
+present,224,MassBank+MoNA,sphingolipid,False,AERBNCYCJBRYDG,"Massbank:PR310831 Phytosphingosine (not validated, isomer of 1697) M+H",False,,,,,,,,,,,,,,,
+present,225,MassBank+MoNA,sphingolipid,False,CQKNELOTFUSOTP,"Massbank:PR310830 Dehydrophytosphingosine (not validated, isomer of 1679) M+H",False,,,,,,,,,,,,,,,
+present,226,MassBank+MoNA,sphingolipid,False,IAPUZRMYFXZQIM,Massbank:PR310837 HexCer t18:0 M+H,False,,,,,,,,,,,,,,,
+present,227,MassBank+MoNA,sphingolipid,False,OTKJDMGTUTTYMP,SPHINGANINE M+H,True,10.0,Inconclusive,71.7,True,True,True,True,True,True,True,True,28.299999999999997,0.19099999999999995,-1.0,BERKELEY-LAB.mgf
+present,228,MassBank+MoNA,sphingolipid,False,TZNOUJCNSUIBIN,Massbank:PR310847 MalonylHexCer t18:0 M+H,False,,,,,,,,,,,,,,,
+present,229,MassBank+MoNA,sphingolipid,False,WWUZIQQURGPMPG,"Massbank:RP014701 D-sphingosine|sphingosine|(E,2S,3R)-2-aminooctadec-4-ene-1,3-diol M+H",True,10.0,Consistent evidence,92.1,True,True,True,True,True,True,True,True,7.900000000000006,0.027900000000000036,-1.0,GNPS-NIST14-MATCHES.mgf
+present,230,MassBank+MoNA,sphingolipid,False,WWXZQFWOWANITM,Massbank:PR310828 Dehydrophytosphingosine (not validated) - 2H M+H,False,,,,,,,,,,,,,,,
+present,231,NIST14-MATCHES,acylcarnitine,False,FUJLYHJROOYKRA,Spectral Match to Lauroyl L-carnitine from NIST14 M+H,False,,,,,,,,,,,,,,,
+present,232,NIST14-MATCHES,acylcarnitine,False,IPOLTUVFXFHAHI,Spectral Match to Oleoyl L-carnitine from NIST14 M+H,True,6.0,Consistent evidence,85.8,True,True,True,True,True,True,True,True,14.200000000000003,0.09940000000000004,-1.0,GNPS-SYNTHESIS-CARNITINES.mgf
+present,233,NIST14-MATCHES,acylcarnitine,False,XOMRRQXKHMYMOC,Spectral Match to Palmitoylcarnitine from NIST14 M+H,False,,,,,,,,,,,,,,,
+present,234,NIST14-MATCHES,fatty acid,False,ACHDMUPTZYZIGR,Spectral Match to 9-OxoOTrE from NIST14 M+H,False,,,,,,,,,,,,,,,
+present,235,NIST14-MATCHES,fatty acid,False,BACYUWVYYTXETD,Spectral Match to N-Lauroylsarcosine from NIST14 M+H,True,10.0,Inconclusive,75.2,True,True,True,True,False,False,True,False,24.799999999999997,0.0030999999999999917,-0.010099999999999998,GNPS-N-ACYL-LIPIDS-MASSQL.mgf
+present,236,NIST14-MATCHES,fatty acid,False,BITHHVVYSMSWAG,Spectral Match to cis-11-Eicosenoic acid from NIST14 M+H,False,,,,,,,,,,,,,,,
+present,237,NIST14-MATCHES,fatty acid,False,CQSLTKIXAJTQGA,"Spectral Match to 12,13-DiHOME from NIST14 M+H",False,,,,,,,,,,,,,,,
+present,238,NIST14-MATCHES,fatty acid,False,DEQLZTQITSWABQ,Spectral Match to N-(.alpha.-Linolenoyl)tyrosine from NIST14 M+H,True,2.0,Inconsistent evidence,46.8,True,True,True,True,False,False,True,False,53.2,0.13839999999999997,-0.0958,ECG-ACYL-AMIDES-C4-C24-LIBRARY.mgf
+present,239,NIST14-MATCHES,fatty acid,False,DPUOLQHDNGRHBS,Spectral Match to cis-13-Docosenoic acid from NIST14 M+H,False,,,,,,,,,,,,,,,
+present,240,NIST14-MATCHES,fatty acid,False,GDTXICBNEOEPAZ,Spectral Match to cis-10-Heptadecenoic acid from NIST14 M+H,False,,,,,,,,,,,,,,,
+present,241,NIST14-MATCHES,fatty acid,False,GFNYAPAJUNPMGH,"Spectral Match to (.+/-.)-5,6-Dihydroxy-8Z,11Z,14Z-eicosatrienoic acid from NIST14 M+H",True,1.0,Inconsistent evidence,34.3,False,False,True,True,False,False,True,False,65.7,0.2723,-1.0,MONA.mgf
+present,242,NIST14-MATCHES,fatty acid,False,GURBRQGDZZKITB,"Spectral Match to 12-Oxo-5Z,8Z,10E,14Z-eicosatetraenoic acid from NIST14 M+H",False,,,,,,,,,,,,,,,
+present,243,NIST14-MATCHES,fatty acid,False,GWHCXVQVJPWHRF,Spectral Match to cis-15-Tetracosenoic acid from NIST14 M+H,False,,,,,,,,,,,,,,,
+present,244,NIST14-MATCHES,fatty acid,False,HOBAELRKJCKHQD,"Spectral Match to cis-8,11,14-Eicosatrienoic acid from NIST14 M+H",True,1.0,Inconsistent evidence,50.4,True,True,False,False,False,False,True,False,49.6,0.2077,-1.0,GNPS-NIH-NATURALPRODUCTSLIBRARY_ROUND2_POSITIVE.mgf
+present,245,NIST14-MATCHES,fatty acid,False,HPFXACZRFJDURI,Spectral Match to N-Oleoylglycine from NIST14 M+H,True,4.0,Inconclusive,74.4,True,True,True,True,True,False,True,True,25.599999999999994,0.12539999999999996,0.08479999999999999,ECG-ACYL-AMIDES-C4-C24-LIBRARY.mgf
+present,246,NIST14-MATCHES,fatty acid,False,HQPCSDADVLFHHO,Spectral Match to .omega.-3 Arachidonic acid from NIST14 M+H,False,,,,,,,,,,,,,,,
+present,247,NIST14-MATCHES,fatty acid,False,HXQHFNIKBKZGRP,Spectral Match to Pinolenic acid from NIST14 M+H,True,10.0,Consistent evidence,80.9,True,True,True,True,False,False,True,False,19.099999999999994,0.1543,-0.06569999999999998,BMDMS-NP.mgf
+present,248,NIST14-MATCHES,fatty acid,False,IJBFSOLHRKELLR,Spectral Match to cis-5-Dodecenoic acid from NIST14 M+H,False,,,,,,,,,,,,,,,
+present,249,NIST14-MATCHES,fatty acid,False,IJTNSXPMYKJZPR,Spectral Match to cis-Parinaric acid from NIST14 M+H,False,,,,,,,,,,,,,,,
+present,250,NIST14-MATCHES,fatty acid,False,JBYXPOFIGCOSSB,"Spectral Match to Conjugated linoleic acid (9E,11E) from NIST14 M+H",False,,,,,,,,,,,,,,,
+present,251,NIST14-MATCHES,fatty acid,False,JHXAZBBVQSRKJR,"Spectral Match to 13-Keto-9Z,11E-octadecadienoic acid from NIST14 M+H",True,3.0,Inconclusive,71.6,True,True,True,True,False,False,True,True,28.400000000000006,0.14380000000000004,-0.11149999999999993,MULTIPLEX-SYNTHESIS-LIBRARY-FILTERED-PARTITION-2.mgf
+present,252,NIST14-MATCHES,fatty acid,False,JIWBIWFOSCKQMA,Spectral Match to Stearidonic acid from NIST14 M+H,False,,,,,,,,,,,,,,,
+present,253,NIST14-MATCHES,fatty acid,False,KDYILQLPKVZDGB,"Spectral Match to 9,12-Octadecadiynoic Acid from NIST14 M+H",True,1.0,Inconsistent evidence,49.4,True,True,False,False,False,False,True,False,50.6,0.23760000000000003,-1.0,GNPS-LIBRARY.mgf
+present,254,NIST14-MATCHES,fatty acid,False,KVTFEOAKFFQCCX,Spectral Match to N-Palmitoylglycine from NIST14 M+H,True,1.0,Inconsistent evidence,51.6,True,True,True,True,True,True,True,True,48.4,0.2612,-1.0,ECG-ACYL-AMIDES-C4-C24-LIBRARY.mgf
+present,255,NIST14-MATCHES,fatty acid,False,LUZSWWYKKLTDHU,"Spectral Match to 9-Oxo-10E,12Z-octadecadienoic acid from NIST14 M+H",False,,,,,,,,,,,,,,,
+present,256,NIST14-MATCHES,fatty acid,False,MBMBGCFOFBJSGT,"Spectral Match to cis-4,7,10,13,16,19-Docosahexaenoic acid from NIST14 M+H",False,,,,,,,,,,,,,,,
+present,257,NIST14-MATCHES,fatty acid,False,MUCMKTPAZLSKTL,Spectral Match to 3-Hydroxydodecanoic acid from NIST14 M+H,True,7.0,Consistent evidence,87.0,True,True,True,True,False,False,True,False,13.0,0.13790000000000002,-1.0,MULTIPLEX-SYNTHESIS-LIBRARY-FILTERED-PARTITION-2.mgf
+present,258,NIST14-MATCHES,fatty acid,False,POULHZVOKOAJMA,Spectral Match to Dodecanoic acid from NIST14 M+H,False,,,,,,,,,,,,,,,
+present,259,NIST14-MATCHES,fatty acid,False,QZCMHXPXGACWLJ,Spectral Match to 15-OxoEDE from NIST14 M+H,False,,,,,,,,,,,,,,,
+present,260,NIST14-MATCHES,fatty acid,False,RMUJWENALAQPCS,Spectral Match to 14(Z)-Eicosenoic acid from NIST14 M+H,False,,,,,,,,,,,,,,,
+present,261,NIST14-MATCHES,fatty acid,False,SECPZKHBENQXJG,Spectral Match to Palmitelaidic acid from NIST14 M+H,False,,,,,,,,,,,,,,,
+present,262,NIST14-MATCHES,fatty acid,False,TVIDDXQYHWJXFK,Spectral Match to Dodecanedioic acid from NIST14 M+H,True,10.0,Consistent evidence,89.5,True,True,True,True,True,True,True,True,10.5,0.045599999999999974,-1.0,MULTIPLEX-SYNTHESIS-LIBRARY-FILTERED-PARTITION-2.mgf
+present,263,NIST14-MATCHES,fatty acid,False,TWSWSIQAPQLDBP,"Spectral Match to cis-7,10,13,16-Docosatetraenoic acid from NIST14 M+H",False,,,,,,,,,,,,,,,
+present,264,NIST14-MATCHES,fatty acid,False,UWHZIFQPPBDJPM,Spectral Match to cis-Vaccenic acid from NIST14 M+H,False,,,,,,,,,,,,,,,
+present,265,NIST14-MATCHES,fatty acid,False,UXDPXZQHTDAXOZ,Spectral Match to Fumonisin B2 from NIST14 M+H,True,10.0,Consistent evidence,81.1,True,True,True,True,True,True,True,True,18.900000000000006,0.011800000000000033,-0.01759999999999995,GNPS-NIH-NATURALPRODUCTSLIBRARY_ROUND2_POSITIVE.mgf
+present,266,NIST14-MATCHES,fatty acid,False,VBQNSZQZRAGRIX,"Spectral Match to 5,6-Epoxy-8Z,11Z,14Z-eicosatrienoic acid from NIST14 M+H",False,,,,,,,,,,,,,,,
+present,267,NIST14-MATCHES,fatty acid,False,YLEARPUNMCCKMP,Spectral Match to Arachidonoylglycine from NIST14 M+H,True,1.0,Inconsistent evidence,51.9,True,True,True,True,False,False,True,False,48.1,0.09999999999999998,-1.0,GNPS-N-ACYL-LIPIDS-MASSQL.mgf
+present,268,NIST14-MATCHES,fatty acid,False,YUFFSWGQGVEMMI,"Spectral Match to cis-7,10,13,16,19-Docosapentaenoic acid from NIST14 M+H",False,,,,,,,,,,,,,,,
+present,269,NIST14-MATCHES,fatty acid,False,YWWVWXASSLXJHU,Spectral Match to Myristoleic acid from NIST14 M+H,False,,,,,,,,,,,,,,,
+present,270,NIST14-MATCHES,fatty acid,False,YYVJAABUJYRQJO,Spectral Match to Isomyristic acid from NIST14 M+H,False,,,,,,,,,,,,,,,
+present,271,NIST14-MATCHES,fatty acid,False,YZXBAPSDXZZRGB,"Spectral Match to cis-5,8,11,14-Eicosatetraenoic acid from NIST14 M+H",False,,,,,,,,,,,,,,,
+present,272,NIST14-MATCHES,fatty acid,False,ZONJATNKKGGVSU,"Spectral Match to Pentadecanoic acid, 14-methyl- from NIST14 M+H",False,,,,,,,,,,,,,,,
+present,273,NIST14-MATCHES,fatty acid,False,ZQPPMHVWECSIRJ,Spectral Match to Elaidic acid from NIST14 M+H,True,10.0,Inconclusive,68.5,True,True,True,True,True,True,True,True,31.5,0.12229999999999996,-0.0,MULTIPLEX-SYNTHESIS-LIBRARY-ALL-PARTITION-2.mgf
+present,274,NIST14-MATCHES,glyceride,False,AFSHUZFNMVJNKX,"Spectral Match to 1,2-Dioleoyl-sn-glycerol from NIST14 M+H",False,,,,,,,,,,,,,,,
+present,275,NIST14-MATCHES,glyceride,True,AJMZUFBKADIAKC,Spectral Match to 1-Stearoyl-2-linoleoyl-sn-glycerol from NIST14 M+H,False,,,,,,,,,,,,,,,
+present,276,NIST14-MATCHES,glyceride,False,JVRVKOOOXHGJKI,"Spectral Match to Di-.gamma.-linolenin (6c,9c,12c) from NIST14 M+H",False,,,,,,,,,,,,,,,
+present,277,NIST14-MATCHES,glyceride,True,LBDXVTOFXXDOGH,Spectral Match to 1-Stearoyl-2-docosahexaenoyl-sn-glycerol from NIST14 M+H,False,,,,,,,,,,,,,,,
+present,278,NIST14-MATCHES,glyceride,False,PVNIQBQSYATKKL,"Spectral Match to 1,2,3-Trihexadecanoyl-sn-glycerol from NIST14 M+NH4",True,3.0,Structure unknown,14.5,True,True,False,False,False,False,False,False,85.5,0.04730000000000001,-1.0,PNNL-LIPIDS-POSITIVE.mgf
+present,279,NIST14-MATCHES,glyceride,False,RAPBJBKXYYMYAY,"Spectral Match to Dilinolenin (9c,12c,15c) from NIST14 M+H",False,,,,,,,,,,,,,,,
+present,280,NIST14-MATCHES,glyceride,True,YEJYLHKQOBOSCP,Spectral Match to 1-Palmitoyl-2-oleoyl-sn-glycerol from NIST14 M+H,False,,,,,,,,,,,,,,,
+present,281,NIST14-MATCHES,glycerophospholipid,False,ASWBNKHCZGQVJV,Spectral Match to Lyso-PC(16:0) from NIST14 M+H,True,10.0,Inconclusive,61.6,True,True,True,True,True,True,True,True,38.4,0.024599999999999955,-1.0,MSNLIB-POSITIVE.mgf
+present,282,NIST14-MATCHES,glycerophospholipid,True,BDFWSIAKCXIBBG,Spectral Match to 1-Hexadecanoyl-2-(14-pentadecenoyl)-sn-glycero-3-phosphocholine from NIST14 M+H,False,,,,,,,,,,,,,,,
+present,283,NIST14-MATCHES,glycerophospholipid,False,CDZVJFRXJAUXPP,Spectral Match to 1-Palmitoyl-2-glutaryl phosphatidylcholine from NIST14 M+H,False,,,,,,,,,,,,,,,
+present,284,NIST14-MATCHES,glycerophospholipid,True,DKLQKRSJZISZKW,"Spectral Match to 1-Hexadecanoyl-2-(5Z,8Z,11Z,14Z-eicosatetraenoyl)-sn-glycero-3-phosphoserine from NIST14 M+H",False,,,,,,,,,,,,,,,
+present,285,NIST14-MATCHES,glycerophospholipid,False,DSNRWDQKZIEDDB,"Spectral Match to 1,2-Dioleoyl-sn-glycero-3-phospho-rac-1-glycerol from NIST14 M+Na",True,1.0,Structure unknown,19.1,True,True,False,False,False,False,False,False,80.9,0.20579999999999998,-1.0,GNPS-LIBRARY.mgf
+present,286,NIST14-MATCHES,glycerophospholipid,False,DUYSYHSSBDVJSM,Spectral Match to D-erythro-Sphingosine-1-phosphate from NIST14 M+H,False,,,,,,,,,,,,,,,
+present,287,NIST14-MATCHES,glycerophospholipid,True,HBZNVZIRJWODIB,Spectral Match to 2-Linoleoyl-1-palmitoyl-sn-glycero-3-phosphoethanolamine from NIST14 M+H,False,,,,,,,,,,,,,,,
+present,288,NIST14-MATCHES,glycerophospholipid,True,HUFCXYMYEWLLHT,Spectral Match to 1-Palmitoyl-2-docosahexaenoyl-sn-glycero-3-phospho-(1'-rac-glycerol) from NIST14 M+Na,False,,,,,,,,,,,,,,,
+present,289,NIST14-MATCHES,glycerophospholipid,False,HVAUUPRFYPCOCA,Spectral Match to PAF C-16 from NIST14 M+H,True,10.0,Inconclusive,74.4,True,True,True,False,True,False,True,True,25.599999999999994,0.08179999999999998,-0.1139,MSNLIB-POSITIVE.mgf
+present,290,NIST14-MATCHES,glycerophospholipid,False,HZCLJRFPXMKWHR,Spectral Match to N-Lauroyl-D-erythro-sphingosylphosphorylcholine from NIST14 M+H,True,1.0,Inconclusive,55.6,True,True,True,True,True,True,True,True,44.4,0.07989999999999997,-1.0,GNPS-LIBRARY.mgf
+present,291,NIST14-MATCHES,glycerophospholipid,False,IHNKQIMGVNPMTC,Spectral Match to 1-Octadecanoyl-sn-glycero-3-phosphocholine from NIST14 M+H,True,10.0,Inconsistent evidence,25.0,True,True,True,True,True,True,True,True,75.0,0.08340000000000003,-1.0,MASSBANK.mgf
+present,292,NIST14-MATCHES,glycerophospholipid,True,JLPULHDHAOZNQI,Spectral Match to 1-Palmitoyl-2-linoleoyl-sn-glycero-3-phosphocholine from NIST14 M+H,True,10.0,Inconclusive,66.4,False,False,False,False,False,False,True,False,33.599999999999994,0.03869999999999996,-0.0,MULTIPLEX-SYNTHESIS-LIBRARY-ALL-PARTITION-2.mgf
+present,293,NIST14-MATCHES,glycerophospholipid,False,JLVSPVFPBBFMBE,Spectral Match to Lyso-Sphingomyelin from NIST14 M+H,False,,,,,,,,,,,,,,,
+present,294,NIST14-MATCHES,glycerophospholipid,False,JTERLNYVBOZRHI,"Spectral Match to 1,2-Diarachidonoyl-sn-glycero-3-phosphoethanolamine from NIST14 M+H",False,,,,,,,,,,,,,,,
+present,295,NIST14-MATCHES,glycerophospholipid,False,KILNVBDSWZSGLL,"Spectral Match to 1,2-Dihexadecanoyl-sn-glycero-3-phosphocholine from NIST14 M+Na",False,,,,,,,,,,,,,,,
+present,296,NIST14-MATCHES,glycerophospholipid,False,KIVAJCJTVPWSRJ,Spectral Match to 1-(9Z-Octadecenoyl)-2-tetradecanoyl-sn-glycero-3-phosphocholine from NIST14 M+H,True,10.0,Structure unknown,14.0,True,True,False,False,False,False,False,False,86.0,0.08009999999999995,-1.0,USER-CONTRIBUTED-GNPS2.mgf
+present,297,NIST14-MATCHES,glycerophospholipid,True,KRTOMQDUKGRFDJ,"Spectral Match to 1-Octadecanoyl-2-(5Z,8Z,11Z,14Z-eicosatetraenoyl)-sn-glycero-3-phospho-(1'-myo-inositol) from NIST14 M+H",False,,,,,,,,,,,,,,,
+present,298,NIST14-MATCHES,glycerophospholipid,False,LJARBVLDSOWRJT,"Spectral Match to 1,2-Dipentadecanoyl-sn-glycero-3-phosphocholine from NIST14 M+H",True,10.0,Structure unknown,14.0,True,True,False,False,False,False,False,False,86.0,0.07450000000000001,-1.0,PNNL-LIPIDS-POSITIVE.mgf
+present,299,NIST14-MATCHES,glycerophospholipid,True,MHUZXLUKTLNHIX,"Spectral Match to 1-Heptadecanoyl-2-(5Z,8Z,11Z,14Z-eicosatetraenoyl)-sn-glycero-3-phosphocholine from NIST14 M+H",True,10.0,Structure unknown,14.5,True,True,False,False,False,False,False,False,85.5,0.006000000000000005,-1.0,PNNL-LIPIDS-POSITIVE.mgf
+present,300,NIST14-MATCHES,glycerophospholipid,True,MPWUZHVZZKSTPV,Spectral Match to 2-Docosahexaenoyl-1-palmitoyl-sn-glycero-3-phosphoethanolamine from NIST14 M+H,True,7.0,Structure unknown,11.1,True,True,False,False,False,False,False,False,88.9,0.017800000000000038,-1.0,PNNL-LIPIDS-POSITIVE.mgf
+present,301,NIST14-MATCHES,glycerophospholipid,False,MWRBNPKJOOWZPW,"Spectral Match to 1,2-Di-(9Z-octadecenoyl)-sn-glycero-3-phosphoethanolamine from NIST14 M+Na",False,,,,,,,,,,,,,,,
+present,302,NIST14-MATCHES,glycerophospholipid,True,MZWGYEJOZNRLQE,Spectral Match to 1-Stearoyl-2-myristoyl-sn-glycero-3-phosphocholine from NIST14 M+H,True,1.0,Structure unknown,27.3,True,True,False,False,False,False,False,False,72.7,0.13339999999999996,-1.0,USER-CONTRIBUTED-GNPS2.mgf
+present,303,NIST14-MATCHES,glycerophospholipid,False,NBEADXWAAWCCDG,Spectral Match to N-Oleoyl-D-erythro-sphingosylphosphorylcholine from NIST14 M+Na,False,,,,,,,,,,,,,,,
+present,304,NIST14-MATCHES,glycerophospholipid,False,NEZDNQCXEZDCBI,"Spectral Match to 1,2-Ditetradecanoyl-sn-glycero-3-phosphoethanolamine from NIST14 M+H",False,,,,,,,,,,,,,,,
+present,305,NIST14-MATCHES,glycerophospholipid,True,PYVRVRFVLRNJLY,Spectral Match to 1-(9Z-Octadecenoyl)-sn-glycero-3-phosphoethanolamine from NIST14 M+H,True,10.0,Structure unknown,11.2,True,True,False,False,False,False,False,False,88.8,0.23150000000000004,-1.0,PNNL-LIPIDS-POSITIVE.mgf
+present,306,NIST14-MATCHES,glycerophospholipid,False,RBDNSJMXMWTPCS,"Spectral Match to 1,2-Di(4Z,7Z,10Z,13Z,16Z,19Z-docosahexaenoyl)-sn-glycero-3-phosphoethanolamine from NIST14 M+H",False,,,,,,,,,,,,,,,
+present,307,NIST14-MATCHES,glycerophospholipid,False,RPXHXZNGZBHSMJ,Spectral Match to 1-Myristoyl-2-hydroxy-sn-glycero-3-phosphoethanolamine from NIST14 M+H,False,,,,,,,,,,,,,,,
+present,308,NIST14-MATCHES,glycerophospholipid,False,RTWAYAIMWLNAJW,"Spectral Match to 1,2-Diheptadecanoyl-sn-glycero-3-phosphocholine from NIST14 M+H",True,10.0,Structure unknown,13.5,True,True,False,False,False,False,False,False,86.5,0.08579999999999999,-1.0,PNNL-LIPIDS-POSITIVE.mgf
+present,309,NIST14-MATCHES,glycerophospholipid,False,SKJMUADLQLZAGH,Spectral Match to 1-Lignoceroyl-2-hydroxy-sn-glycero-3-phosphocholine from NIST14 M+H,False,,,,,,,,,,,,,,,
+present,310,NIST14-MATCHES,glycerophospholipid,False,SRRQPVVYXBTRQK,Spectral Match to 1-Heptadecanoyl-sn-glycero-3-phosphocholine from NIST14 M+H,True,10.0,Structure unknown,14.0,True,True,False,False,False,False,False,False,86.0,0.0393,-1.0,PNNL-LIPIDS-POSITIVE.mgf
+present,311,NIST14-MATCHES,glycerophospholipid,False,SRZBVCCSIMMDOV,Spectral Match to 1-O-Hexadecyl-2-O-(2E-butenoyl)-sn-glyceryl-3-phosphocholine from NIST14 M+H,True,10.0,Structure unknown,12.8,True,True,False,False,False,False,False,False,87.2,0.07740000000000002,-1.0,USER-CONTRIBUTED-GNPS2.mgf
+present,312,NIST14-MATCHES,glycerophospholipid,False,SSCDRSKJTAQNNB,"Spectral Match to 1,2-Dilinoleoyl-sn-glycero-3-phosphoethanolamine from NIST14 M+H",False,,,,,,,,,,,,,,,
+present,313,NIST14-MATCHES,glycerophospholipid,False,TVACALAUIQMRDF,Spectral Match to Monolauryl phosphate from NIST14 M+H,False,,,,,,,,,,,,,,,
+present,314,NIST14-MATCHES,glycerophospholipid,False,UATOAILWGVYRQS,Spectral Match to 1-Arachidoyl-2-hydroxy-sn-glycero-3-phosphocholine from NIST14 M+H,True,10.0,Structure unknown,12.0,True,True,False,False,False,False,False,False,88.0,0.11439999999999995,-1.0,USER-CONTRIBUTED-GNPS2.mgf
+present,315,NIST14-MATCHES,glycerophospholipid,False,UIINDYGXBHJQHX,Spectral Match to 1-Behenoyl-2-hydroxy-sn-glycero-3-phosphocholine from NIST14 M+Na,False,,,,,,,,,,,,,,,
+present,316,NIST14-MATCHES,glycerophospholipid,True,XBGIMYLOTRDXPK,Spectral Match to 1-(10Z-Heptadecenoyl)-sn-glycero-3-phosphocholine from NIST14 M+H,False,,,,,,,,,,,,,,,
+present,317,NIST14-MATCHES,glycerophospholipid,False,XXKFQTJOJZELMD,"Spectral Match to 1,2-Di-(9Z,12Z,15Z-octadecatrienoyl)-sn-glycero-3-phosphocholine from NIST14 M+H",True,10.0,Structure unknown,14.0,True,True,False,False,False,False,False,False,86.0,0.07369999999999999,-1.0,PNNL-LIPIDS-POSITIVE.mgf
+present,318,NIST14-MATCHES,glycerophospholipid,True,XYYHNDVKALDFHQ,"Spectral Match to 1-Octadecanoyl-2-(4Z,7Z,10Z,13Z,16Z,19Z-docosahexaenoyl)-sn-glycero-3-phosphoethanolamine from NIST14 M+H",False,,,,,,,,,,,,,,,
+present,319,NIST14-MATCHES,glycerophospholipid,True,YAMUFBLWGFFICM,Spectral Match to 1-(9Z-Octadecenoyl)-sn-glycero-3-phosphocholine from NIST14 M+H,True,10.0,Inconsistent evidence,53.2,True,True,True,False,True,False,True,True,46.8,0.18000000000000005,-1.0,MASSBANK.mgf
+present,320,NIST14-MATCHES,glycerophospholipid,False,ZDFOCDTXDPKJKA,Spectral Match to Azelaoyl PAF from NIST14 M+H,False,,,,,,,,,,,,,,,
+present,321,NIST14-MATCHES,sphingolipid,False,AERBNCYCJBRYDG,Spectral Match to Phytosphingosine from NIST14 M+H,True,10.0,Consistent evidence,87.6,True,True,True,True,True,True,True,True,12.400000000000006,0.047699999999999965,-1.0,MSNLIB-POSITIVE.mgf
+present,322,NIST14-MATCHES,sphingolipid,False,HHJTWTPUPVQKNA,Spectral Match to Psychosine from NIST14 M+H,False,,,,,,,,,,,,,,,
+present,323,NIST14-MATCHES,sphingolipid,False,IYCYEZLMOLRFAN,Spectral Match to N-(Dodecanoyl)-1-.beta.-glucosyl-sphing-4-enine from NIST14 M+H,False,,,,,,,,,,,,,,,
+present,324,NIST14-MATCHES,sphingolipid,False,KFQUQCFJDMSIJF,Spectral Match to Heptadecasphinganine from NIST14 M+H,False,,,,,,,,,,,,,,,
+present,325,NIST14-MATCHES,sphingolipid,False,OTKJDMGTUTTYMP,Spectral Match to D-erythro-Sphinganine from NIST14 M+H,True,10.0,Consistent evidence,88.2,True,True,True,True,True,True,True,True,11.799999999999997,0.04259999999999997,-1.0,MONA.mgf
+present,326,NIST14-MATCHES,sphingolipid,False,RBEJCQPPFCKTRZ,Spectral Match to Heptadecasphing-4-enine from NIST14 M+H,True,1.0,Inconsistent evidence,53.1,True,True,True,True,True,True,True,True,46.9,0.13890000000000002,-1.0,GNPS-LIBRARY.mgf
+present,327,NIST14-MATCHES,sphingolipid,False,VJSBNBBOSZJDKB,Spectral Match to N-Tetracosenoyl-4-sphingenine from NIST14 M+H,False,,,,,,,,,,,,,,,
+present,328,NIST14-MATCHES,sphingolipid,False,VODZWWMEJITOND,Spectral Match to N-Stearoyl-D-erythro-sphingosine from NIST14 M+H,False,,,,,,,,,,,,,,,
+present,329,NIST14-MATCHES,sphingolipid,False,WWUZIQQURGPMPG,Spectral Match to D-erythro-C18-Sphingosine from NIST14 M+H,True,10.0,Consistent evidence,85.7,True,True,True,True,True,True,True,True,14.299999999999997,0.04379999999999995,-1.0,MASSBANK.mgf
+present,330,NIST14-MATCHES,sphingolipid,False,YUULKFVZRXQHPM,Spectral Match to N-Nervonoyl-D-erythro-sphinganine from NIST14 M+H,False,,,,,,,,,,,,,,,
+absent,1,GNPS-LIBRARY,acylcarnitine,False,FUJLYHJROOYKRA,LAUROYLCARNITINE - 40.0 eV M+H,True,8.0,Consistent evidence,80.3,False,False,False,False,False,False,True,False,19.700000000000003,0.25780000000000003,0.04170000000000007,GNPS-SYNTHESIS-CARNITINES.mgf
+absent,2,GNPS-LIBRARY,acylcarnitine,False,MJLXQSQYKZWZCB,Linoleyl Carnitine M+H,False,,,,,,,,,,,,,,,
+absent,3,GNPS-LIBRARY,acylcarnitine,False,XOMRRQXKHMYMOC,Palmitoylcarnitine -  eV M+H,True,3.0,Inconclusive,71.9,False,False,False,False,False,False,True,False,28.099999999999994,0.1895,-1.0,GNPS-SYNTHESIS-CARNITINES.mgf
+absent,4,GNPS-LIBRARY,fatty acid,False,ABFLXZVYEZUBTD,Nicotianoside IV M+NH4,False,,,,,,,,,,,,,,,
+absent,5,GNPS-LIBRARY,fatty acid,False,AQVOANKSGFAANH,4-hydroxy-3-tetratrenylbenzoic acid M+H,False,,,,,,,,,,,,,,,
+absent,6,GNPS-LIBRARY,fatty acid,False,CMVHSAVSHMJYIU,"Dereplicator Identification - 6-(2,12-Dihydroxytridecyl)-2,4-dihydroxybenzoic_acid_12'-Deoxy,_4-Me_ether,_2'-Ac M+H",False,,,,,,,,,,,,,,,
+absent,7,GNPS-LIBRARY,fatty acid,False,CSDAKHXEYAPDJI,N-(3-hydroxytetradecanoyl)-L-phenylalanine M+H,False,,,,,,,,,,,,,,,
+absent,8,GNPS-LIBRARY,fatty acid,False,CUOJDWBMJMRDHN,Plipastatin M+H,False,,,,,,,,,,,,,,,
+absent,9,GNPS-LIBRARY,fatty acid,False,DTOSIQBPPRVQHS,Linolenic acid M+H,False,,,,,,,,,,,,,,,
+absent,10,GNPS-LIBRARY,fatty acid,False,FOFMDMVEJPEQQX,Putative orfamide G M+H,False,,,,,,,,,,,,,,,
+absent,11,GNPS-LIBRARY,fatty acid,False,FWGUGBNIAQFVCD,Arylomycin A4 M+H,False,,,,,,,,,,,,,,,
+absent,12,GNPS-LIBRARY,fatty acid,False,GVPNSEUJUHCMNP,Lichenysin C15 M+H,True,1.0,Inconsistent evidence,53.3,True,True,True,True,False,False,True,False,46.7,0.15849999999999997,-1.0,DEREPLICATOR_IDENTIFIED_LIBRARY.mgf
+absent,13,GNPS-LIBRARY,fatty acid,False,HHXMOTDTSDYYEI,4-Oxododecanedioic acid M+H,False,,,,,,,,,,,,,,,
+absent,14,GNPS-LIBRARY,fatty acid,False,HPBKRTWLUQRMNA,Surfactin D M+H,False,,,,,,,,,,,,,,,
+absent,15,GNPS-LIBRARY,fatty acid,False,INBIYAAZYRMBMY,(E)-octadec-5-enoylhomoserine M+H,True,3.0,Inconclusive,71.8,True,True,True,True,False,False,True,False,28.200000000000003,0.12090000000000001,0.07469999999999999,ECG-ACYL-AMIDES-C4-C24-LIBRARY.mgf
+absent,16,GNPS-LIBRARY,fatty acid,False,JQXGCBKGIBTCHY,2-Hydroxylinolenic acid M+H,False,,,,,,,,,,,,,,,
+absent,17,GNPS-LIBRARY,fatty acid,False,KXSOIYZLDANCPG,3-(myristoyloxy)palmitoyl lysine from Cohen et al Nature 549 48 53 2017 M+H,False,,,,,,,,,,,,,,,
+absent,18,GNPS-LIBRARY,fatty acid,False,LLSJTZKYHAGGNT,BCFA_1 M+H,False,,,,,,,,,,,,,,,
+absent,19,GNPS-LIBRARY,fatty acid,False,MFLIZIZGXXFQSC,Lichenysin C14 M+H,False,,,,,,,,,,,,,,,
+absent,20,GNPS-LIBRARY,fatty acid,False,MGUXKTPWMQWLJV,Xanthomonic Acid M+H,False,,,,,,,,,,,,,,,
+absent,21,GNPS-LIBRARY,fatty acid,False,MRUAUOIMASANKQ,Cocamidopropyl betaine M+H,True,10.0,Inconsistent evidence,47.7,True,True,True,False,False,False,True,False,52.3,0.0383,-0.0,MULTIPLEX-SYNTHESIS-LIBRARY-ALL-PARTITION-3.mgf
+absent,22,GNPS-LIBRARY,fatty acid,False,MYAXJEBANUBRMO,(3-hydroxydodecanoyl)homoserine M+H,True,1.0,Inconsistent evidence,54.4,True,True,True,True,False,False,True,False,45.6,0.021599999999999953,-1.0,3-HYDROXY-ACYL-AMIDES-LIBRARY.mgf
+absent,23,GNPS-LIBRARY,fatty acid,False,MZFBXPBSKNBNBC,pentadecanoylhomoserine M+H,True,5.0,Consistent evidence,84.7,True,True,True,True,False,False,True,False,15.299999999999997,0.07809999999999995,-1.0,ECG-ACYL-AMIDES-C4-C24-LIBRARY.mgf
+absent,24,GNPS-LIBRARY,fatty acid,False,MZUHHHSFDVDBCZ,Putative (3-hydroxyhexadecanoyl)glycine (aka Commendamide) M+H,False,,,,,,,,,,,,,,,
+absent,25,GNPS-LIBRARY,fatty acid,False,OJKZQAIICZVIPI,Putative orfamide D M+H,False,,,,,,,,,,,,,,,
+absent,26,GNPS-LIBRARY,fatty acid,False,OOEOVXMORBPOKC,Fumifungin M+H,True,1.0,Inconsistent evidence,50.7,True,True,True,True,False,False,True,False,49.3,0.18010000000000004,-1.0,GNPS-NIH-NATURALPRODUCTSLIBRARY_ROUND2_POSITIVE.mgf
+absent,27,GNPS-LIBRARY,fatty acid,False,OYHQOLUKZRVURQ,Linoleic acid M+H,False,,,,,,,,,,,,,,,
+absent,28,GNPS-LIBRARY,fatty acid,False,PDEJWCOMIACOMR,Putative (3-hydroxyoctadecanoyl)glycine M+H,False,,,,,,,,,,,,,,,
+absent,29,GNPS-LIBRARY,fatty acid,False,PRWKYFMGTPUNRN,dodecanoylhomoserine M+H,True,3.0,Consistent evidence,80.2,True,True,True,True,False,False,True,False,19.799999999999997,0.030399999999999983,-1.0,GNPS-N-ACYL-LIPIDS-MASSQL.mgf
+absent,30,GNPS-LIBRARY,fatty acid,False,QCIXJWJTYMNYKF,stearoylhomoserine M+H,True,3.0,Inconclusive,79.7,True,True,True,True,False,False,True,False,20.299999999999997,0.04379999999999995,-1.0,GNPS-N-ACYL-LIPIDS-MASSQL.mgf
+absent,31,GNPS-LIBRARY,fatty acid,False,QQHJDPROMQRDLA,Thapsic acid M+H,False,,,,,,,,,,,,,,,
+absent,32,GNPS-LIBRARY,fatty acid,False,RSJNQEQMNKVKLL,(E)-hexadec-7-enoylhomoserine M+H,True,4.0,Inconclusive,67.0,True,True,True,False,False,False,True,False,33.0,0.10050000000000003,0.0403,ECG-ACYL-AMIDES-C4-C24-LIBRARY.mgf
+absent,33,GNPS-LIBRARY,fatty acid,False,STDTUHSFISWYFO,Putative orfamide C M+H,False,,,,,,,,,,,,,,,
+absent,34,GNPS-LIBRARY,fatty acid,False,UVBUBMSSQKOIBE,Fumonisin B1 M+H,False,,,,,,,,,,,,,,,
+absent,35,GNPS-LIBRARY,fatty acid,False,VGZNPOHVJNZAOU,Dihydrobacillaene M+H,False,,,,,,,,,,,,,,,
+absent,36,GNPS-LIBRARY,fatty acid,False,WBHHMMIMDMUBKC,Ricinoleic acid M+Na,False,,,,,,,,,,,,,,,
+absent,37,GNPS-LIBRARY,fatty acid,False,WOIAAVJAGKBTTQ,(3-oxododecanoyl)homoserine M+H,False,,,,,,,,,,,,,,,
+absent,38,GNPS-LIBRARY,fatty acid,False,WXVSRQQYJSWGRV,(3-oxohexadecanoyl)homoserine M+H,False,,,,,,,,,,,,,,,
+absent,39,GNPS-LIBRARY,fatty acid,False,XRKHRWPJZDEFAP,(E)-(3-oxotetradec-5-enoyl)homoserine M+H,False,,,,,,,,,,,,,,,
+absent,40,GNPS-LIBRARY,fatty acid,False,YKQKOGLJZIAXBT,(3-hydroxytetradecanoyl)homoserine M+H,True,1.0,Inconsistent evidence,54.0,True,True,True,True,False,False,True,False,46.0,0.04930000000000001,-1.0,3-HYDROXY-ACYL-AMIDES-LIBRARY.mgf
+absent,41,GNPS-LIBRARY,fatty acid,False,YZXBAPSDXZZRGB,Arachidonic_acid M+H,False,,,,,,,,,,,,,,,
+absent,42,GNPS-LIBRARY,fatty acid,False,ZQPPMHVWECSIRJ,Oleic_acid M+H,False,,,,,,,,,,,,,,,
+absent,43,GNPS-LIBRARY,fatty acid,False,ZZOZWXMOQJGRKJ,tridecanoylhomoserine M+H,True,3.0,Inconclusive,79.2,True,True,True,True,False,False,True,False,20.799999999999997,0.06830000000000003,-1.0,GNPS-N-ACYL-LIPIDS-MASSQL.mgf
+absent,44,GNPS-LIBRARY,glyceride,False,AMXRERGJDVUTMF,"(2S)-2,3-bis(tetradecanoyloxy)propyl hexadecanoate M+NH4",False,,,,,,,,,,,,,,,
+absent,45,GNPS-LIBRARY,glyceride,True,BYLXXZYUDXCZFN,"Dereplicator Identification - DG(18:2(9Z,12Z)/18:4(6Z,9Z,12Z,15Z)/0:0) M+H",False,,,,,,,,,,,,,,,
+absent,46,GNPS-LIBRARY,glyceride,True,FBFWDBGUSMGXPI,"TG(17:0_17:0_17:0) - 2,3-di(heptadecanoyloxy)propyl heptadecanoate M+NH4",False,,,,,,,,,,,,,,,
+absent,47,GNPS-LIBRARY,glyceride,False,GXTVIPRLXUTROY,"(2R)-1-[(11Z)-icos-11-enoyloxy]-3-[(9Z)-octadec-9-enoyloxy]propan-2-yl (4Z,7Z,10Z,13Z,16Z)-docosa-4,7,10,13,16-pentaenoate M+NH4",False,,,,,,,,,,,,,,,
+absent,48,GNPS-LIBRARY,glyceride,False,JOURDTSYZKYHFB,"2,3-bis[octadec-9-enoyloxy]propyl octadec-11-enoate M+NH4",True,10.0,Structure unknown,13.5,True,True,False,False,False,False,False,False,86.5,0.14639999999999997,-1.0,PNNL-LIPIDS-POSITIVE.mgf
+absent,49,GNPS-LIBRARY,glyceride,True,KGLAHZTWGPHKFF,1-Palmitoyl-2-oleoyl-3-linoleoyl-rac-glycerol M+Na,False,,,,,,,,,,,,,,,
+absent,50,GNPS-LIBRARY,glyceride,False,WOPXUTZTLHAOFJ,"(2S)-1-[(11Z)-octadec-11-enoyloxy]-3-[(9Z,12Z)-octadeca-9,12-dienoyloxy]propan-2-yl (9Z,12Z)-octadeca-9,12-dienoate M+NH4",False,,,,,,,,,,,,,,,
+absent,51,GNPS-LIBRARY,glyceride,True,YEJYLHKQOBOSCP,DG(16:0_18:1_0:0) - 1-(hexadecanoyloxy)-3-hydroxypropan-2-yl-octadec-9-enoate M+H,False,,,,,,,,,,,,,,,
+absent,52,GNPS-LIBRARY,glycerophospholipid,False,AEUCYCQYAUFAKH,"(2-{[2,3-bis[icos-11-enoyloxy]propyl phosphonato]oxy}ethyl)trimethylazanium M+H",True,10.0,Structure unknown,14.0,True,True,False,False,False,False,False,False,86.0,0.07720000000000005,-1.0,PNNL-LIPIDS-POSITIVE.mgf
+absent,53,GNPS-LIBRARY,glycerophospholipid,False,AFGCQQMYOJWBDB,3-hydroxy-2-(tetracos-15-enamido)octadec-10-en-1-yl (2-(trimethylammonio)ethyl) phosphate M+H,True,10.0,Structure unknown,14.0,False,False,False,False,False,False,False,False,86.0,0.07399999999999995,-1.0,PNNL-LIPIDS-POSITIVE.mgf
+absent,54,GNPS-LIBRARY,glycerophospholipid,False,ASWBNKHCZGQVJV,LysoPhosphatidylcholine_16_0 M+H,True,10.0,Structure unknown,12.4,True,True,False,False,False,False,False,False,87.6,0.2528,-1.0,PNNL-LIPIDS-POSITIVE.mgf
+absent,55,GNPS-LIBRARY,glycerophospholipid,False,CTYLTOVZVTVNPW,"(2S)-2-amino-3-({hydroxy[(2R)-3-[(5Z,8Z,11Z)-icosa-5,8,11-trienoyloxy]-2-(octadecanoyloxy)propoxy]phosphoryl}oxy)propanoic acid M+H",False,,,,,,,,,,,,,,,
+absent,56,GNPS-LIBRARY,glycerophospholipid,True,DCIHLTIBNFDPMW,phosphatidylethanolamine (15:0/16:0) M+H,False,,,,,,,,,,,,,,,
+absent,57,GNPS-LIBRARY,glycerophospholipid,False,DUAFKXOFBZQTQE,myristoylCoA M+H,False,,,,,,,,,,,,,,,
+absent,58,GNPS-LIBRARY,glycerophospholipid,True,DZPKSVTWWIZUMS,"PC(18:2_18:0) - trimethyl(2-{[3-[octadeca-9,12-dienoyloxy]-2-(octadecanoyloxy)propyl phosphonato]oxy}ethyl)azanium M+Na",False,,,,,,,,,,,,,,,
+absent,59,GNPS-LIBRARY,glycerophospholipid,True,FXNACVVCWBVCGD,phosphatidylethanolamine (14:0/16:0) M+H,False,,,,,,,,,,,,,,,
+absent,60,GNPS-LIBRARY,glycerophospholipid,False,GTJWBKWRZBNEEQ,calyculinamide  M+H,False,,,,,,,,,,,,,,,
+absent,61,GNPS-LIBRARY,glycerophospholipid,False,HZCLJRFPXMKWHR,2-dodecanamido-3-hydroxyoctadec-4-en-1-yl (2-(trimethylammonio)ethyl) phosphate M+H,False,,,,,,,,,,,,,,,
+absent,62,GNPS-LIBRARY,glycerophospholipid,False,IBUKXRINTKQBRQ,"[2,3-bis(hexadecanoyloxy)propoxy]({[2,3,4,5,6-pentahydroxycyclohexyl]oxy})phosphinic acid M+H",False,,,,,,,,,,,,,,,
+absent,63,GNPS-LIBRARY,glycerophospholipid,False,LFHRMWNSMZHYES,Brominated Phosphatidylcholine mz 2+ C24H47BrNO8 - putative - Functions on the acyl moity have unknown location M+H,False,,,,,,,,,,,,,,,
+absent,64,GNPS-LIBRARY,glycerophospholipid,False,LKQLRGMMMAHREN,3-hydroxy-2-stearamidooctadec-4-en-1-yl (2-(trimethylammonio)ethyl) phosphate M+H,True,10.0,Structure unknown,14.3,False,False,False,False,False,False,False,False,85.7,0.0343,-1.0,PNNL-LIPIDS-POSITIVE.mgf
+absent,65,GNPS-LIBRARY,glycerophospholipid,False,LVNGJLRDBYCPGB,"(2-aminoethoxy)[2,3-bis(octadecanoyloxy)propoxy]phosphinic acid M+H",False,,,,,,,,,,,,,,,
+absent,66,GNPS-LIBRARY,glycerophospholipid,False,MXODENYWDIJSEN,(2S)-2-amino-3-({[(2R)-2-(hexadecanoyloxy)-3-[(11Z)-octadec-11-enoyloxy]propoxy](hydroxy)phosphoryl}oxy)propanoic acid M+H,True,1.0,Structure unknown,25.3,True,True,False,False,False,False,False,False,74.7,0.2429,-1.0,PNNL-LIPIDS-POSITIVE.mgf
+absent,67,GNPS-LIBRARY,glycerophospholipid,False,NEZDNQCXEZDCBI,"(2-aminoethoxy)[2,3-bis(tetradecanoyloxy)propoxy]phosphinic acid M+H",False,,,,,,,,,,,,,,,
+absent,68,GNPS-LIBRARY,glycerophospholipid,True,NRJAVPSFFCBXDT,"PC(18:0_18:0) - 1,2-dioctadecanoyl-sn-glycero-3-phosphocholine M+H",False,,,,,,,,,,,,,,,
+absent,69,GNPS-LIBRARY,glycerophospholipid,False,OPVZUEPSMJNLOM,[1-hexadecanoyloxy-3-phosphonooxypropan-2-yl]octadec-9-enoate M+Na,False,,,,,,,,,,,,,,,
+absent,70,GNPS-LIBRARY,glycerophospholipid,False,OWIQDHDCLGBOFU,(2S)-2-amino-3-({hydroxy[(2R)-3-[(11Z)-octadec-11-enoyloxy]-2-(octadecanoyloxy)propoxy]phosphoryl}oxy)propanoic acid M+H,True,6.0,Structure unknown,13.8,True,True,False,False,False,False,False,False,86.2,0.29079999999999995,-1.0,PNNL-LIPIDS-POSITIVE.mgf
+absent,71,GNPS-LIBRARY,glycerophospholipid,True,RTWAYAIMWLNAJW,"PC(17:0_17:0) - 1,2-diheptadecanoyl-sn-glycero-3-phosphocholine M+H",True,10.0,Structure unknown,13.8,True,True,False,False,False,False,False,False,86.2,0.05410000000000004,-1.0,PNNL-LIPIDS-POSITIVE.mgf
+absent,72,GNPS-LIBRARY,glycerophospholipid,False,SDEURMLKLAEUAY,"(2-{[2,3-bis[docos-13-enoyloxy]propyl phosphonato]oxy}ethyl)trimethylazanium M+H",False,,,,,,,,,,,,,,,
+absent,73,GNPS-LIBRARY,glycerophospholipid,False,TZCPCKNHXULUIY,"2-amino-3-({[2,3-bis(octadecanoyloxy)propoxy](hydroxy)phosphoryl}oxy)propanoic acid M+H",False,,,,,,,,,,,,,,,
+absent,74,GNPS-LIBRARY,glycerophospholipid,False,URDBSUCIYKJPCG,"[2,3-dihydroxypropoxy][3-[octadec-9-enoyloxy]-2-(octadecanoyloxy)propoxy]phosphinic acid M+H",False,,,,,,,,,,,,,,,
+absent,75,GNPS-LIBRARY,glycerophospholipid,False,UTSXKUOHAAGJOV,"(2S)-2-amino-3-({hydroxy[(2R)-3-[(5Z,8Z,11Z,14Z)-icosa-5,8,11,14-tetraenoyloxy]-2-(octadecanoyloxy)propoxy]phosphoryl}oxy)propanoic acid M+H",True,2.0,Structure unknown,20.1,True,True,False,False,False,False,False,False,79.9,0.29990000000000006,-1.0,PNNL-LIPIDS-POSITIVE.mgf
+absent,76,GNPS-LIBRARY,glycerophospholipid,True,VQQFJLCUEFKGHJ,phosphatidylethanolamine (14:0/15:0) M+H,False,,,,,,,,,,,,,,,
+absent,77,GNPS-LIBRARY,glycerophospholipid,False,WKJDWDLHIOUPPL,"2-amino-3-({[2,3-bis(tetradecanoyloxy)propoxy](hydroxy)phosphoryl}oxy)propanoic acid M+H",False,,,,,,,,,,,,,,,
+absent,78,GNPS-LIBRARY,glycerophospholipid,False,XYLWKHKCYHMVMA,SphingomyelinSM_d18_0_18_1_9Z M+H,False,,,,,,,,,,,,,,,
+absent,79,GNPS-LIBRARY,glycerophospholipid,False,XYYHNDVKALDFHQ,"(2-aminoethoxy)[(2R)-2-[(4Z,7Z,10Z,13Z,16Z,19Z)-docosa-4,7,10,13,16,19-hexaenoyloxy]-3-(octadecanoyloxy)propoxy]phosphinic acid M+H",False,,,,,,,,,,,,,,,
+absent,80,GNPS-LIBRARY,glycerophospholipid,False,YAMUFBLWGFFICM,1_18_1_lysophosphatidylcholine M+H,False,,,,,,,,,,,,,,,
+absent,81,GNPS-LIBRARY,glycerophospholipid,True,YNDYKPRNFWPPFU,PA(16:0_0:0) - [2-hydroxy-3-phosphonooxypropyl] hexadecanoate M+Na,False,,,,,,,,,,,,,,,
+absent,82,GNPS-LIBRARY,sphingolipid,False,AERBNCYCJBRYDG,Phytosphingosine M+H,False,,,,,,,,,,,,,,,
+absent,83,GNPS-LIBRARY,sphingolipid,False,KFQUQCFJDMSIJF,C17-Sphinganine M+H,False,,,,,,,,,,,,,,,
+absent,84,GNPS-LIBRARY,sphingolipid,False,KYBOBXNXZQTAKA,(+)-Prosopinine M+H,False,,,,,,,,,,,,,,,
+absent,85,GNPS-LIBRARY,sphingolipid,False,RBEJCQPPFCKTRZ,C17_Sphingosine  M+H,False,,,,,,,,,,,,,,,
+absent,86,GNPS-LIBRARY,sphingolipid,False,WWUZIQQURGPMPG,C18_Sphingosine M+H,True,10.0,Structure unknown,12.2,True,True,False,False,False,False,False,False,87.8,0.1452,-1.0,PNNL-LIPIDS-POSITIVE.mgf
+absent,87,GNPS-LIBRARY,sphingolipid,True,YDNKGFDKKRUKPY,Ceramide (18:1/16:0) M+H,False,,,,,,,,,,,,,,,
+absent,88,GNPS-LIBRARY,sphingolipid,True,ZKRPGPZHULJLKJ,"Cer(d18:1_14:0) - N-(1,3-dihydroxyoctadec-4-en-2-yl)tetradecanamide M+H",False,,,,,,,,,,,,,,,
+absent,89,IOBA-NHC,glyceride,True,ALDDTVYQXQKCAC,TG(16:0_16:1_18:1) - 2-[(9Z)-hexadec-9-enoyloxy]-3-(hexadecanoyloxy)propyl (11Z)-octadec-11-enoate M+NH4,True,10.0,Structure unknown,13.6,True,True,False,False,False,False,False,False,86.4,0.12660000000000005,-1.0,PNNL-LIPIDS-POSITIVE.mgf
+absent,90,IOBA-NHC,glyceride,True,AOPORMDDGKGYTK,TG(17:1/18:1/18:1) - 1-((heptadec-8-enoyl)oxy)-3-(oleoyloxy)propan-2-yl octadec-8-enoate M+NH4,True,10.0,Structure unknown,13.5,True,True,False,False,False,False,False,False,86.5,0.14429999999999998,-1.0,PNNL-LIPIDS-POSITIVE.mgf
+absent,91,IOBA-NHC,glyceride,True,BUBKDTQRUWZQHX,TG(16:0_18:1_18:1) - 1-(hexadecanoyloxy)-3-[octadec-9-enoyloxy]propan-2-yl octadec-11-enoate M+NH4,True,10.0,Structure unknown,13.6,True,True,False,False,False,False,False,False,86.4,0.12639999999999996,-1.0,PNNL-LIPIDS-POSITIVE.mgf
+absent,92,IOBA-NHC,glyceride,True,CKPPQLOZZCGGKP,TG(18:1_18:1_19:1) - 3-((nonadec-11-enoyl)oxy)propane-1.2-diyl dioleate M+NH4,True,6.0,Structure unknown,14.7,True,True,False,False,False,False,False,False,85.3,0.2025,-1.0,PNNL-LIPIDS-POSITIVE.mgf
+absent,93,IOBA-NHC,glyceride,True,CTYHEFNQFHZLTL,TG(17:0_18:0_18:1) - 3-(heptadecanoyloxy)-2-(stearoyloxy)propyl oleate M+NH4,True,10.0,Structure unknown,11.6,True,True,False,False,False,False,False,False,88.4,0.19620000000000004,-1.0,PNNL-LIPIDS-POSITIVE.mgf
+absent,94,IOBA-NHC,glyceride,True,DQKMNCLZNGAXNX,TG(16:0_16:0_18:0) - 2.3-bis(hexadecanoyloxy)propyl octadecanoate M+NH4,True,10.0,Structure unknown,12.0,True,True,False,False,False,False,False,False,88.0,0.24829999999999997,-1.0,PNNL-LIPIDS-POSITIVE.mgf
+absent,95,IOBA-NHC,glyceride,True,DWCFTPUXGUZNMF,TG(16:0_17:1_18:1) - 2-((heptadec-9-enoyl)oxy)-3-(palmitoyloxy)propyl octadec-11-enoate M+NH4,True,10.0,Structure unknown,12.5,True,True,False,False,False,False,False,False,87.5,0.10970000000000002,-1.0,PNNL-LIPIDS-POSITIVE.mgf
+absent,96,IOBA-NHC,glyceride,True,FEKLSEFRUGWUOS,TG(16:0_16:0_16:1) - 2.3-bis(hexadecanoyloxy)propyl-hexadec-9-enoate M+NH4,True,10.0,Structure unknown,13.3,True,True,False,False,False,False,False,False,86.7,0.11739999999999995,-1.0,PNNL-LIPIDS-POSITIVE.mgf
+absent,97,IOBA-NHC,glyceride,True,FMPAQWQNEUZLDD,TG(18:1_18:1_24:2) - 3-((tetracosa-13.16-dienoyl)oxy)propane-1.2-diyl dioleate M+NH4,False,,,,,,,,,,,,,,,
+absent,98,IOBA-NHC,glyceride,True,FWCKVZSIPSSAMI,TG(16:0_16:1_17:1) - 3-((hexadec-9-enoyl)oxy)-2-(palmitoyloxy)propyl heptadec-9-enoate M+NH4,True,10.0,Structure unknown,10.9,True,True,False,False,False,False,False,False,89.1,0.18200000000000005,-1.0,PNNL-LIPIDS-POSITIVE.mgf
+absent,99,IOBA-NHC,glyceride,True,IKJIWAALGJUTLA,TG(18:1_18:1_20:1) - 3-[octadec-11-enoyloxy]-2-[octadec-9-enoyloxy]propyl icos-11-enoate M+NH4,False,,,,,,,,,,,,,,,
+absent,100,IOBA-NHC,glyceride,True,JOURDTSYZKYHFB,TG(18:1_18:1_18:1) - 2.3-bis[octadec-9-enoyloxy]propyl octadec-11-enoate M+NH4,True,10.0,Structure unknown,13.5,True,True,False,False,False,False,False,False,86.5,0.14539999999999997,-1.0,PNNL-LIPIDS-POSITIVE.mgf
+absent,101,IOBA-NHC,glyceride,True,JPZGZSPDZHKRKR,TG(18:1_18:1_20:3) - 2.3-bis[octadec-9-enoyloxy]propyl icosa-8.11.14-trienoate M+NH4,False,,,,,,,,,,,,,,,
+absent,102,IOBA-NHC,glyceride,True,JQXUTAGWFYZQHV,TG(17:0_18:1_18:1) - 1-(heptadecanoyloxy)-3-(oleoyloxy)propan-2-yl octadec-8-enoate M+NH4,True,10.0,Structure unknown,11.3,True,True,False,False,False,False,False,False,88.7,0.2136,-1.0,PNNL-LIPIDS-POSITIVE.mgf
+absent,103,IOBA-NHC,glyceride,True,JWVXCFSNEOMSHH,TG(14:0_16:0_16:0) - 1-(hexadecanoyloxy)-3-(tetradecanoyloxy)propan-2-yl hexadecanoate M+NH4,True,10.0,Structure unknown,13.5,True,True,False,False,False,False,False,False,86.5,0.14600000000000002,-1.0,PNNL-LIPIDS-POSITIVE.mgf
+absent,104,IOBA-NHC,glyceride,True,JYICXCHHKWVGEI,TG(14:0_16:0_16:1) - 2-(hexadecanoyloxy)-3-(tetradecanoyloxy)propyl-hexadec-9-enoate M+NH4,True,10.0,Structure unknown,13.7,True,True,False,False,False,False,False,False,86.3,0.11150000000000004,-1.0,PNNL-LIPIDS-POSITIVE.mgf
+absent,105,IOBA-NHC,glyceride,True,KUGMHZMPMPRONI,TG(14:1_16:1_16:1) - 1-[hexadec-9-enoyloxy]-3-[tetradec-9-enoyloxy]propan-2-yl-hexadec-9-enoate M+NH4,False,,,,,,,,,,,,,,,
+absent,106,IOBA-NHC,glyceride,True,LENVSGZKXZZWKN,TG(18:1_18:1_21:1) - 3-((octadec-11-enoyl)oxy)-2-(oleoyloxy)propyl henicos-11-enoate M+NH4,False,,,,,,,,,,,,,,,
+absent,107,IOBA-NHC,glyceride,True,MGFTVBFRGRHBJX,TG(16:1_18:1_18:1) - 1-[hexadec-9-enoyloxy]-3-[octadec-9-enoyloxy]propan-2-yl octadec-11-enoate M+NH4,True,10.0,Structure unknown,13.6,True,True,False,False,False,False,False,False,86.4,0.13539999999999996,-1.0,PNNL-LIPIDS-POSITIVE.mgf
+absent,108,IOBA-NHC,glyceride,True,MLHXDLRLDMFNPU,TG(18:1_18:1_22:2) - 2.3-bis[octadec-9-enoyloxy]propyl docosa-13.16-dienoate M+NH4,True,3.0,Structure unknown,17.2,True,True,False,False,False,False,False,False,82.8,0.2864,-1.0,PNNL-LIPIDS-POSITIVE.mgf
+absent,109,IOBA-NHC,glyceride,True,NPCZZYKITFKRQZ,TG(16:0_18:0_18:1) - 3-(hexadecanoyloxy)-2-(octadecanoyloxy)propyl octadec-9-enoate M+NH4,True,10.0,Structure unknown,12.9,True,True,False,False,False,False,False,False,87.1,0.16290000000000004,-1.0,PNNL-LIPIDS-POSITIVE.mgf
+absent,110,IOBA-NHC,glyceride,True,NSQPPAVFSXGRRL,TG(16:1_16:1_18:1) - 2.3-bis[(9Z)-hexadec-9-enoyloxy]propyl (11Z)-octadec-11-enoate M+NH4,True,10.0,Structure unknown,13.0,True,True,False,False,False,False,False,False,87.0,0.15810000000000002,-1.0,PNNL-LIPIDS-POSITIVE.mgf
+absent,111,IOBA-NHC,glyceride,True,NVHZAUOTNHDJSP,TG(18:1_18:1_22:4) - 3-[octadec-11-enoyloxy]-2-[octadec-9-enoyloxy]propyl docosa-7.10.13.16-tetraenoate M+NH4,True,1.0,Structure unknown,25.0,True,True,False,False,False,False,False,False,75.0,0.26570000000000005,-1.0,PNNL-LIPIDS-POSITIVE.mgf
+absent,112,IOBA-NHC,glyceride,True,QCXWVNLJUPSHQY,TG(15:0_16:1_16:1) - 1-[hexadec-9-enoyloxy]-3-(pentadecanoyloxy)propan-2-yl-hexadec-9-enoate M+NH4,True,1.0,Structure unknown,24.4,True,True,False,False,False,False,False,False,75.6,0.29159999999999997,-1.0,PNNL-LIPIDS-POSITIVE.mgf
+absent,113,IOBA-NHC,glyceride,True,QPPZZTLYXDKQSK,TG(16:1_16:1_17:1) - 2-((hexadec-8-enoyl)oxy)-3-((hexadec-9-enoyl)oxy)propyl heptadec-9-enoate M+NH4,False,,,,,,,,,,,,,,,
+absent,114,IOBA-NHC,glyceride,True,QSSFEHLDOLWIDL,TG(18:0_18:1_18:1) - 2-[octadec-9-enoyloxy]-3-(octadecanoyloxy)propyl octadec-11-enoate M+NH4,True,10.0,Structure unknown,13.1,True,True,False,False,False,False,False,False,86.9,0.19940000000000002,-1.0,PNNL-LIPIDS-POSITIVE.mgf
+absent,115,IOBA-NHC,glyceride,True,RCYIETYFTUBXFK,TG(15:0_16:0_16:1) - 2-(hexadecanoyloxy)-3-(pentadecanoyloxy)propyl (9Z)-hexadec-9-enoate M+NH4,True,8.0,Structure unknown,11.5,True,True,False,False,False,False,False,False,88.5,0.2329,-1.0,PNNL-LIPIDS-POSITIVE.mgf
+absent,116,IOBA-NHC,glyceride,True,RISGEJYMQVSSRS,TG(16:1_17:1_18:1) - 2-((heptadec-9-enoyl)oxy)-3-((hexadec-7-enoyl)oxy)propyl octadec-11-enoate M+NH4,True,4.0,Structure unknown,16.2,True,True,False,False,False,False,False,False,83.8,0.17959999999999998,-1.0,PNNL-LIPIDS-POSITIVE.mgf
+absent,117,IOBA-NHC,glyceride,True,RKPVLJWMLADBIO,TG(18:1_18:1_18:2) - 3-[octadec-11-enoyloxy]-2-[octadec-9-enoyloxy]propyl octadeca-9.12-dienoate M+NH4,True,10.0,Structure unknown,12.8,True,True,False,False,False,False,False,False,87.2,0.18710000000000004,-1.0,PNNL-LIPIDS-POSITIVE.mgf
+absent,118,IOBA-NHC,glyceride,True,RUOVJPPUXXFZPC,TG(16:0_16:1_16:1) - 1-[hexadec-9-enoyloxy]-3-(hexadecanoyloxy)propan-2-yl-hexadec-9-enoate M+NH4,True,10.0,Structure unknown,12.7,True,True,False,False,False,False,False,False,87.3,0.1815,-1.0,PNNL-LIPIDS-POSITIVE.mgf
+absent,119,IOBA-NHC,glyceride,True,SDNYRTVJOFMYIW,TG(16:0_18:0_18:0) - 1-(hexadecanoyloxy)-3-(octadecanoyloxy)propan-2-yl octadecanoate M+NH4,True,10.0,Structure unknown,12.8,True,True,False,False,False,False,False,False,87.2,0.18279999999999996,-1.0,PNNL-LIPIDS-POSITIVE.mgf
+absent,120,IOBA-NHC,glyceride,True,SKGWNZXOCSYJQL,TG(16:1_16:1_16:1) - 1.3-bis[hexadec-9-enoyloxy]propan-2-yl-hexadec-9-enoate M+NH4,True,7.0,Structure unknown,13.9,True,True,False,False,False,False,False,False,86.1,0.21760000000000002,-1.0,PNNL-LIPIDS-POSITIVE.mgf
+absent,121,IOBA-NHC,glyceride,True,SQBMPFCSSGSZFV,TG(18:1_18:1_20:2) - 2.3-bis[octadec-9-enoyloxy]propyl icosa-11.14-dienoate M+NH4,False,,,,,,,,,,,,,,,
+absent,122,IOBA-NHC,glyceride,True,UZLGGKDLJGDGEY,TG(14:0_14:0_16:1) - 2.3-bis(tetradecanoyloxy)propyl-hexadec-9-enoate M+NH4,True,4.0,Structure unknown,15.2,True,True,False,False,False,False,False,False,84.8,0.245,-1.0,PNNL-LIPIDS-POSITIVE.mgf
+absent,123,IOBA-NHC,glyceride,True,VYYGQDOPVVYUKW,TG(16:0_16:0_17:1) -  3-(heptadec-9-enoyloxy)propane-1.2-diyl dipalmitate M+NH4,True,10.0,Structure unknown,11.5,True,True,False,False,False,False,False,False,88.5,0.16210000000000002,-1.0,PNNL-LIPIDS-POSITIVE.mgf
+absent,124,IOBA-NHC,glyceride,True,XUEMVUXNOCIHLG,TG(14:0_16:1_16:1) - 1-[hexadec-9-enoyloxy]-3-(tetradecanoyloxy)propan-2-yl-hexadec-9-enoate M+NH4,True,10.0,Structure unknown,11.3,True,True,False,False,False,False,False,False,88.7,0.1986,-1.0,PNNL-LIPIDS-POSITIVE.mgf
+absent,125,IOBA-NHC,glyceride,True,YAHSICZWUXFHOQ,TG(18:1_18:1_22:5) - 2.3-bis[octadec-9-enoyloxy]propyl docosa-4.7.10.13.16-pentaenoate M+NH4,True,2.0,Structure unknown,20.7,True,True,False,False,False,False,False,False,79.3,0.27390000000000003,-1.0,PNNL-LIPIDS-POSITIVE.mgf
+absent,126,IOBA-NHC,glyceride,True,YDUMAGSXUKGSTE,TG(16:0_16:0_19:1) - 3-(nonadec-10-enoyloxy)propane-1.2-diyl dipalmitate M+NH4,True,10.0,Structure unknown,11.0,True,True,False,False,False,False,False,False,89.0,0.20930000000000004,-1.0,PNNL-LIPIDS-POSITIVE.mgf
+absent,127,IOBA-NHC,glycerophospholipid,True,AEPBKRNQLLRJTA,PC(16:1_17:1) - 2-((heptadec-9-enoyl)oxy)-3-((hexadec-9-enoyl)oxy)propyl (2-(trimethylammonio)ethyl) phosphate M+H,True,10.0,Structure unknown,14.1,True,True,False,False,False,False,False,False,85.9,0.05810000000000004,-1.0,PNNL-LIPIDS-POSITIVE.mgf
+absent,128,IOBA-NHC,glycerophospholipid,True,AFRDXDOQWNVNPX,PS(18:1_18:1) - 2-amino-3-({hydroxy[3-[octadec-11-enoyloxy]-2-[octadec-9-enoyloxy]propoxy]phosphoryl}oxy)propanoic acid M+H,False,,,,,,,,,,,,,,,
+absent,129,IOBA-NHC,glycerophospholipid,True,AMKOUQLHUASJMB,PE(18:1_20:5) - (2-aminoethoxy)[2-[icosa-5.8.11.14.17-pentaenoyloxy]-3-[octadec-9-enoyloxy]propoxy]phosphinic acid M+H,False,,,,,,,,,,,,,,,
+absent,130,IOBA-NHC,glycerophospholipid,True,ASFWPRURQHKRSL,PC(16:0_17:1) - 2-(heptadec-9-enoyloxy)-3-(palmitoyloxy)propyl (2-(trimethylammonio)ethyl) phosphate M+H,True,10.0,Structure unknown,13.2,True,True,False,False,False,False,False,False,86.8,0.09589999999999999,-1.0,PNNL-LIPIDS-POSITIVE.mgf
+absent,131,IOBA-NHC,glycerophospholipid,True,BBUSRIKDKFLVPF,SM(d18:0_24:3) - 3-hydroxy-2-(tetracosa-11.13.15-trienamido)octadecyl (2-(trimethylammonio)ethyl) phosphate M+H,True,8.0,Structure unknown,15.0,False,False,False,False,False,False,False,False,85.0,0.05730000000000002,-1.0,PNNL-LIPIDS-POSITIVE.mgf
+absent,132,IOBA-NHC,glycerophospholipid,True,BCZGOEFOLXPUNQ,PE(18:1_22:3) - 1-(((2-aminoethoxy)(hydroxy)phosphoryl)oxy)-3-(oleoyloxy)propan-2-yl-docosa-9.11.13-trienoate M+H,False,,,,,,,,,,,,,,,
+absent,133,IOBA-NHC,glycerophospholipid,True,DACOGJMBYLZYDH,SM(d18:2_24:0) - (2-{[3-hydroxy-2-tetracosanamidooctadeca-4.14-dien-1-yl phosphono]oxy}ethyl)trimethylazanium M+Na,True,1.0,Structure unknown,26.7,False,False,False,False,False,False,False,False,73.3,0.2238,-1.0,GNPS-NIST14-MATCHES.mgf
+absent,134,IOBA-NHC,glycerophospholipid,True,FHQVHHIBKUMWTI,PE(16:0_18:1) - (2-aminoethoxy)[3-(hexadecanoyloxy)-2-[octadec-9-enoyloxy]propoxy]phosphinic acid M+H,True,10.0,Structure unknown,13.3,True,True,False,False,False,False,False,False,86.7,0.1664,-1.0,PNNL-LIPIDS-POSITIVE.mgf
+absent,135,IOBA-NHC,glycerophospholipid,True,GPWHCUUIQMGELX,PC(16:1_16:1) - (2-{[2.3-bis[hexadec-9-enoyloxy]propyl phosphonato]oxy}ethyl)trimethylazanium M+Na,False,,,,,,,,,,,,,,,
+absent,136,IOBA-NHC,glycerophospholipid,True,IKNYBQRADNMEDT,PC(20:0_18:1) - (2-{[3-(icosanoyloxy)-2-[octadec-9-enoyloxy]propyl phosphonato]oxy}ethyl)trimethylazanium M+H,True,10.0,Structure unknown,13.4,True,True,False,False,False,False,False,False,86.6,0.09189999999999998,-1.0,PNNL-LIPIDS-POSITIVE.mgf
+absent,137,IOBA-NHC,glycerophospholipid,True,JAEYQNFAPYDIJI,PC-O(16:1_18:1) - 3-((hexadec-7-en-1-yl)oxy)-2-((octadec-8-enoyl)oxy)propyl (2-(trimethylammonio)ethyl) phosphate M+H,False,,,,,,,,,,,,,,,
+absent,138,IOBA-NHC,glycerophospholipid,True,JLDQDLKBBDQYDE,PC(18:1_20:1) - (2-{[2-[icos-11-enoyloxy]-3-[octadec-9-enoyloxy]propyl phosphonato]oxy}ethyl)trimethylazanium M+H,True,10.0,Structure unknown,14.2,True,True,False,False,False,False,False,False,85.8,0.04859999999999998,-1.0,PNNL-LIPIDS-POSITIVE.mgf
+absent,139,IOBA-NHC,glycerophospholipid,True,KMPUODCMAGXMDR,PS(18:0_22:5) - 2-amino-3-({[2-[docosa-4.7.10.13.16-pentaenoyloxy]-3-(octadecanoyloxy)propoxy](hydroxy)phosphoryl}oxy)propanoic acid M+H,False,,,,,,,,,,,,,,,
+absent,140,IOBA-NHC,glycerophospholipid,True,LJIFHMULTXIFNU,PE(18:1_20:4) - (2-aminoethoxy)[2-[icosa-5.8.11.14-tetraenoyloxy]-3-[octadec-11-enoyloxy]propoxy]phosphinic acid M+H,True,1.0,Structure unknown,26.3,True,True,False,False,False,False,False,False,73.7,0.29810000000000003,-1.0,PNNL-LIPIDS-NEGATIVE.mgf
+absent,141,IOBA-NHC,glycerophospholipid,True,LLHISNQVRRYJGL,PC(15:0_16:0) - (2-{[2-(hexadecanoyloxy)-3-(pentadecanoyloxy)propyl phosphonato]oxy}ethyl)trimethylazanium M+H,True,10.0,Structure unknown,14.1,True,True,False,False,False,False,False,False,85.9,0.06659999999999999,-1.0,PNNL-LIPIDS-POSITIVE.mgf
+absent,142,IOBA-NHC,glycerophospholipid,True,MLQMHVBZROKIFK,PS(16:1_18:1) - 2-amino-3-({[3-[hexadec-9-enoyloxy]-2-[octadec-11-enoyloxy]propoxy](hydroxy)phosphoryl}oxy)propanoic acid M+H,True,2.0,Structure unknown,20.9,False,False,False,False,False,False,False,False,79.1,0.19979999999999998,-1.0,GNPS-LIBRARY.mgf
+absent,143,IOBA-NHC,glycerophospholipid,True,NXASLICYTANYBI,PC(14:0_18:1) - trimethyl(2-{[2-[octadec-9-enoyloxy]-3-(tetradecanoyloxy)propyl phosphonato]oxy}ethyl)azanium M+H,True,10.0,Inconclusive,56.7,True,True,True,True,False,False,True,False,43.3,0.15380000000000005,-1.0,GNPS-NIST14-MATCHES.mgf
+absent,144,IOBA-NHC,glycerophospholipid,True,PGPMCWZMPPZJML,PE(16:1_16:1) - (2-aminoethoxy)[2.3-bis[hexadec-9-enoyloxy]propoxy]phosphinic acid M+H,False,,,,,,,,,,,,,,,
+absent,145,IOBA-NHC,glycerophospholipid,True,QFVHCMLUKNHDSH,PC(15:0_16:1) - (2-{[2-[hexadec-9-enoyloxy]-3-(pentadecanoyloxy)propyl phosphonato]oxy}ethyl)trimethylazanium M+H,False,,,,,,,,,,,,,,,
+absent,146,IOBA-NHC,glycerophospholipid,True,QJWDAOSZZYVBJZ,PC(16:1_18:2) - (2-{[3-[hexadec-9-enoyloxy]-2-[-octadeca-9.12-dienoyloxy]propyl phosphonato]oxy}ethyl)trimethylazanium M+H,True,10.0,Structure unknown,10.9,True,True,False,False,False,False,False,False,89.1,0.22019999999999995,-1.0,PNNL-LIPIDS-POSITIVE.mgf
+absent,147,IOBA-NHC,glycerophospholipid,True,RWKUXQNLWDTSLO,SM(d18:1_16:0) - (2-{[2-hexadecanamido-3-hydroxyoctadec-4-en-1-yl phosphono]oxy}ethyl)trimethylazanium M+H,True,10.0,Structure unknown,12.0,False,False,False,False,False,False,False,False,88.0,0.1603,-1.0,PNNL-LIPIDS-POSITIVE.mgf
+absent,148,IOBA-NHC,glycerophospholipid,True,SSRRIJSEUKHYFB,PE(16:1_18:2) - (2-aminoethoxy)[3-[hexadec-9-enoyloxy]-2-[octadeca-9.12-dienoyloxy]propoxy]phosphinic acid M+H,False,,,,,,,,,,,,,,,
+absent,149,IOBA-NHC,glycerophospholipid,True,SUGLKZVXTGKYMP,PE(18:1_18:2) - (2-aminoethoxy)[3-[octadec-11-enoyloxy]-2-[octadeca-9.12-dienoyloxy]propoxy]phosphinic acid M+H,False,,,,,,,,,,,,,,,
+absent,150,IOBA-NHC,glycerophospholipid,True,SVSLBZPEDBYFGG,PC-O(18:0_16:1) - (2-{[3-[hexadec-9-en-1-yloxy]-2-(octadecanoyloxy)propyl phosphonato]oxy}ethyl)trimethylazanium M+H,True,10.0,Inconsistent evidence,28.3,True,True,False,False,False,False,False,False,71.7,0.057599999999999985,-0.01739999999999997,PNNL-LIPIDS-POSITIVE.mgf
+absent,151,IOBA-NHC,glycerophospholipid,True,YBNAKFLXDDROCX,PC(18:1_18:2) - trimethyl(2-{[3-[octadec-11-enoyloxy]-2-[octadeca-9.12-dienoyloxy]propyl phosphonato]oxy}ethyl)azanium M+H,True,10.0,Structure unknown,13.9,True,True,False,False,False,False,False,False,86.1,0.04720000000000002,-1.0,PNNL-LIPIDS-POSITIVE.mgf
+absent,152,IOBA-NHC,glycerophospholipid,True,ZTSRQLQWGSDQGP,PE(18:1_18:1) - (2-aminoethoxy)[2-[octadec-11-enoyloxy]-3-[octadec-9-enoyloxy]propoxy]phosphinic acid M+H,True,10.0,Inconsistent evidence,26.7,True,True,False,False,False,False,False,False,73.3,0.16149999999999998,-0.03760000000000008,PNNL-LIPIDS-POSITIVE.mgf
+absent,153,MassBank+MoNA,acylcarnitine,False,FNPHNLNTJNMAEE,Massbank:RP025603 Stearoyl-L-Carnitine|stearoylcarnitine|3-octadecanoyloxy-4-(trimethylazaniumyl)butanoate M+H,False,,,,,,,,,,,,,,,
+absent,154,MassBank+MoNA,acylcarnitine,False,FUJLYHJROOYKRA,LAUROYLCARNITINE M+H,True,8.0,Consistent evidence,81.0,False,False,False,False,False,False,True,False,19.0,0.2471,0.049699999999999966,GNPS-SYNTHESIS-CARNITINES.mgf
+absent,155,MassBank+MoNA,acylcarnitine,False,IPOLTUVFXFHAHI,Massbank:RP025103 Oleoyl-L-Carnitine|(3R)-3-[(Z)-octadec-9-enoyl]oxy-4-(trimethylazaniumyl)butanoate M+H,False,,,,,,,,,,,,,,,
+absent,156,MassBank+MoNA,acylcarnitine,False,PSHXNVGSVNEJBD,Massbank:RP025402 Tetradecanoyl-L-Carnitine|L-Myristoylcarnitine|(3R)-3-tetradecanoyloxy-4-(trimethylazaniumyl)butanoate M+H,True,8.0,Inconclusive,69.6,False,False,False,False,False,False,True,False,30.400000000000006,0.2378,-0.0,GNPS-SYNTHESIS-CARNITINES.mgf
+absent,157,MassBank+MoNA,acylcarnitine,False,XOMRRQXKHMYMOC,Palmitoylcarnitine [M+H]+,True,3.0,Inconclusive,71.8,False,False,False,False,False,False,True,False,28.200000000000003,0.18410000000000004,-1.0,GNPS-SYNTHESIS-CARNITINES.mgf
+absent,158,MassBank+MoNA,fatty acid,False,AHRPEPPVBKPDJQ,Massbank:FIO00784 Myriocin-12-en M+H,False,,,,,,,,,,,,,,,
+absent,159,MassBank+MoNA,fatty acid,False,BWSQDEWKZUMVIG,(E)-2-decylpent-2-enedioic acid [M+Na]+,False,,,,,,,,,,,,,,,
+absent,160,MassBank+MoNA,fatty acid,False,CADNMISJDLVPCK,Roccellic Acid [M+H]+,False,,,,,,,,,,,,,,,
+absent,161,MassBank+MoNA,fatty acid,False,CNVZJPUDSLNTQU,PETROSELINIC ACID M+H,False,,,,,,,,,,,,,,,
+absent,162,MassBank+MoNA,fatty acid,False,CTXQVLLVFBNZKL,"Massbank:AC000010 AAL toxin TB|2-[2-[(3R,4R,5S,7S,14R,16S)-17-amino-4,14,16-trihydroxy-3,7-dimethylheptadecan-5-yl]oxy-2-oxoethyl]butanedioic acid M+H",False,,,,,,,,,,,,,,,
+absent,163,MassBank+MoNA,fatty acid,False,DTOSIQBPPRVQHS,"Massbank:RP030403 ?-linolenic acid|linolenic acid|(9Z,12Z,15Z)-octadeca-9,12,15-trienoic acid M+H",True,3.0,Inconsistent evidence,43.4,True,True,False,False,False,False,True,False,56.6,0.21340000000000003,-0.0343,GNPS-NIST14-MATCHES.mgf
+absent,164,MassBank+MoNA,fatty acid,False,GQCJWFPDXATUKS,"2-[2-[19-acetamido-6-(3,4-dicarboxybutanoyloxy)-16,18-dihydroxy-5,9-dimethylicosan-7-yl]oxy-2-oxoethyl]butanedioic aci [M+Na]+",False,,,,,,,,,,,,,,,
+absent,165,MassBank+MoNA,fatty acid,False,GWVCYAYKRPLWGK,"(2E,6E,10Z)-12-hydroxy-10-(hydroxymethyl)-6-methyl-2-(4-methylpent-3-enyl)dodeca-2,6,10-trienoic acid [M+NH4]+",False,,,,,,,,,,,,,,,
+absent,166,MassBank+MoNA,fatty acid,False,ISQUNAAALVXWGI,"(2E,6E,10E)-14-[(2S,3R,4S,5S,6R)-4,5-dihydroxy-6-(hydroxymethyl)-3-[(2S,3R,4S,5S,6R)-3,4,5-trihydroxy-6-(hydroxymethyl)oxan-2-yl]oxyoxan-2-yl]oxy-4-hydroxy-2,6,10,14-tetramethylhexadeca-2,6,10,15-tetraenoic acid [M+Na]+",False,,,,,,,,,,,,,,,
+absent,167,MassBank+MoNA,fatty acid,False,JAZBEHYOTPTENJ,"Massbank:RP030503 Eicosapentaenoic acid|(5Z,8Z,11Z,14Z,17Z)-icosa-5,8,11,14,17-pentaenoic acid M+H",True,7.0,Inconclusive,73.2,False,False,True,True,False,False,True,False,26.799999999999997,0.17879999999999996,0.0020000000000000018,AASDB.mgf
+absent,168,MassBank+MoNA,fatty acid,False,KOLGVIJQEZBWIQ,2-decyl-3-hydroxypentanedioic acid [M+NH4]+,False,,,,,,,,,,,,,,,
+absent,169,MassBank+MoNA,fatty acid,False,LKLLJYJTYPVCID,"(9Z,12E)-15,16-dihydroxyoctadeca-9,12-dienoic acid [M+Na]+",False,,,,,,,,,,,,,,,
+absent,170,MassBank+MoNA,fatty acid,False,LUZSWWYKKLTDHU,Massbank:PR310794 FA 18:3+1O M+H,False,,,,,,,,,,,,,,,
+absent,171,MassBank+MoNA,fatty acid,False,MEHUJCGAYMDLEL,Aleuretic Acid [M+H]+,False,,,,,,,,,,,,,,,
+absent,172,MassBank+MoNA,fatty acid,False,MRUAUOIMASANKQ,Massbank:AU284903 Lauramidopropylbetaine|3-(Dodecanoylamino)propyl(carboxymethyl)dimethylammonium|carboxymethyl-[3-(dodecanoylamino)propyl]-dimethylazanium M+H,False,,,,,,,,,,,,,,,
+absent,173,MassBank+MoNA,fatty acid,False,NNPPLRJHBQPBAQ,"(2Z)-2-[(E)-6-(hydroxymethyl)-2,4,8,10-tetramethyldodec-2-enylidene]-4-methylpentanedioic acid [M+NH4]+",False,,,,,,,,,,,,,,,
+absent,174,MassBank+MoNA,fatty acid,False,NPDSHTNEKLQQIJ,"9-hydroxy-10,12-octadecadienoic acid [M+Na]+",False,,,,,,,,,,,,,,,
+absent,175,MassBank+MoNA,fatty acid,False,OFVHHCDOMZQVQV,"Massbank:AC000649 Alternaric acid|(E,2S)-2-hydroxy-2-[(1R,2S)-1-hydroxy-2-methylbutyl]-9-[(6R)-6-methyl-2,4-dioxooxan-3-yl]-6-methylidene-9-oxonon-3-enoic acid M+Na",False,,,,,,,,,,,,,,,
+absent,176,MassBank+MoNA,fatty acid,False,OYHQOLUKZRVURQ,"Massbank:EQ331601 Linoleic acid|(9Z,12Z)-octadeca-9,12-dienoic acid M+H",True,5.0,Inconclusive,77.6,True,True,False,True,False,False,True,False,22.400000000000006,0.28,0.10880000000000001,MULTIPLEX-SYNTHESIS-LIBRARY-FILTERED-PARTITION-2.mgf
+absent,177,MassBank+MoNA,fatty acid,False,PQTARGHEXNJCRK,"(2E,4E)-12-[(10E,12E)-13-carboxy-3-[(2E,4E)-13-carboxy-12,14-dihydroxy-3,5,7-trimethyltetradeca-2,4-dienoyl]oxy-2-(hydroxymethyl)-8,10,12-trimethyltrideca-10,12-dienoyl]oxy-13-(hydroxymethyl)-3,5,7-trimethyltetradeca-2,4-dienedioic acid [M+Na]+",False,,,,,,,,,,,,,,,
+absent,178,MassBank+MoNA,fatty acid,False,QOFWRHWADNWKSU,"(2E,6E,10E)-13-[(2R)-6-hydroxy-2,8-dimethyl-3,4-dihydrochromen-2-yl]-2,6,10-trimethyltrideca-2,6,10-trienoic acid M-H",False,,,,,,,,,,,,,,,
+absent,179,MassBank+MoNA,fatty acid,False,RAFGELQLHMBRHD,Bixin [M+Na]+,False,,,,,,,,,,,,,,,
+absent,180,MassBank+MoNA,fatty acid,False,RGTIBVZDHOMOKC,9-stearolic acid [M+NH4]+,False,,,,,,,,,,,,,,,
+absent,181,MassBank+MoNA,fatty acid,False,RHOQRBVFJSAQTR,tetradec-5-ynoic acid [M+H]+,False,,,,,,,,,,,,,,,
+absent,182,MassBank+MoNA,fatty acid,False,ROYIOVVKJBERGN,3-hydroxy-2-octylpentanedioic acid [M+H]+,False,,,,,,,,,,,,,,,
+absent,183,MassBank+MoNA,fatty acid,False,SZHOJFHSIKHZHA,IS_TRIDECANOIC ACID M+H,False,,,,,,,,,,,,,,,
+absent,184,MassBank+MoNA,fatty acid,False,TYWACVZIFBZIQZ,"Massbank:RP029802 N-Oleyl-Isoleucine|N-oleoyl isoleucine|(2S,3S)-3-methyl-2-[[(Z)-octadec-9-enoyl]amino]pentanoic acid M+H",True,10.0,Consistent evidence,87.4,True,True,True,True,False,False,True,False,12.599999999999994,0.07779999999999998,-0.033399999999999985,GNPS-N-ACYL-LIPIDS-MASSQL.mgf
+absent,185,MassBank+MoNA,fatty acid,False,UMOAAMQGRRCHPA,Massbank:RP029703 N-Oleyl-Leucine|N-oleoyl leucine|(2S)-4-methyl-2-[[(Z)-octadec-9-enoyl]amino]pentanoic acid M+H,True,10.0,Consistent evidence,87.8,True,True,True,True,False,False,True,False,12.200000000000003,0.14859999999999995,-1.0,GNPS-N-ACYL-LIPIDS-MASSQL.mgf
+absent,186,MassBank+MoNA,fatty acid,False,UVBUBMSSQKOIBE,Massbank:AC000472 Fumonisin B1|Macrofusine M+H,False,,,,,,,,,,,,,,,
+absent,187,MassBank+MoNA,fatty acid,False,UWKNPULCJWBBDD,Massbank:RP029902 N-Oleoyl-Phenylalanine|N-oleoyl phenylalanine|(2S)-2-[[(Z)-octadec-9-enoyl]amino]-3-phenylpropanoic acid M+H,True,10.0,Consistent evidence,85.6,True,True,True,True,False,False,True,False,14.400000000000006,0.11509999999999998,-1.0,GNPS-N-ACYL-LIPIDS-MASSQL.mgf
+absent,188,MassBank+MoNA,fatty acid,False,VZCCETWTMQHEPK,"Massbank:RP014301 gamma-Linolenic acid|(6Z,9Z,12Z)-octadeca-6,9,12-trienoic acid M+H",False,,,,,,,,,,,,,,,
+absent,189,MassBank+MoNA,fatty acid,False,WQEPLUUGTLDZJY,PENTANEDECANOIC ACID M+H,False,,,,,,,,,,,,,,,
+absent,190,MassBank+MoNA,fatty acid,False,WYYKRDVIBOEORL,Massbank:AC000660 Fumonisin B4 M+H,False,,,,,,,,,,,,,,,
+absent,191,MassBank+MoNA,fatty acid,False,XKLJLHAPJBUBNL,Massbank:RP024702 12-Methyltetradecanoic acid M+H,False,,,,,,,,,,,,,,,
+absent,192,MassBank+MoNA,fatty acid,False,XMVQWNRDPAAMJB,Chaulmoogric Acid [M+H]+,True,1.0,Inconsistent evidence,48.8,True,True,True,True,False,False,True,False,51.2,0.273,-1.0,BMDMS-NP.mgf
+absent,193,MassBank+MoNA,fatty acid,False,YQDJUXPUIRGKNV,"(2E,6E,12E)-18-(2,6-dioxopiperidin-4-yl)-9,11-dihydroxy-8-methoxy-10,12,14-trimethyl-15-oxooctadeca-2,6,12-trienoic acid [M+NH4]+",False,,,,,,,,,,,,,,,
+absent,194,MassBank+MoNA,fatty acid,False,YZXBAPSDXZZRGB,"Massbank:PR311033 Arachidonic acid (not validated)|5Z,8Z,11Z,14Z-Eicosatetraenoic acid M+H",False,,,,,,,,,,,,,,,
+absent,195,MassBank+MoNA,fatty acid,False,ZDHCZVWCTKTBRY,OMEGA-HYDROXYDODECANOIC ACID M+H,False,,,,,,,,,,,,,,,
+absent,196,MassBank+MoNA,fatty acid,False,ZOCYQVNGROEVLU,Massbank:RP024601 13-methylmyristic acid|13-methyltetradecanoic acid M+H,False,,,,,,,,,,,,,,,
+absent,197,MassBank+MoNA,fatty acid,False,ZONJATNKKGGVSU,ISOPALMITIC ACID [M+NH4]+,False,,,,,,,,,,,,,,,
+absent,198,MassBank+MoNA,glyceride,True,CKLUFKYOOVYBNN,MoNA:198579 Triacylglycerol 16:0-18:1-22:5 M+NH4,False,,,,,,,,,,,,,,,
+absent,199,MassBank+MoNA,glyceride,True,CRYOBNPWDCXTLB,MoNA:38877 Triacylglycerol 18:1-18:1-20:4 M+NH4,False,,,,,,,,,,,,,,,
+absent,200,MassBank+MoNA,glyceride,True,DCLPKYWRYCMQBW,MoNA:38511 Triacylglycerol 12:0-18:2-18:2 M+NH4,False,,,,,,,,,,,,,,,
+absent,201,MassBank+MoNA,glyceride,True,DQKMNCLZNGAXNX,MoNA:198621 Triacylglycerol 16:0-16:0-18:0 M+NH4,False,,,,,,,,,,,,,,,
+absent,202,MassBank+MoNA,glyceride,True,DWSYDIFXHASAJD,MoNA:61051 Triacylglycerol 18:1-18:1-18:2 M+NH4,False,,,,,,,,,,,,,,,
+absent,203,MassBank+MoNA,glyceride,True,GVEDTRDLMYCMDC,MoNA:41422 Triacylglycerol 16:0-18:1-18:1 M+NH4,False,,,,,,,,,,,,,,,
+absent,204,MassBank+MoNA,glyceride,True,KVLSXISIBOLLDR,MoNA:38672 Triacylglycerol 4:0-18:1-18:2 M+NH4,False,,,,,,,,,,,,,,,
+absent,205,MassBank+MoNA,glyceride,True,OZNPZPANGNPSFZ,MoNA:37664 Triacylglycerol 4:0-16:0-18:1 M+NH4,False,,,,,,,,,,,,,,,
+absent,206,MassBank+MoNA,glyceride,True,URECVIHFNYVHHN,MoNA:31940 Triacylglycerol 17:1-18:1-18:1 M+NH4,False,,,,,,,,,,,,,,,
+absent,207,MassBank+MoNA,glyceride,True,ZCHDZACIKMGEJU,MoNA:198533 Triacylglycerol 12:0-16:0-16:0 M+NH4,False,,,,,,,,,,,,,,,
+absent,208,MassBank+MoNA,glyceride,True,ZZRGFLVYILOXAK,MoNA:44189 Triacylglycerol 14:0-16:1-18:3 M+NH4,False,,,,,,,,,,,,,,,
+absent,209,MassBank+MoNA,glycerophospholipid,True,ASWBNKHCZGQVJV,Massbank:RP012102 PC(16:0/0:0)|Palmitoyllysolectithin|(3-hexadecanoyloxy-2-hydroxypropyl) 2-(trimethylazaniumyl)ethyl phosphate M+H,True,10.0,Structure unknown,13.3,True,True,False,False,False,False,False,False,86.7,0.11380000000000001,-1.0,PNNL-LIPIDS-POSITIVE.mgf
+absent,210,MassBank+MoNA,glycerophospholipid,False,BWKILASWCLJPBO,"Massbank:PT108130 12:0 LysoPC|Phosphocholine,1-Lauroyl-2-Hydroxy-sn-Glycero-3-|[(2R)-3-dodecanoyloxy-2-hydroxypropyl] 2-trimethylazaniumylethyl phosphate|1-Dodecanoyllysolecithin|1-Lauroyl-2-Hydroxy-sn-Glycero-3-Phosph M+H",False,,,,,,,,,,,,,,,
+absent,211,MassBank+MoNA,glycerophospholipid,False,DBHKHNGBVGWQJE,Massbank:PR310835 LPE 18:2 M+H,True,1.0,Inconsistent evidence,35.6,False,False,False,False,False,False,True,False,64.4,0.21389999999999998,-1.0,GNPS-NIH-NATURALPRODUCTSLIBRARY_ROUND2_POSITIVE.mgf
+absent,212,MassBank+MoNA,glycerophospholipid,False,IHNKQIMGVNPMTC,Massbank:RP025803 1-Stearoyl-sn-glycero-3-phosphocholine|1-octadecanoyl-sn-glycero-3-phosphocholine|[(2R)-2-hydroxy-3-octadecanoyloxypropyl] 2-(trimethylazaniumyl)ethyl phosphate M+H,True,10.0,Structure unknown,13.4,True,True,False,False,False,False,False,False,86.6,0.09150000000000003,-1.0,USER-CONTRIBUTED-GNPS2.mgf
+absent,213,MassBank+MoNA,glycerophospholipid,False,MNNGEUSDGJJARF,Massbank:PR310849 Hexosyl LPE 18:2 M+H,False,,,,,,,,,,,,,,,
+absent,214,MassBank+MoNA,glycerophospholipid,False,MRTUWVDDQVMUCR,Massbank:PR310840 LPC 18:3 M+H,True,6.0,Structure unknown,8.9,True,True,False,False,False,False,False,False,91.1,0.28059999999999996,-1.0,PNNL-LIPIDS-POSITIVE.mgf
+absent,215,MassBank+MoNA,glycerophospholipid,False,QYXNIRQICOBIAE,Massbank:PR310834 LPE 18:3 M+H,False,,,,,,,,,,,,,,,
+absent,216,MassBank+MoNA,glycerophospholipid,False,RJZVWDTYEWCUAR,Massbank:RP025901 1-pentadecanoyl-2-hydroxy-sn-glycero-3-phosphocholine|1-pentadecanoyl-sn-glycero-3-phosphocholine|[(2R)-2-hydroxy-3-pentadecanoyloxypropyl] 2-(trimethylazaniumyl)ethyl phosphate M+H,False,,,,,,,,,,,,,,,
+absent,217,MassBank+MoNA,glycerophospholipid,False,SPJFYYJXNPEZDW,Massbank:PR310843 LPC 18:2 M+H,True,10.0,Structure unknown,12.4,True,True,False,False,False,False,False,False,87.6,0.0847,-1.0,PNNL-LIPIDS-POSITIVE.mgf
+absent,218,MassBank+MoNA,glycerophospholipid,False,SRRQPVVYXBTRQK,Massbank:RP026201 1-heptadecanoyl-2-hydroxy-sn-glycero-3-phosphocholine|1-heptadecanoyl-sn-glycero-3-phosphocholine|[(2R)-3-heptadecanoyloxy-2-hydroxypropyl] 2-(trimethylazaniumyl)ethyl phosphate M+H,False,,,,,,,,,,,,,,,
+absent,219,MassBank+MoNA,glycerophospholipid,False,UISOORRILGPHLE,Massbank:PR310848 Hexosyl LPE 16:0 M+H,False,,,,,,,,,,,,,,,
+absent,220,MassBank+MoNA,glycerophospholipid,False,WKQNRCYKYCKESD,Massbank:PR310842 LPC 18:3 M+H,False,,,,,,,,,,,,,,,
+absent,221,MassBank+MoNA,glycerophospholipid,False,WNRCJJWBAXNAPE,Massbank:RP026301 1-tridecanoyl-2-hydroxy-sn-glycero-3-phosphocholine|1-tridecanoyl-sn-glycero-3-phosphocholine|[(2R)-2-hydroxy-3-tridecanoyloxypropyl] 2-(trimethylazaniumyl)ethyl phosphate M+H,False,,,,,,,,,,,,,,,
+absent,222,MassBank+MoNA,glycerophospholipid,False,YAMUFBLWGFFICM,Massbank:PR310846 LPC 18:1 M+H,True,10.0,Structure unknown,12.7,True,True,False,False,False,False,False,False,87.3,0.10099999999999998,-1.0,PNNL-LIPIDS-POSITIVE.mgf
+absent,223,MassBank+MoNA,glycerophospholipid,False,YVYMBNSKXOXSKW,Massbank:RP026103 1-palmitoyl-2-hydroxy-sn-glycero-3-phosphoethanolamine|1-palmitoyl-sn-glycero-3-phosphoethanolamine|2-azaniumylethyl [(2R)-3-hexadecanoyloxy-2-hydroxypropyl] phosphate M+H,True,10.0,Structure unknown,10.9,True,True,False,False,False,False,False,False,89.1,0.29510000000000003,-1.0,PNNL-LIPIDS-POSITIVE.mgf
+absent,224,MassBank+MoNA,sphingolipid,False,AERBNCYCJBRYDG,"Massbank:PR310831 Phytosphingosine (not validated, isomer of 1697) M+H",False,,,,,,,,,,,,,,,
+absent,225,MassBank+MoNA,sphingolipid,False,CQKNELOTFUSOTP,"Massbank:PR310830 Dehydrophytosphingosine (not validated, isomer of 1679) M+H",False,,,,,,,,,,,,,,,
+absent,226,MassBank+MoNA,sphingolipid,False,IAPUZRMYFXZQIM,Massbank:PR310837 HexCer t18:0 M+H,False,,,,,,,,,,,,,,,
+absent,227,MassBank+MoNA,sphingolipid,False,OTKJDMGTUTTYMP,SPHINGANINE M+H,True,10.0,Structure unknown,10.7,True,True,False,False,False,False,False,False,89.3,0.28390000000000004,-1.0,PNNL-LIPIDS-POSITIVE.mgf
+absent,228,MassBank+MoNA,sphingolipid,False,TZNOUJCNSUIBIN,Massbank:PR310847 MalonylHexCer t18:0 M+H,False,,,,,,,,,,,,,,,
+absent,229,MassBank+MoNA,sphingolipid,False,WWUZIQQURGPMPG,"Massbank:RP014701 D-sphingosine|sphingosine|(E,2S,3R)-2-aminooctadec-4-ene-1,3-diol M+H",True,9.0,Structure unknown,13.8,True,True,False,False,False,False,False,False,86.2,0.15600000000000003,-1.0,PNNL-LIPIDS-POSITIVE.mgf
+absent,230,MassBank+MoNA,sphingolipid,False,WWXZQFWOWANITM,Massbank:PR310828 Dehydrophytosphingosine (not validated) - 2H M+H,False,,,,,,,,,,,,,,,
+absent,231,NIST14-MATCHES,acylcarnitine,False,FUJLYHJROOYKRA,Spectral Match to Lauroyl L-carnitine from NIST14 M+H,False,,,,,,,,,,,,,,,
+absent,232,NIST14-MATCHES,acylcarnitine,False,IPOLTUVFXFHAHI,Spectral Match to Oleoyl L-carnitine from NIST14 M+H,False,,,,,,,,,,,,,,,
+absent,233,NIST14-MATCHES,acylcarnitine,False,XOMRRQXKHMYMOC,Spectral Match to Palmitoylcarnitine from NIST14 M+H,False,,,,,,,,,,,,,,,
+absent,234,NIST14-MATCHES,fatty acid,False,ACHDMUPTZYZIGR,Spectral Match to 9-OxoOTrE from NIST14 M+H,False,,,,,,,,,,,,,,,
+absent,235,NIST14-MATCHES,fatty acid,False,BACYUWVYYTXETD,Spectral Match to N-Lauroylsarcosine from NIST14 M+H,True,10.0,Inconclusive,75.2,True,True,True,True,False,False,True,False,24.799999999999997,0.0030999999999999917,-0.010099999999999998,GNPS-N-ACYL-LIPIDS-MASSQL.mgf
+absent,236,NIST14-MATCHES,fatty acid,False,BITHHVVYSMSWAG,Spectral Match to cis-11-Eicosenoic acid from NIST14 M+H,False,,,,,,,,,,,,,,,
+absent,237,NIST14-MATCHES,fatty acid,False,CQSLTKIXAJTQGA,"Spectral Match to 12,13-DiHOME from NIST14 M+H",False,,,,,,,,,,,,,,,
+absent,238,NIST14-MATCHES,fatty acid,False,DEQLZTQITSWABQ,Spectral Match to N-(.alpha.-Linolenoyl)tyrosine from NIST14 M+H,True,2.0,Inconsistent evidence,46.8,True,True,True,True,False,False,True,False,53.2,0.13839999999999997,-0.0958,ECG-ACYL-AMIDES-C4-C24-LIBRARY.mgf
+absent,239,NIST14-MATCHES,fatty acid,False,DPUOLQHDNGRHBS,Spectral Match to cis-13-Docosenoic acid from NIST14 M+H,False,,,,,,,,,,,,,,,
+absent,240,NIST14-MATCHES,fatty acid,False,GDTXICBNEOEPAZ,Spectral Match to cis-10-Heptadecenoic acid from NIST14 M+H,False,,,,,,,,,,,,,,,
+absent,241,NIST14-MATCHES,fatty acid,False,GFNYAPAJUNPMGH,"Spectral Match to (.+/-.)-5,6-Dihydroxy-8Z,11Z,14Z-eicosatrienoic acid from NIST14 M+H",True,1.0,Inconsistent evidence,34.3,False,False,True,True,False,False,True,False,65.7,0.2723,-1.0,MONA.mgf
+absent,242,NIST14-MATCHES,fatty acid,False,GURBRQGDZZKITB,"Spectral Match to 12-Oxo-5Z,8Z,10E,14Z-eicosatetraenoic acid from NIST14 M+H",False,,,,,,,,,,,,,,,
+absent,243,NIST14-MATCHES,fatty acid,False,GWHCXVQVJPWHRF,Spectral Match to cis-15-Tetracosenoic acid from NIST14 M+H,False,,,,,,,,,,,,,,,
+absent,244,NIST14-MATCHES,fatty acid,False,HOBAELRKJCKHQD,"Spectral Match to cis-8,11,14-Eicosatrienoic acid from NIST14 M+H",True,1.0,Inconsistent evidence,50.4,True,True,False,False,False,False,True,False,49.6,0.2077,-1.0,GNPS-NIH-NATURALPRODUCTSLIBRARY_ROUND2_POSITIVE.mgf
+absent,245,NIST14-MATCHES,fatty acid,False,HPFXACZRFJDURI,Spectral Match to N-Oleoylglycine from NIST14 M+H,True,1.0,Inconsistent evidence,53.8,True,True,True,True,False,False,True,False,46.2,0.04059999999999997,-1.0,GNPS-N-ACYL-LIPIDS-MASSQL.mgf
+absent,246,NIST14-MATCHES,fatty acid,False,HQPCSDADVLFHHO,Spectral Match to .omega.-3 Arachidonic acid from NIST14 M+H,False,,,,,,,,,,,,,,,
+absent,247,NIST14-MATCHES,fatty acid,False,HXQHFNIKBKZGRP,Spectral Match to Pinolenic acid from NIST14 M+H,True,10.0,Consistent evidence,80.9,True,True,True,True,False,False,True,False,19.099999999999994,0.1543,-0.06569999999999998,BMDMS-NP.mgf
+absent,248,NIST14-MATCHES,fatty acid,False,IJBFSOLHRKELLR,Spectral Match to cis-5-Dodecenoic acid from NIST14 M+H,False,,,,,,,,,,,,,,,
+absent,249,NIST14-MATCHES,fatty acid,False,IJTNSXPMYKJZPR,Spectral Match to cis-Parinaric acid from NIST14 M+H,False,,,,,,,,,,,,,,,
+absent,250,NIST14-MATCHES,fatty acid,False,JBYXPOFIGCOSSB,"Spectral Match to Conjugated linoleic acid (9E,11E) from NIST14 M+H",False,,,,,,,,,,,,,,,
+absent,251,NIST14-MATCHES,fatty acid,False,JHXAZBBVQSRKJR,"Spectral Match to 13-Keto-9Z,11E-octadecadienoic acid from NIST14 M+H",True,2.0,Inconclusive,76.9,True,True,True,True,False,False,True,False,23.099999999999994,0.14380000000000004,-1.0,MULTIPLEX-SYNTHESIS-LIBRARY-FILTERED-PARTITION-2.mgf
+absent,252,NIST14-MATCHES,fatty acid,False,JIWBIWFOSCKQMA,Spectral Match to Stearidonic acid from NIST14 M+H,False,,,,,,,,,,,,,,,
+absent,253,NIST14-MATCHES,fatty acid,False,KDYILQLPKVZDGB,"Spectral Match to 9,12-Octadecadiynoic Acid from NIST14 M+H",True,1.0,Inconsistent evidence,49.4,True,True,False,False,False,False,True,False,50.6,0.23760000000000003,-1.0,GNPS-LIBRARY.mgf
+absent,254,NIST14-MATCHES,fatty acid,False,KVTFEOAKFFQCCX,Spectral Match to N-Palmitoylglycine from NIST14 M+H,False,,,,,,,,,,,,,,,
+absent,255,NIST14-MATCHES,fatty acid,False,LUZSWWYKKLTDHU,"Spectral Match to 9-Oxo-10E,12Z-octadecadienoic acid from NIST14 M+H",False,,,,,,,,,,,,,,,
+absent,256,NIST14-MATCHES,fatty acid,False,MBMBGCFOFBJSGT,"Spectral Match to cis-4,7,10,13,16,19-Docosahexaenoic acid from NIST14 M+H",False,,,,,,,,,,,,,,,
+absent,257,NIST14-MATCHES,fatty acid,False,MUCMKTPAZLSKTL,Spectral Match to 3-Hydroxydodecanoic acid from NIST14 M+H,True,7.0,Consistent evidence,87.0,True,True,True,True,False,False,True,False,13.0,0.13790000000000002,-1.0,MULTIPLEX-SYNTHESIS-LIBRARY-FILTERED-PARTITION-2.mgf
+absent,258,NIST14-MATCHES,fatty acid,False,POULHZVOKOAJMA,Spectral Match to Dodecanoic acid from NIST14 M+H,False,,,,,,,,,,,,,,,
+absent,259,NIST14-MATCHES,fatty acid,False,QZCMHXPXGACWLJ,Spectral Match to 15-OxoEDE from NIST14 M+H,False,,,,,,,,,,,,,,,
+absent,260,NIST14-MATCHES,fatty acid,False,RMUJWENALAQPCS,Spectral Match to 14(Z)-Eicosenoic acid from NIST14 M+H,False,,,,,,,,,,,,,,,
+absent,261,NIST14-MATCHES,fatty acid,False,SECPZKHBENQXJG,Spectral Match to Palmitelaidic acid from NIST14 M+H,False,,,,,,,,,,,,,,,
+absent,262,NIST14-MATCHES,fatty acid,False,TVIDDXQYHWJXFK,Spectral Match to Dodecanedioic acid from NIST14 M+H,True,10.0,Inconsistent evidence,31.0,True,True,True,True,False,False,True,False,69.0,0.058499999999999996,-0.0,MULTIPLEX-SYNTHESIS-LIBRARY-FILTERED-PARTITION-2.mgf
+absent,263,NIST14-MATCHES,fatty acid,False,TWSWSIQAPQLDBP,"Spectral Match to cis-7,10,13,16-Docosatetraenoic acid from NIST14 M+H",False,,,,,,,,,,,,,,,
+absent,264,NIST14-MATCHES,fatty acid,False,UWHZIFQPPBDJPM,Spectral Match to cis-Vaccenic acid from NIST14 M+H,False,,,,,,,,,,,,,,,
+absent,265,NIST14-MATCHES,fatty acid,False,UXDPXZQHTDAXOZ,Spectral Match to Fumonisin B2 from NIST14 M+H,True,6.0,Consistent evidence,86.0,True,True,True,True,False,False,True,False,14.0,0.02939999999999998,-1.0,GNPS-NIH-NATURALPRODUCTSLIBRARY_ROUND2_POSITIVE.mgf
+absent,266,NIST14-MATCHES,fatty acid,False,VBQNSZQZRAGRIX,"Spectral Match to 5,6-Epoxy-8Z,11Z,14Z-eicosatrienoic acid from NIST14 M+H",False,,,,,,,,,,,,,,,
+absent,267,NIST14-MATCHES,fatty acid,False,YLEARPUNMCCKMP,Spectral Match to Arachidonoylglycine from NIST14 M+H,True,1.0,Inconsistent evidence,51.9,True,True,True,True,False,False,True,False,48.1,0.09999999999999998,-1.0,GNPS-N-ACYL-LIPIDS-MASSQL.mgf
+absent,268,NIST14-MATCHES,fatty acid,False,YUFFSWGQGVEMMI,"Spectral Match to cis-7,10,13,16,19-Docosapentaenoic acid from NIST14 M+H",False,,,,,,,,,,,,,,,
+absent,269,NIST14-MATCHES,fatty acid,False,YWWVWXASSLXJHU,Spectral Match to Myristoleic acid from NIST14 M+H,False,,,,,,,,,,,,,,,
+absent,270,NIST14-MATCHES,fatty acid,False,YYVJAABUJYRQJO,Spectral Match to Isomyristic acid from NIST14 M+H,False,,,,,,,,,,,,,,,
+absent,271,NIST14-MATCHES,fatty acid,False,YZXBAPSDXZZRGB,"Spectral Match to cis-5,8,11,14-Eicosatetraenoic acid from NIST14 M+H",False,,,,,,,,,,,,,,,
+absent,272,NIST14-MATCHES,fatty acid,False,ZONJATNKKGGVSU,"Spectral Match to Pentadecanoic acid, 14-methyl- from NIST14 M+H",False,,,,,,,,,,,,,,,
+absent,273,NIST14-MATCHES,fatty acid,False,ZQPPMHVWECSIRJ,Spectral Match to Elaidic acid from NIST14 M+H,True,10.0,Consistent evidence,89.0,True,True,False,False,False,False,True,False,11.0,0.12229999999999996,-1.0,MULTIPLEX-SYNTHESIS-LIBRARY-ALL-PARTITION-2.mgf
+absent,274,NIST14-MATCHES,glyceride,False,AFSHUZFNMVJNKX,"Spectral Match to 1,2-Dioleoyl-sn-glycerol from NIST14 M+H",False,,,,,,,,,,,,,,,
+absent,275,NIST14-MATCHES,glyceride,True,AJMZUFBKADIAKC,Spectral Match to 1-Stearoyl-2-linoleoyl-sn-glycerol from NIST14 M+H,False,,,,,,,,,,,,,,,
+absent,276,NIST14-MATCHES,glyceride,False,JVRVKOOOXHGJKI,"Spectral Match to Di-.gamma.-linolenin (6c,9c,12c) from NIST14 M+H",False,,,,,,,,,,,,,,,
+absent,277,NIST14-MATCHES,glyceride,True,LBDXVTOFXXDOGH,Spectral Match to 1-Stearoyl-2-docosahexaenoyl-sn-glycerol from NIST14 M+H,False,,,,,,,,,,,,,,,
+absent,278,NIST14-MATCHES,glyceride,False,PVNIQBQSYATKKL,"Spectral Match to 1,2,3-Trihexadecanoyl-sn-glycerol from NIST14 M+NH4",True,3.0,Structure unknown,14.5,True,True,False,False,False,False,False,False,85.5,0.04730000000000001,-1.0,PNNL-LIPIDS-POSITIVE.mgf
+absent,279,NIST14-MATCHES,glyceride,False,RAPBJBKXYYMYAY,"Spectral Match to Dilinolenin (9c,12c,15c) from NIST14 M+H",False,,,,,,,,,,,,,,,
+absent,280,NIST14-MATCHES,glyceride,True,YEJYLHKQOBOSCP,Spectral Match to 1-Palmitoyl-2-oleoyl-sn-glycerol from NIST14 M+H,False,,,,,,,,,,,,,,,
+absent,281,NIST14-MATCHES,glycerophospholipid,False,ASWBNKHCZGQVJV,Spectral Match to Lyso-PC(16:0) from NIST14 M+H,True,10.0,Structure unknown,13.5,True,True,False,False,False,False,False,False,86.5,0.04830000000000001,-1.0,PNNL-LIPIDS-POSITIVE.mgf
+absent,282,NIST14-MATCHES,glycerophospholipid,True,BDFWSIAKCXIBBG,Spectral Match to 1-Hexadecanoyl-2-(14-pentadecenoyl)-sn-glycero-3-phosphocholine from NIST14 M+H,False,,,,,,,,,,,,,,,
+absent,283,NIST14-MATCHES,glycerophospholipid,False,CDZVJFRXJAUXPP,Spectral Match to 1-Palmitoyl-2-glutaryl phosphatidylcholine from NIST14 M+H,False,,,,,,,,,,,,,,,
+absent,284,NIST14-MATCHES,glycerophospholipid,True,DKLQKRSJZISZKW,"Spectral Match to 1-Hexadecanoyl-2-(5Z,8Z,11Z,14Z-eicosatetraenoyl)-sn-glycero-3-phosphoserine from NIST14 M+H",False,,,,,,,,,,,,,,,
+absent,285,NIST14-MATCHES,glycerophospholipid,False,DSNRWDQKZIEDDB,"Spectral Match to 1,2-Dioleoyl-sn-glycero-3-phospho-rac-1-glycerol from NIST14 M+Na",True,1.0,Structure unknown,19.1,True,True,False,False,False,False,False,False,80.9,0.20579999999999998,-1.0,GNPS-LIBRARY.mgf
+absent,286,NIST14-MATCHES,glycerophospholipid,False,DUYSYHSSBDVJSM,Spectral Match to D-erythro-Sphingosine-1-phosphate from NIST14 M+H,False,,,,,,,,,,,,,,,
+absent,287,NIST14-MATCHES,glycerophospholipid,True,HBZNVZIRJWODIB,Spectral Match to 2-Linoleoyl-1-palmitoyl-sn-glycero-3-phosphoethanolamine from NIST14 M+H,False,,,,,,,,,,,,,,,
+absent,288,NIST14-MATCHES,glycerophospholipid,True,HUFCXYMYEWLLHT,Spectral Match to 1-Palmitoyl-2-docosahexaenoyl-sn-glycero-3-phospho-(1'-rac-glycerol) from NIST14 M+Na,False,,,,,,,,,,,,,,,
+absent,289,NIST14-MATCHES,glycerophospholipid,False,HVAUUPRFYPCOCA,Spectral Match to PAF C-16 from NIST14 M+H,True,10.0,Inconsistent evidence,25.3,True,True,False,False,False,False,False,False,74.7,0.0615,-0.13419999999999999,USER-CONTRIBUTED-GNPS2.mgf
+absent,290,NIST14-MATCHES,glycerophospholipid,False,HZCLJRFPXMKWHR,Spectral Match to N-Lauroyl-D-erythro-sphingosylphosphorylcholine from NIST14 M+H,False,,,,,,,,,,,,,,,
+absent,291,NIST14-MATCHES,glycerophospholipid,False,IHNKQIMGVNPMTC,Spectral Match to 1-Octadecanoyl-sn-glycero-3-phosphocholine from NIST14 M+H,True,10.0,Structure unknown,12.2,True,True,False,False,False,False,False,False,87.8,0.11499999999999999,-1.0,USER-CONTRIBUTED-GNPS2.mgf
+absent,292,NIST14-MATCHES,glycerophospholipid,True,JLPULHDHAOZNQI,Spectral Match to 1-Palmitoyl-2-linoleoyl-sn-glycero-3-phosphocholine from NIST14 M+H,True,10.0,Inconclusive,66.4,False,False,False,False,False,False,True,False,33.599999999999994,0.03869999999999996,-0.0,MULTIPLEX-SYNTHESIS-LIBRARY-ALL-PARTITION-2.mgf
+absent,293,NIST14-MATCHES,glycerophospholipid,False,JLVSPVFPBBFMBE,Spectral Match to Lyso-Sphingomyelin from NIST14 M+H,False,,,,,,,,,,,,,,,
+absent,294,NIST14-MATCHES,glycerophospholipid,False,JTERLNYVBOZRHI,"Spectral Match to 1,2-Diarachidonoyl-sn-glycero-3-phosphoethanolamine from NIST14 M+H",False,,,,,,,,,,,,,,,
+absent,295,NIST14-MATCHES,glycerophospholipid,False,KILNVBDSWZSGLL,"Spectral Match to 1,2-Dihexadecanoyl-sn-glycero-3-phosphocholine from NIST14 M+Na",False,,,,,,,,,,,,,,,
+absent,296,NIST14-MATCHES,glycerophospholipid,False,KIVAJCJTVPWSRJ,Spectral Match to 1-(9Z-Octadecenoyl)-2-tetradecanoyl-sn-glycero-3-phosphocholine from NIST14 M+H,True,10.0,Structure unknown,14.0,True,True,False,False,False,False,False,False,86.0,0.08009999999999995,-1.0,USER-CONTRIBUTED-GNPS2.mgf
+absent,297,NIST14-MATCHES,glycerophospholipid,True,KRTOMQDUKGRFDJ,"Spectral Match to 1-Octadecanoyl-2-(5Z,8Z,11Z,14Z-eicosatetraenoyl)-sn-glycero-3-phospho-(1'-myo-inositol) from NIST14 M+H",False,,,,,,,,,,,,,,,
+absent,298,NIST14-MATCHES,glycerophospholipid,False,LJARBVLDSOWRJT,"Spectral Match to 1,2-Dipentadecanoyl-sn-glycero-3-phosphocholine from NIST14 M+H",True,10.0,Structure unknown,14.0,True,True,False,False,False,False,False,False,86.0,0.07450000000000001,-1.0,PNNL-LIPIDS-POSITIVE.mgf
+absent,299,NIST14-MATCHES,glycerophospholipid,True,MHUZXLUKTLNHIX,"Spectral Match to 1-Heptadecanoyl-2-(5Z,8Z,11Z,14Z-eicosatetraenoyl)-sn-glycero-3-phosphocholine from NIST14 M+H",True,10.0,Structure unknown,14.5,True,True,False,False,False,False,False,False,85.5,0.006000000000000005,-1.0,PNNL-LIPIDS-POSITIVE.mgf
+absent,300,NIST14-MATCHES,glycerophospholipid,True,MPWUZHVZZKSTPV,Spectral Match to 2-Docosahexaenoyl-1-palmitoyl-sn-glycero-3-phosphoethanolamine from NIST14 M+H,True,7.0,Structure unknown,11.1,True,True,False,False,False,False,False,False,88.9,0.017800000000000038,-1.0,PNNL-LIPIDS-POSITIVE.mgf
+absent,301,NIST14-MATCHES,glycerophospholipid,False,MWRBNPKJOOWZPW,"Spectral Match to 1,2-Di-(9Z-octadecenoyl)-sn-glycero-3-phosphoethanolamine from NIST14 M+Na",False,,,,,,,,,,,,,,,
+absent,302,NIST14-MATCHES,glycerophospholipid,True,MZWGYEJOZNRLQE,Spectral Match to 1-Stearoyl-2-myristoyl-sn-glycero-3-phosphocholine from NIST14 M+H,True,1.0,Structure unknown,27.3,True,True,False,False,False,False,False,False,72.7,0.13339999999999996,-1.0,USER-CONTRIBUTED-GNPS2.mgf
+absent,303,NIST14-MATCHES,glycerophospholipid,False,NBEADXWAAWCCDG,Spectral Match to N-Oleoyl-D-erythro-sphingosylphosphorylcholine from NIST14 M+Na,False,,,,,,,,,,,,,,,
+absent,304,NIST14-MATCHES,glycerophospholipid,False,NEZDNQCXEZDCBI,"Spectral Match to 1,2-Ditetradecanoyl-sn-glycero-3-phosphoethanolamine from NIST14 M+H",False,,,,,,,,,,,,,,,
+absent,305,NIST14-MATCHES,glycerophospholipid,True,PYVRVRFVLRNJLY,Spectral Match to 1-(9Z-Octadecenoyl)-sn-glycero-3-phosphoethanolamine from NIST14 M+H,True,10.0,Structure unknown,11.2,True,True,False,False,False,False,False,False,88.8,0.23150000000000004,-1.0,PNNL-LIPIDS-POSITIVE.mgf
+absent,306,NIST14-MATCHES,glycerophospholipid,False,RBDNSJMXMWTPCS,"Spectral Match to 1,2-Di(4Z,7Z,10Z,13Z,16Z,19Z-docosahexaenoyl)-sn-glycero-3-phosphoethanolamine from NIST14 M+H",False,,,,,,,,,,,,,,,
+absent,307,NIST14-MATCHES,glycerophospholipid,False,RPXHXZNGZBHSMJ,Spectral Match to 1-Myristoyl-2-hydroxy-sn-glycero-3-phosphoethanolamine from NIST14 M+H,False,,,,,,,,,,,,,,,
+absent,308,NIST14-MATCHES,glycerophospholipid,False,RTWAYAIMWLNAJW,"Spectral Match to 1,2-Diheptadecanoyl-sn-glycero-3-phosphocholine from NIST14 M+H",True,10.0,Structure unknown,13.5,True,True,False,False,False,False,False,False,86.5,0.08579999999999999,-1.0,PNNL-LIPIDS-POSITIVE.mgf
+absent,309,NIST14-MATCHES,glycerophospholipid,False,SKJMUADLQLZAGH,Spectral Match to 1-Lignoceroyl-2-hydroxy-sn-glycero-3-phosphocholine from NIST14 M+H,False,,,,,,,,,,,,,,,
+absent,310,NIST14-MATCHES,glycerophospholipid,False,SRRQPVVYXBTRQK,Spectral Match to 1-Heptadecanoyl-sn-glycero-3-phosphocholine from NIST14 M+H,True,10.0,Structure unknown,14.0,True,True,False,False,False,False,False,False,86.0,0.0393,-1.0,PNNL-LIPIDS-POSITIVE.mgf
+absent,311,NIST14-MATCHES,glycerophospholipid,False,SRZBVCCSIMMDOV,Spectral Match to 1-O-Hexadecyl-2-O-(2E-butenoyl)-sn-glyceryl-3-phosphocholine from NIST14 M+H,True,10.0,Structure unknown,12.8,True,True,False,False,False,False,False,False,87.2,0.07740000000000002,-1.0,USER-CONTRIBUTED-GNPS2.mgf
+absent,312,NIST14-MATCHES,glycerophospholipid,False,SSCDRSKJTAQNNB,"Spectral Match to 1,2-Dilinoleoyl-sn-glycero-3-phosphoethanolamine from NIST14 M+H",False,,,,,,,,,,,,,,,
+absent,313,NIST14-MATCHES,glycerophospholipid,False,TVACALAUIQMRDF,Spectral Match to Monolauryl phosphate from NIST14 M+H,False,,,,,,,,,,,,,,,
+absent,314,NIST14-MATCHES,glycerophospholipid,False,UATOAILWGVYRQS,Spectral Match to 1-Arachidoyl-2-hydroxy-sn-glycero-3-phosphocholine from NIST14 M+H,True,10.0,Structure unknown,12.0,True,True,False,False,False,False,False,False,88.0,0.11439999999999995,-1.0,USER-CONTRIBUTED-GNPS2.mgf
+absent,315,NIST14-MATCHES,glycerophospholipid,False,UIINDYGXBHJQHX,Spectral Match to 1-Behenoyl-2-hydroxy-sn-glycero-3-phosphocholine from NIST14 M+Na,False,,,,,,,,,,,,,,,
+absent,316,NIST14-MATCHES,glycerophospholipid,True,XBGIMYLOTRDXPK,Spectral Match to 1-(10Z-Heptadecenoyl)-sn-glycero-3-phosphocholine from NIST14 M+H,False,,,,,,,,,,,,,,,
+absent,317,NIST14-MATCHES,glycerophospholipid,False,XXKFQTJOJZELMD,"Spectral Match to 1,2-Di-(9Z,12Z,15Z-octadecatrienoyl)-sn-glycero-3-phosphocholine from NIST14 M+H",True,10.0,Structure unknown,14.0,True,True,False,False,False,False,False,False,86.0,0.07369999999999999,-1.0,PNNL-LIPIDS-POSITIVE.mgf
+absent,318,NIST14-MATCHES,glycerophospholipid,True,XYYHNDVKALDFHQ,"Spectral Match to 1-Octadecanoyl-2-(4Z,7Z,10Z,13Z,16Z,19Z-docosahexaenoyl)-sn-glycero-3-phosphoethanolamine from NIST14 M+H",False,,,,,,,,,,,,,,,
+absent,319,NIST14-MATCHES,glycerophospholipid,True,YAMUFBLWGFFICM,Spectral Match to 1-(9Z-Octadecenoyl)-sn-glycero-3-phosphocholine from NIST14 M+H,True,10.0,Structure unknown,12.0,True,True,False,False,False,False,False,False,88.0,0.11599999999999999,-1.0,USER-CONTRIBUTED-GNPS2.mgf
+absent,320,NIST14-MATCHES,glycerophospholipid,False,ZDFOCDTXDPKJKA,Spectral Match to Azelaoyl PAF from NIST14 M+H,False,,,,,,,,,,,,,,,
+absent,321,NIST14-MATCHES,sphingolipid,False,AERBNCYCJBRYDG,Spectral Match to Phytosphingosine from NIST14 M+H,False,,,,,,,,,,,,,,,
+absent,322,NIST14-MATCHES,sphingolipid,False,HHJTWTPUPVQKNA,Spectral Match to Psychosine from NIST14 M+H,False,,,,,,,,,,,,,,,
+absent,323,NIST14-MATCHES,sphingolipid,False,IYCYEZLMOLRFAN,Spectral Match to N-(Dodecanoyl)-1-.beta.-glucosyl-sphing-4-enine from NIST14 M+H,False,,,,,,,,,,,,,,,
+absent,324,NIST14-MATCHES,sphingolipid,False,KFQUQCFJDMSIJF,Spectral Match to Heptadecasphinganine from NIST14 M+H,False,,,,,,,,,,,,,,,
+absent,325,NIST14-MATCHES,sphingolipid,False,OTKJDMGTUTTYMP,Spectral Match to D-erythro-Sphinganine from NIST14 M+H,False,,,,,,,,,,,,,,,
+absent,326,NIST14-MATCHES,sphingolipid,False,RBEJCQPPFCKTRZ,Spectral Match to Heptadecasphing-4-enine from NIST14 M+H,False,,,,,,,,,,,,,,,
+absent,327,NIST14-MATCHES,sphingolipid,False,VJSBNBBOSZJDKB,Spectral Match to N-Tetracosenoyl-4-sphingenine from NIST14 M+H,False,,,,,,,,,,,,,,,
+absent,328,NIST14-MATCHES,sphingolipid,False,VODZWWMEJITOND,Spectral Match to N-Stearoyl-D-erythro-sphingosine from NIST14 M+H,False,,,,,,,,,,,,,,,
+absent,329,NIST14-MATCHES,sphingolipid,False,WWUZIQQURGPMPG,Spectral Match to D-erythro-C18-Sphingosine from NIST14 M+H,True,1.0,Structure unknown,26.5,True,True,False,False,False,False,False,False,73.5,0.12949999999999995,-1.0,PNNL-LIPIDS-POSITIVE.mgf
+absent,330,NIST14-MATCHES,sphingolipid,False,YUULKFVZRXQHPM,Spectral Match to N-Nervonoyl-D-erythro-sphinganine from NIST14 M+H,False,,,,,,,,,,,,,,,

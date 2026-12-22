@@ -1,0 +1,18 @@
+BERKELEY-LAB.mgf                   spectra    25009 with structure    25009 | lipid (positive-mode files):     76 spectra,    16 compounds | fatty acid 44, glycerophospholipid 14, sphingolipid 12, acylcarnitine 6
+BIRMINGHAM-UHPLC-MS-POS.mgf        spectra     7058 with structure     6908 | lipid (positive-mode files):     18 spectra,     4 compounds | fatty acid 11, glycerophospholipid 7
+BMDMS-NP.mgf                       spectra   227307 with structure   227307 | lipid (positive-mode files):   1767 spectra,    22 compounds | fatty acid 1509, glycerophospholipid 142, glyceride 116
+CMMC-FOOD-BIOMARKERS.mgf           spectra      652 with structure      652 | lipid (positive-mode files):      7 spectra,     4 compounds | fatty acid 7
+GNPS-EMBL-MCF.mgf                  spectra      585 with structure      488 | lipid (positive-mode files):      3 spectra,     2 compounds | acylcarnitine 2, fatty acid 1
+GNPS-IOBA-NHC.mgf                  spectra      196 with structure      196 | lipid (positive-mode files):    153 spectra,   114 compounds | glycerophospholipid 114, glyceride 33, sphingolipid 6
+GNPS-LIBRARY.mgf                   spectra    16141 with structure    12330 | lipid (positive-mode files):    260 spectra,   166 compounds | fatty acid 151, glycerophospholipid 74, sphingolipid 14, acylcarnitine 11, glyceride 10
+GNPS-MSMLS.mgf                     spectra      863 with structure      863 | lipid (positive-mode files):     16 spectra,     6 compounds | fatty acid 10, acylcarnitine 4, glycerophospholipid 2
+GNPS-N-ACYL-LIPIDS-MASSQL.mgf      spectra     3063 with structure     3063 | lipid (positive-mode files):   1409 spectra,   347 compounds | fatty acid 1409
+GNPS-NIST14-MATCHES.mgf            spectra     5763 with structure     5111 | lipid (positive-mode files):    730 spectra,   170 compounds | glycerophospholipid 537, fatty acid 93, sphingolipid 68, glyceride 22, acylcarnitine 10
+MASSBANK.mgf                       spectra    64783 with structure    64740 | lipid (positive-mode files):   2675 spectra,   947 compounds | glycerophospholipid 2171, fatty acid 288, sphingolipid 202, acylcarnitine 14
+MCE-DRUG.mgf                       spectra    22921 with structure    22921 | lipid (positive-mode files):     60 spectra,     8 compounds | sphingolipid 36, glycerophospholipid 18, fatty acid 6
+MONA.mgf                           spectra    56292 with structure    56271 | lipid (positive-mode files):   2678 spectra,   304 compounds | glycerophospholipid 2225, fatty acid 329, glyceride 74, acylcarnitine 32, sphingolipid 18
+MSNLIB-POSITIVE.mgf                spectra   208346 with structure   208346 | lipid (positive-mode files):    235 spectra,    28 compounds | fatty acid 137, sphingolipid 46, glycerophospholipid 31, acylcarnitine 21
+PNNL-LIPIDS-POSITIVE.mgf           spectra    30582 with structure        2 | lipid (positive-mode files):      1 spectra,     1 compounds | glycerophospholipid 1
+PSU-MSMLS.mgf                      spectra      576 with structure      555 | lipid (positive-mode files):      4 spectra,     4 compounds | fatty acid 2, glycerophospholipid 1, sphingolipid 1
+RESPECT.mgf                        spectra     7112 with structure     6152 | lipid (positive-mode files):    109 spectra,    19 compounds | glycerophospholipid 64, sphingolipid 30, fatty acid 15
+WINE-DB-ORBITRAP.mgf               spectra      383 with structure      383 | lipid (positive-mode files):      0 spectra,     0 compounds | 

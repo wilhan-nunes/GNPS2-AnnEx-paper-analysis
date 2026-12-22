@@ -1,0 +1,17 @@
+mode,level,label,compounds,percent_correct
+pos,formula,Consistent evidence,343.5,98.5
+pos,formula,Inconclusive,86.0,94.8
+pos,formula,Inconsistent evidence,36.5,97.3
+pos,formula,Structure unknown,2.0,100.0
+pos,exact,Consistent evidence,343.5,86.0
+pos,exact,Inconclusive,86.0,51.2
+pos,exact,Inconsistent evidence,36.5,86.3
+pos,exact,Structure unknown,2.0,0.0
+neg,formula,Consistent evidence,179.3,100.0
+neg,formula,Inconclusive,60.2,98.3
+neg,formula,Inconsistent evidence,26.5,92.5
+neg,formula,Structure unknown,1.0,100.0
+neg,exact,Consistent evidence,179.3,83.8
+neg,exact,Inconclusive,60.2,70.5
+neg,exact,Inconsistent evidence,26.5,56.6
+neg,exact,Structure unknown,1.0,0.0

@@ -1,0 +1,12 @@
+set,score_bin,n,planar_pct,formula_pct
+glucuronide pos,40-55,36,86.1,97.2
+glucuronide pos,55-70,43,53.5,95.3
+glucuronide pos,70-80,43,53.5,95.3
+glucuronide pos,80-90,150,80.7,97.3
+glucuronide pos,>=90,194,89.2,99.0
+glucuronide neg,<40,6,33.3,83.3
+glucuronide neg,40-55,20,65.0,95.0
+glucuronide neg,55-70,44,65.9,97.7
+glucuronide neg,70-80,18,83.3,100.0
+glucuronide neg,80-90,101,82.2,100.0
+glucuronide neg,>=90,77,87.0,100.0

@@ -1,0 +1,28 @@
+pos spectra written: 4976 | without chimera partner: 86
+           peaks_before  peaks_after
+variant                             
+control            29.0         29.0
+loss25             29.0         22.0
+loss50             29.0         15.5
+noise50            29.0         43.0
+noise150           29.0         73.0
+jitter             29.0         29.0
+chimera25          26.5         56.0
+chimera50          26.5         56.0
+frag008            29.0         29.0
+frag015            29.0         29.0
+prec7              29.0         29.0
+neg spectra written: 2757 | without chimera partner: 90
+           peaks_before  peaks_after
+variant                             
+control            27.0         27.0
+loss25             27.0         21.0
+loss50             27.0         15.0
+noise50            27.0         41.0
+noise150           27.0         67.0
+jitter             27.0         27.0
+chimera25          26.0         52.0
+chimera50          26.0         52.0
+frag008            27.0         27.0
+frag015            27.0         27.0
+prec7              27.0         27.0

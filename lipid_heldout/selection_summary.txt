@@ -1,0 +1,8 @@
+candidate planar structures (family x structure): 420; pilot structures excluded: 20
+selected queries: 330; unique planar structures: 296; chain-resolved names: 105
+by family: {'GNPS-LIBRARY': 88, 'IOBA-NHC': 64, 'MassBank+MoNA': 78, 'NIST14-MATCHES': 100}
+by class: {'acylcarnitine': 11, 'fatty acid': 120, 'glyceride': 64, 'glycerophospholipid': 111, 'sphingolipid': 24}
+by adduct: {'[M+H]+': 247, '[M+NH4]+': 62, '[M+Na]+': 21}
+max family share: 0.30
+queries.mgf sha256: 9a48ec13291c60f3424aca2d9a8fab875dbd2390f88bcf314ce168add9c07603
+queries.tsv sha256: d5146f2b1351f32d556670b33f3e6bf48a1fdbbd68aff1dae1cae769b79e339e

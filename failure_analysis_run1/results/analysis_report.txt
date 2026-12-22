@@ -1,0 +1,147 @@
+   set annotator  cases  correct  unassessed  no hit  wrong
+    P3   checker    140       44          38      32     26
+    P3       top    140       43          40      32     25
+    P3   entropy    140       46          40      32     22
+    P1   checker     70       44          16       5      5
+    P1       top     70       43          16       5      6
+    P1   entropy     70       46          16       5      3
+stress   checker    498      218          93     155     32
+stress       top    498      211          93     155     39
+stress   entropy    498      218          97     155     28
+            set design annotation       method  wrong  correct   auc  auc_lo  auc_hi  flag_at_10  flag_at_20  flag_at_own  auc_diff_checker_minus  diff_lo  diff_hi           reading
+             P3      B    checker      checker     26       44 0.699   0.592   0.821       0.115       0.423        0.615                   0.000    0.000    0.000                  
+             P3      B    checker       cosine     26       44 0.847   0.708   0.952       0.731       0.808        0.846                  -0.147   -0.307    0.041 not distinguished
+             P3      B    checker cosine_peaks     26       44 0.755   0.664   0.843       0.269       0.423        0.692                  -0.056   -0.196    0.090 not distinguished
+             P3      B    checker      entropy     26       44 0.750   0.627   0.865       0.385       0.538        0.769                  -0.051   -0.184    0.087 not distinguished
+             P3      B    checker          gap     26       44 0.672   0.569   0.780       0.423       0.500        0.643                   0.027   -0.114    0.176 not distinguished
+             P3      B    checker      agree10     26       44 0.652   0.548   0.763       0.285       0.485        0.643                   0.047   -0.089    0.187 not distinguished
+             P3      B    checker       agree3     26       44 0.656   0.552   0.768       0.365       0.479        0.630                   0.043   -0.092    0.179 not distinguished
+             P3      B    checker       agree5     26       44 0.632   0.520   0.749       0.308       0.436        0.599                   0.067   -0.069    0.203 not distinguished
+             P3      B        top      checker     25       43 0.698   0.584   0.822       0.120       0.400        0.600                   0.000    0.000    0.000                  
+             P3      B        top       cosine     25       43 0.764   0.596   0.906       0.560       0.680        0.760                  -0.067   -0.262    0.157 not distinguished
+             P3      B        top cosine_peaks     25       43 0.727   0.622   0.827       0.200       0.360        0.680                  -0.029   -0.181    0.122 not distinguished
+             P3      B        top      entropy     25       43 0.724   0.590   0.846       0.280       0.400        0.760                  -0.027   -0.170    0.122 not distinguished
+             P3      B        top          gap     25       43 0.685   0.577   0.794       0.520       0.528        0.657                   0.013   -0.137    0.170 not distinguished
+             P3      B        top      agree10     25       43 0.680   0.566   0.795       0.351       0.528        0.657                   0.017   -0.125    0.173 not distinguished
+             P3      B        top       agree3     25       43 0.653   0.545   0.765       0.405       0.471        0.615                   0.045   -0.097    0.189 not distinguished
+             P3      B        top       agree5     25       43 0.650   0.527   0.775       0.358       0.465        0.611                   0.047   -0.097    0.196 not distinguished
+             P3      A        own      checker     26       44 0.699   0.592   0.821       0.115       0.423        0.615                   0.000    0.000    0.000                  
+             P3      A        own       cosine     25       43 0.764   0.596   0.906       0.560       0.680        0.760                  -0.065   -0.254    0.155 not distinguished
+             P3      A        own cosine_peaks     25       43 0.727   0.622   0.827       0.200       0.360        0.703                  -0.028   -0.175    0.123 not distinguished
+             P3      A        own      entropy     22       46 0.712   0.576   0.840       0.273       0.409        0.727                  -0.013   -0.166    0.141 not distinguished
+             P3      A        own          gap     25       43 0.685   0.577   0.794       0.520       0.528        0.665                   0.015   -0.132    0.171 not distinguished
+             P3      A        own      agree10     25       43 0.680   0.566   0.795       0.351       0.528        0.665                   0.019   -0.126    0.175 not distinguished
+             P3      A        own       agree3     25       43 0.653   0.545   0.765       0.405       0.471        0.624                   0.047   -0.092    0.187 not distinguished
+             P3      A        own       agree5     25       43 0.650   0.527   0.775       0.358       0.465        0.620                   0.049   -0.098    0.203 not distinguished
+             P1      B    checker      checker      5       44 0.573   0.377   0.777       0.000       0.200        0.200                   0.000    0.000    0.000                  
+             P1      B    checker       cosine      5       44 0.773   0.438   0.979       0.600       0.800        0.800                  -0.200   -0.543    0.291 not distinguished
+             P1      B    checker cosine_peaks      5       44 0.723   0.553   0.883       0.000       0.400        0.800                  -0.150   -0.379    0.061 not distinguished
+             P1      B    checker      entropy      5       44 0.709   0.456   0.905       0.200       0.400        0.800                  -0.136   -0.354    0.100 not distinguished
+             P1      B    checker          gap      5       44 0.714   0.406   0.957       0.600       0.600        0.714                  -0.141   -0.426    0.127 not distinguished
+             P1      B    checker      agree10      5       44 0.666   0.406   0.894       0.093       0.600        0.714                  -0.093   -0.335    0.138 not distinguished
+             P1      B    checker       agree3      5       44 0.630   0.422   0.882       0.280       0.458        0.615                  -0.057   -0.268    0.125 not distinguished
+             P1      B    checker       agree5      5       44 0.609   0.383   0.885       0.240       0.413        0.583                  -0.036   -0.257    0.146 not distinguished
+             P1      B        top      checker      6       43 0.612   0.424   0.790       0.000       0.167        0.333                   0.000    0.000    0.000                  
+             P1      B        top       cosine      6       43 0.678   0.357   0.955       0.500       0.667        0.667                  -0.066   -0.478    0.405 not distinguished
+             P1      B        top cosine_peaks      6       43 0.717   0.556   0.867       0.000       0.333        0.833                  -0.105   -0.325    0.111 not distinguished
+             P1      B        top      entropy      6       43 0.729   0.514   0.900       0.167       0.333        0.833                  -0.116   -0.328    0.100 not distinguished
+             P1      B        top          gap      6       43 0.764   0.514   0.976       0.667       0.672        0.762                  -0.151   -0.395    0.079 not distinguished
+             P1      B        top      agree10      6       43 0.734   0.495   0.936       0.294       0.672        0.762                  -0.122   -0.326    0.094 not distinguished
+             P1      B        top       agree3      6       43 0.692   0.455   0.924       0.504       0.559        0.679                  -0.079   -0.266    0.092 not distinguished
+             P1      B        top       agree5      6       43 0.674   0.420   0.920       0.413       0.522        0.653                  -0.062   -0.250    0.112 not distinguished
+             P1      A        own      checker      5       44 0.573   0.378   0.775       0.000       0.200        0.200                   0.000    0.000    0.000                  
+             P1      A        own       cosine      6       43 0.678   0.359   0.950       0.500       0.667        0.667                  -0.106   -0.475    0.366 not distinguished
+             P1      A        own cosine_peaks      6       43 0.717   0.554   0.853       0.000       0.333        0.833                  -0.144   -0.356    0.072 not distinguished
+             P1      A        own      entropy      3       46 0.659   0.312   0.915       0.000       0.333        0.667                  -0.087   -0.427    0.293 not distinguished
+             P1      A        own          gap      6       43 0.764   0.514   0.957       0.667       0.672        0.767                  -0.191   -0.435    0.072 not distinguished
+             P1      A        own      agree10      6       43 0.734   0.493   0.931       0.294       0.672        0.767                  -0.162   -0.401    0.091 not distinguished
+             P1      A        own       agree3      6       43 0.692   0.455   0.900       0.504       0.559        0.687                  -0.119   -0.332    0.079 not distinguished
+             P1      A        own       agree5      6       43 0.674   0.420   0.904       0.413       0.522        0.661                  -0.102   -0.315    0.105 not distinguished
+         stress      B    checker      checker     32      218 0.547   0.378   0.712       0.062       0.188        0.625                   0.000    0.000    0.000                  
+         stress      B    checker       cosine     32      218 0.660   0.505   0.851       0.125       0.281        0.844                  -0.113   -0.361    0.157 not distinguished
+         stress      B    checker cosine_peaks     32      218 0.703   0.529   0.832       0.219       0.375        0.938                  -0.156   -0.302   -0.006     checker worse
+         stress      B    checker      entropy     32      218 0.702   0.536   0.844       0.250       0.438        0.906                  -0.155   -0.285   -0.038     checker worse
+         stress      B    checker          gap     32      218 0.602   0.447   0.727       0.281       0.406        0.769                  -0.055   -0.216    0.115 not distinguished
+         stress      B    checker      agree10     32      218 0.587   0.434   0.708       0.142       0.406        0.769                  -0.040   -0.183    0.118 not distinguished
+         stress      B    checker       agree3     32      218 0.580   0.433   0.710       0.119       0.369        0.761                  -0.033   -0.162    0.105 not distinguished
+         stress      B    checker       agree5     32      218 0.577   0.422   0.712       0.175       0.357        0.757                  -0.030   -0.168    0.110 not distinguished
+         stress      B        top      checker     39      211 0.575   0.433   0.718       0.051       0.231        0.718                   0.000    0.000    0.000                  
+         stress      B        top       cosine     39      211 0.613   0.441   0.803       0.154       0.282        0.769                  -0.038   -0.288    0.219 not distinguished
+         stress      B        top cosine_peaks     39      211 0.695   0.551   0.810       0.179       0.333        0.949                  -0.120   -0.255    0.027 not distinguished
+         stress      B        top      entropy     39      211 0.707   0.566   0.830       0.205       0.385        0.923                  -0.132   -0.265   -0.002     checker worse
+         stress      B        top          gap     39      211 0.675   0.553   0.788       0.487       0.516        0.808                  -0.100   -0.241    0.037 not distinguished
+         stress      B        top      agree10     39      211 0.677   0.548   0.798       0.349       0.516        0.808                  -0.102   -0.246    0.034 not distinguished
+         stress      B        top       agree3     39      211 0.649   0.523   0.762       0.411       0.476        0.792                  -0.073   -0.193    0.045 not distinguished
+         stress      B        top       agree5     39      211 0.662   0.525   0.790       0.417       0.489        0.797                  -0.087   -0.225    0.038 not distinguished
+         stress      A        own      checker     32      218 0.547   0.378   0.712       0.062       0.188        0.625                   0.000    0.000    0.000                  
+         stress      A        own       cosine     39      211 0.613   0.444   0.803       0.154       0.282        0.769                  -0.066   -0.324    0.201 not distinguished
+         stress      A        own cosine_peaks     39      211 0.695   0.551   0.810       0.179       0.333        0.949                  -0.148   -0.299    0.002 not distinguished
+         stress      A        own      entropy     28      218 0.670   0.550   0.786       0.179       0.286        0.893                  -0.123   -0.301    0.036 not distinguished
+         stress      A        own          gap     39      211 0.675   0.553   0.788       0.487       0.516        0.817                  -0.128   -0.317    0.023 not distinguished
+         stress      A        own      agree10     39      211 0.677   0.548   0.798       0.349       0.516        0.817                  -0.130   -0.330    0.019 not distinguished
+         stress      A        own       agree3     39      211 0.649   0.523   0.762       0.411       0.476        0.802                  -0.102   -0.261    0.030 not distinguished
+         stress      A        own       agree5     39      211 0.662   0.525   0.789       0.417       0.489        0.807                  -0.115   -0.299    0.020 not distinguished
+P3_main_posthoc      B    checker      checker     25       39 0.770   0.658   0.884       0.400       0.560        0.600                   0.000    0.000    0.000                  
+P3_main_posthoc      B    checker       cosine     25       39 0.853   0.717   0.960       0.760       0.840        0.840                  -0.083   -0.235    0.108 not distinguished
+P3_main_posthoc      B    checker cosine_peaks     25       39 0.731   0.625   0.830       0.280       0.440        0.560                   0.039   -0.098    0.181 not distinguished
+P3_main_posthoc      B    checker      entropy     25       39 0.748   0.626   0.870       0.400       0.480        0.760                   0.022   -0.102    0.158 not distinguished
+P3_main_posthoc      B    checker          gap     25       39 0.664   0.560   0.780       0.400       0.480        0.581                   0.107   -0.040    0.242 not distinguished
+P3_main_posthoc      B    checker      agree10     25       39 0.648   0.544   0.769       0.291       0.464        0.581                   0.123   -0.015    0.250 not distinguished
+P3_main_posthoc      B    checker       agree3     25       39 0.649   0.546   0.767       0.384       0.465        0.571                   0.122   -0.011    0.251 not distinguished
+P3_main_posthoc      B    checker       agree5     25       39 0.626   0.512   0.752       0.316       0.415        0.531                   0.145    0.013    0.275    checker better
+set        evidence_class  cases  correct  share_correct    lo    hi
+ P1   Consistent evidence     29       25          0.862 0.724 0.966
+ P1          Inconclusive     14       14          1.000 1.000 1.000
+ P1 Inconsistent evidence      6        5          0.833 0.500 1.000
+ P3   Consistent evidence     36       25          0.694 0.525 0.871
+ P3          Inconclusive     24       14          0.583 0.400 0.760
+ P3 Inconsistent evidence     10        5          0.500 0.200 0.800
+         subgroup         value  wrong  correct  wrong_consistent  correct_not_consistent  auc_checker  auc_cosine  auc_entropy  auc_gap  auc_agree10
+              arm         lipid      1        5                 0                       5          NaN         NaN          NaN      NaN          NaN
+              arm          main     25       39                11                      14        0.770       0.853        0.748    0.664        0.648
+        fragments           <=6      9       13                 4                       6        0.667       0.769        0.778    0.718        0.722
+        fragments            >6     17       31                 7                      13        0.738       0.885        0.741    0.650        0.618
+            group few fragments      9       10                 4                       3        0.856       0.778        0.733    0.700        0.706
+            group       general      5       13                 3                       5        0.754       0.954        0.769    0.885        0.777
+            group       isomers     11       16                 4                       6        0.750       0.906        0.759    0.531        0.545
+            group         lipid      1        5                 0                       5          NaN         NaN          NaN      NaN          NaN
+support_libraries             1     17       12                 5                      12        0.471       0.806        0.635    0.637        0.620
+support_libraries             2      4       13                 3                       3          NaN         NaN          NaN      NaN          NaN
+support_libraries            3+      5       19                 3                       4        0.842       0.684        0.832    0.632        0.611
+                         correct_consistent  wrong_consistent  wrong_other  maximum
+support_fraction                       36.2              35.3         22.7     40.0
+tanimoto_score                         13.6              13.4          9.7     15.0
+cosine_consistency                     19.2              19.1         16.7     20.0
+max_cosine                             14.3              13.0         12.7     15.0
+shared_peaks_score                      2.9               2.0          2.2      5.0
+library_diversity_score                 3.2               2.0          1.5      5.0
+cases                                  25.0              11.0         15.0      NaN
+label                  kind                      
+Consistent evidence    isomer, different scaffold    3
+                       isomer, same ring scaffold    8
+Inconclusive           different formula             2
+                       isomer, acyclic               1
+                       isomer, different scaffold    7
+Inconsistent evidence  different formula             4
+                       isomer, different scaffold    1
+label                  evidence                                       
+Consistent evidence    correct and wrong spectra about equally similar    4
+                       correct spectrum clearly more similar              5
+                       correct structure not retrieved                    2
+Inconclusive           correct and wrong spectra about equally similar    2
+                       correct spectrum clearly more similar              8
+Inconsistent evidence  correct and wrong spectra about equally similar    2
+                       correct spectrum clearly more similar              3
+ query         variant                       kind                                        evidence wrong_support  support_libraries  best_cosine_wrong  best_cosine_truth  entropy_wrong  entropy_truth  score
+     7 correct_removed isomer, same ring scaffold correct and wrong spectra about equally similar     10.0/10.0                  2              0.940              0.974          0.910          0.907   89.3
+    13       unchanged isomer, different scaffold           correct spectrum clearly more similar     10.0/10.0                  1              0.882              0.873          0.879          0.961   88.9
+    13 correct_removed isomer, different scaffold           correct spectrum clearly more similar     10.0/10.0                  1              0.882              0.873          0.879          0.961   87.9
+    46 correct_removed isomer, same ring scaffold correct and wrong spectra about equally similar     10.0/10.0                  3              0.829              0.861          0.922          0.920   85.7
+    20       unchanged isomer, same ring scaffold                 correct structure not retrieved       7.0/7.0                  3              0.905                NaN          0.795            NaN   84.6
+    20 correct_removed isomer, same ring scaffold                 correct structure not retrieved       7.0/7.0                  3              0.905                NaN          0.795            NaN   84.6
+    33       unchanged isomer, same ring scaffold correct and wrong spectra about equally similar     10.0/10.0                  1              0.803              0.791          0.933          0.932   84.2
+    33 correct_removed isomer, same ring scaffold correct and wrong spectra about equally similar     10.0/10.0                  1              0.803              0.791          0.933          0.932   84.2
+    49       unchanged isomer, same ring scaffold           correct spectrum clearly more similar      9.0/10.0                  2              0.861              0.816          0.847          0.915   81.7
+    49 correct_removed isomer, same ring scaffold           correct spectrum clearly more similar      9.0/10.0                  2              0.861              0.816          0.847          0.915   81.5
+    15 correct_removed isomer, different scaffold           correct spectrum clearly more similar       2.0/2.0                  1              0.857              0.964          0.606          0.872   80.5
+mirror pages: 5 cases: 21

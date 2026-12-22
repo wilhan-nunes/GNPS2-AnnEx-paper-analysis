@@ -1,0 +1,61 @@
+dataset,component,factor,changed_pct,Consistent,Inconclusive,Inconsistent,Structure unknown
+standards,Structure agreement,0.0,8.1,143,39,3,0
+standards,Structure agreement,0.5,2.2,134,48,3,0
+standards,Structure agreement,0.75,2.2,134,48,3,0
+standards,Structure agreement,1.25,0.0,130,52,3,0
+standards,Structure agreement,1.5,1.6,130,51,4,0
+standards,Tanimoto,0.0,0.0,130,52,3,0
+standards,Tanimoto,0.5,0.0,130,52,3,0
+standards,Tanimoto,0.75,0.0,130,52,3,0
+standards,Tanimoto,1.25,0.0,130,52,3,0
+standards,Tanimoto,1.5,0.5,131,51,3,0
+standards,Cosine consistency,0.0,5.4,122,60,3,0
+standards,Cosine consistency,0.5,2.7,126,55,4,0
+standards,Cosine consistency,0.75,1.1,128,54,3,0
+standards,Cosine consistency,1.25,1.1,132,50,3,0
+standards,Cosine consistency,1.5,3.2,136,46,3,0
+standards,Max cosine,0.0,1.6,128,53,4,0
+standards,Max cosine,0.5,0.5,129,53,3,0
+standards,Max cosine,0.75,0.0,130,52,3,0
+standards,Max cosine,1.25,0.5,131,51,3,0
+standards,Max cosine,1.5,2.2,134,48,3,0
+standards,Shared peaks,0.0,2.2,134,48,3,0
+standards,Shared peaks,0.5,0.5,131,51,3,0
+standards,Shared peaks,0.75,0.5,131,51,3,0
+standards,Shared peaks,1.25,0.0,130,52,3,0
+standards,Shared peaks,1.5,0.5,129,53,3,0
+standards,Library diversity,0.0,2.2,134,48,3,0
+standards,Library diversity,0.5,1.1,132,50,3,0
+standards,Library diversity,0.75,1.1,132,50,3,0
+standards,Library diversity,1.25,0.5,129,53,3,0
+standards,Library diversity,1.5,0.5,129,53,3,0
+plusrise,Structure agreement,0.0,12.1,558,384,354,52
+plusrise,Structure agreement,0.5,4.7,559,383,354,52
+plusrise,Structure agreement,0.75,2.4,552,399,345,52
+plusrise,Structure agreement,1.25,2.4,553,421,322,52
+plusrise,Structure agreement,1.5,5.2,547,453,296,52
+plusrise,Tanimoto,0.0,3.0,538,408,350,52
+plusrise,Tanimoto,0.5,1.9,544,407,345,52
+plusrise,Tanimoto,0.75,1.0,548,407,341,52
+plusrise,Tanimoto,1.25,0.6,556,405,335,52
+plusrise,Tanimoto,1.5,1.6,558,415,323,52
+plusrise,Cosine consistency,0.0,25.4,457,653,186,52
+plusrise,Cosine consistency,0.5,15.7,507,580,209,52
+plusrise,Cosine consistency,0.75,6.8,525,478,293,52
+plusrise,Cosine consistency,1.25,3.3,573,369,354,52
+plusrise,Cosine consistency,1.5,4.9,592,353,351,52
+plusrise,Max cosine,0.0,5.6,518,400,378,52
+plusrise,Max cosine,0.5,3.6,532,399,365,52
+plusrise,Max cosine,0.75,2.4,538,402,356,52
+plusrise,Max cosine,1.25,3.0,560,430,306,52
+plusrise,Max cosine,1.5,5.1,571,436,289,52
+plusrise,Shared peaks,0.0,5.8,605,347,344,52
+plusrise,Shared peaks,0.5,2.4,579,377,340,52
+plusrise,Shared peaks,0.75,1.0,565,393,338,52
+plusrise,Shared peaks,1.25,1.9,532,421,343,52
+plusrise,Shared peaks,1.5,3.6,515,440,341,52
+plusrise,Library diversity,0.0,8.3,619,385,292,52
+plusrise,Library diversity,0.5,3.9,586,392,318,52
+plusrise,Library diversity,0.75,1.5,566,399,331,52
+plusrise,Library diversity,1.25,2.0,535,414,347,52
+plusrise,Library diversity,1.5,3.8,518,424,354,52

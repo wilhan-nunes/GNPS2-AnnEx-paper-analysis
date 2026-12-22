@@ -1,0 +1,5 @@
+dataset,spread,median_changed_pct,p95_changed_pct,features_same_in_95pct_of_draws
+standards,0.25,1.1,2.7,95.7
+standards,0.5,2.2,3.8,91.9
+plusrise,0.25,3.0,7.0,87.2
+plusrise,0.5,5.6,15.2,71.1

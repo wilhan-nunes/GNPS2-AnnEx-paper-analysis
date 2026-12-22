@@ -1,0 +1,26 @@
+set,n,75/55,85/55,80/50,80/60,75/50,85/60
+glucuronide pos,466,6.4,10.7,6.0,4.9,12.4,15.7
+glucuronide neg,266,5.6,13.5,5.3,6.0,10.9,19.5
+PlusRise,1296,10.0,12.9,12.0,6.1,22.0,19.0
+perturbation neg control,267,5.2,12.4,5.2,6.4,10.5,18.7
+perturbation neg loss25,200,9.0,13.5,4.5,6.0,13.5,19.5
+perturbation neg loss50,111,13.5,13.5,9.9,9.9,23.4,23.4
+perturbation neg noise50,164,17.7,21.3,4.9,1.2,22.6,22.6
+perturbation neg noise150,124,13.7,23.4,2.4,0.0,16.1,23.4
+perturbation neg jitter,254,7.9,13.4,5.9,7.9,13.8,21.3
+perturbation neg chimera25,121,11.6,17.4,5.8,5.0,17.4,22.3
+perturbation neg chimera50,53,7.5,22.6,9.4,9.4,17.0,32.1
+perturbation neg frag008,262,4.6,13.0,6.1,6.5,10.7,19.5
+perturbation neg prec7,266,3.0,5.3,4.9,16.9,7.9,22.2
+perturbation neg removed,91,8.8,22.0,7.7,14.3,16.5,36.3
+perturbation pos control,466,6.2,10.5,5.8,4.9,12.0,15.5
+perturbation pos loss25,350,8.3,13.4,6.3,3.7,14.6,17.1
+perturbation pos loss50,194,13.9,12.9,5.2,4.1,19.1,17.0
+perturbation pos noise50,337,8.0,13.1,5.9,1.5,13.9,14.5
+perturbation pos noise150,266,11.7,15.0,4.9,1.1,16.5,16.2
+perturbation pos jitter,444,8.3,9.5,6.3,3.6,14.6,13.1
+perturbation pos chimera25,305,10.5,11.8,6.9,1.3,17.4,13.1
+perturbation pos chimera50,140,16.4,12.9,7.1,1.4,23.6,14.3
+perturbation pos frag008,461,6.9,11.1,5.0,4.8,11.9,15.8
+perturbation pos prec7,466,1.5,2.6,5.2,11.8,6.7,14.4
+perturbation pos removed,157,19.1,21.0,9.6,6.4,28.7,27.4

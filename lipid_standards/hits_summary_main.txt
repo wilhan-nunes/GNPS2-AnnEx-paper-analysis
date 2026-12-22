@@ -1,0 +1,10 @@
+pos: raw rows 13600; rows for assigned features 748; spectra at the 1000 cap 0; EMBL-MCF rows 2
+  main: hits 105 for 14 of 34 assigned features; with a structure 22.9%
+    top libraries (hits, % with structure): PNNL-LIPIDS-POSITIVE.mgf 78, 0%; BIRMINGHAM-UHPLC-MS-POS.mgf 9, 78%; MSNLIB-POSITIVE.mgf 6, 100%; GNPS-NIST14-MATCHES.mgf 4, 100%; GNPS-LIBRARY.mgf 3, 100%; MCE-DRUG.mgf 3, 100%; GNPS-IOBA-NHC.mgf 1, 100%; USER-CONTRIBUTED-GNPS2.mgf 1, 0%
+  variant: hits 105 for 14 of 34 assigned features; with a structure 22.9%
+    top libraries (hits, % with structure): PNNL-LIPIDS-POSITIVE.mgf 78, 0%; BIRMINGHAM-UHPLC-MS-POS.mgf 9, 78%; MSNLIB-POSITIVE.mgf 6, 100%; GNPS-NIST14-MATCHES.mgf 4, 100%; GNPS-LIBRARY.mgf 3, 100%; MCE-DRUG.mgf 3, 100%; GNPS-IOBA-NHC.mgf 1, 100%; USER-CONTRIBUTED-GNPS2.mgf 1, 0%
+neg: raw rows 257; rows for assigned features 3; spectra at the 1000 cap 0; EMBL-MCF rows 0
+  main: hits 3 for 2 of 21 assigned features; with a structure 66.7%
+    top libraries (hits, % with structure): MASSBANK.mgf 2, 100%; GNPS-LIBRARY.mgf 1, 0%
+  variant: hits 3 for 2 of 21 assigned features; with a structure 66.7%
+    top libraries (hits, % with structure): MASSBANK.mgf 2, 100%; GNPS-LIBRARY.mgf 1, 0%

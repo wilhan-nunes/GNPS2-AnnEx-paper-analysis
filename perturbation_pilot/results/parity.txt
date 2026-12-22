@@ -1,0 +1,36 @@
+GNPS2 hits: 1691; in downloaded libraries: 1670 (98.8%)
+reproduced locally (same scan, library, spectrum): 1637 (98.0%)
+cosine difference: median 0.00458, 95th pct 0.12871, within 0.001: 36.0%, within 0.01: 59.4%
+same matched-peak count: 52.2%
+local hits that GNPS2 did not list although they outrank its cut-off: 1647
+missing by library:
+lib
+GNPS-LIBRARY       12
+MONA                9
+MSNLIB-POSITIVE     4
+MCE-DRUG            4
+MASSBANK            4
+extra by library:
+lib
+BIRMINGHAM-UHPLC-MS-POS      383
+GNPS-LIBRARY                 224
+MONA                         221
+BERKELEY-LAB                 178
+MSNLIB-POSITIVE              160
+MASSBANK                     120
+GNPS-NIST14-MATCHES           79
+MCE-DRUG                      70
+GNPS-EMBL-MCF                 62
+GNPS-MSMLS                    52
+CMMC-FOOD-BIOMARKERS          28
+RESPECT                       25
+BMDMS-NP                      17
+WINE-DB-ORBITRAP              13
+PSU-MSMLS                     11
+GNPS-N-ACYL-LIPIDS-MASSQL      4
+
+Effect on web app scores for the 185 standards (local top-10 from downloaded libraries vs GNPS2 task):
+same evidence class 171/185; same structure key 180/185; median |score difference| 1.0; 95th percentile 14.1
+consistent / inconclusive / inconsistent: GNPS2 130/52/3, local 129/55/1
+Settings tested on GNPS-LIBRARY, GNPS-MSMLS, BERKELEY-LAB: precursor and window filtering on reproduces
+GNPS2 best (cosine within 0.01 for 58.8%); turning filters off or changing fragment tolerance did not close the gap.

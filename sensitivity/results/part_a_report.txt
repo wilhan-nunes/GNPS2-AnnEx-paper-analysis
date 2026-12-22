@@ -1,0 +1,155 @@
+check standards step: max score error 0.052, class mismatches 0
+check standards gaussian: max score error 0.052, class mismatches 0
+check plusrise step: max score error 0.052, class mismatches 0
+check plusrise gaussian: max score error 0.052, class mismatches 0
+
+== Standards (185): {'Consistent': 130, 'Inconclusive': 52, 'Inconsistent': 3, 'Structure unknown': 0}
+ppm quantiles 50/75/90/95/99: [2.21, 3.72, 5.79, 6.36, 8.76] | share above 2/5/15/25 ppm: [52.4, 17.3, 0.0, 0.0]
+within 2 points of 80: 5.9%
+within 2 points of 55: 0.5%
+
+== PlusRise (1,348): {'Consistent': 555, 'Inconclusive': 401, 'Inconsistent': 340, 'Structure unknown': 52}
+ppm quantiles 50/75/90/95/99: [1.98, 3.7, 7.17, 14.6, 61.62] | share above 2/5/15/25 ppm: [49.8, 15.4, 4.8, 3.6]
+within 2 points of 80: 8.3%
+within 2 points of 55: 6.4%
+
+--- cutoffs
+  dataset cutoff  value  changed_pct  Consistent  Inconclusive  Inconsistent  Structure unknown
+standards  upper     70          9.2         147            35             3                  0
+standards  upper     75          4.3         138            44             3                  0
+standards  upper     78          3.8         137            45             3                  0
+standards  upper     82          2.2         126            56             3                  0
+standards  upper     85         10.3         111            71             3                  0
+standards  upper     90         30.8          73           109             3                  0
+standards  lower     45          0.5         130            53             2                  0
+standards  lower     50          0.0         130            52             3                  0
+standards  lower     53          0.0         130            52             3                  0
+standards  lower     57          0.5         130            51             4                  0
+standards  lower     60          2.7         130            47             8                  0
+standards  lower     65         14.6         130            25            30                  0
+ plusrise  upper     70         15.1         758           198           340                 52
+ plusrise  upper     75          9.7         686           270           340                 52
+ plusrise  upper     78          3.9         607           349           340                 52
+ plusrise  upper     82          4.5         495           461           340                 52
+ plusrise  upper     85         12.5         387           569           340                 52
+ plusrise  upper     90         29.3         160           796           340                 52
+ plusrise  lower     45         17.3         555           634           107                 52
+ plusrise  lower     50         11.5         555           556           185                 52
+ plusrise  lower     53          4.2         555           457           284                 52
+ plusrise  lower     57          2.2         555           371           370                 52
+ plusrise  lower     60          6.0         555           320           421                 52
+ plusrise  lower     65         11.1         555           252           489                 52
+
+--- weights_one_at_a_time
+  dataset           component  factor  changed_pct  Consistent  Inconclusive  Inconsistent  Structure unknown
+standards Structure agreement    0.00          8.1         143            39             3                  0
+standards Structure agreement    0.50          2.2         134            48             3                  0
+standards Structure agreement    0.75          2.2         134            48             3                  0
+standards Structure agreement    1.25          0.0         130            52             3                  0
+standards Structure agreement    1.50          1.6         130            51             4                  0
+standards            Tanimoto    0.00          0.0         130            52             3                  0
+standards            Tanimoto    0.50          0.0         130            52             3                  0
+standards            Tanimoto    0.75          0.0         130            52             3                  0
+standards            Tanimoto    1.25          0.0         130            52             3                  0
+standards            Tanimoto    1.50          0.5         131            51             3                  0
+standards  Cosine consistency    0.00          5.4         122            60             3                  0
+standards  Cosine consistency    0.50          2.7         126            55             4                  0
+standards  Cosine consistency    0.75          1.1         128            54             3                  0
+standards  Cosine consistency    1.25          1.1         132            50             3                  0
+standards  Cosine consistency    1.50          3.2         136            46             3                  0
+standards          Max cosine    0.00          1.6         128            53             4                  0
+standards          Max cosine    0.50          0.5         129            53             3                  0
+standards          Max cosine    0.75          0.0         130            52             3                  0
+standards          Max cosine    1.25          0.5         131            51             3                  0
+standards          Max cosine    1.50          2.2         134            48             3                  0
+standards        Shared peaks    0.00          2.2         134            48             3                  0
+standards        Shared peaks    0.50          0.5         131            51             3                  0
+standards        Shared peaks    0.75          0.5         131            51             3                  0
+standards        Shared peaks    1.25          0.0         130            52             3                  0
+standards        Shared peaks    1.50          0.5         129            53             3                  0
+standards   Library diversity    0.00          2.2         134            48             3                  0
+standards   Library diversity    0.50          1.1         132            50             3                  0
+standards   Library diversity    0.75          1.1         132            50             3                  0
+standards   Library diversity    1.25          0.5         129            53             3                  0
+standards   Library diversity    1.50          0.5         129            53             3                  0
+ plusrise Structure agreement    0.00         12.1         558           384           354                 52
+ plusrise Structure agreement    0.50          4.7         559           383           354                 52
+ plusrise Structure agreement    0.75          2.4         552           399           345                 52
+ plusrise Structure agreement    1.25          2.4         553           421           322                 52
+ plusrise Structure agreement    1.50          5.2         547           453           296                 52
+ plusrise            Tanimoto    0.00          3.0         538           408           350                 52
+ plusrise            Tanimoto    0.50          1.9         544           407           345                 52
+ plusrise            Tanimoto    0.75          1.0         548           407           341                 52
+ plusrise            Tanimoto    1.25          0.6         556           405           335                 52
+ plusrise            Tanimoto    1.50          1.6         558           415           323                 52
+ plusrise  Cosine consistency    0.00         25.4         457           653           186                 52
+ plusrise  Cosine consistency    0.50         15.7         507           580           209                 52
+ plusrise  Cosine consistency    0.75          6.8         525           478           293                 52
+ plusrise  Cosine consistency    1.25          3.3         573           369           354                 52
+ plusrise  Cosine consistency    1.50          4.9         592           353           351                 52
+ plusrise          Max cosine    0.00          5.6         518           400           378                 52
+ plusrise          Max cosine    0.50          3.6         532           399           365                 52
+ plusrise          Max cosine    0.75          2.4         538           402           356                 52
+ plusrise          Max cosine    1.25          3.0         560           430           306                 52
+ plusrise          Max cosine    1.50          5.1         571           436           289                 52
+ plusrise        Shared peaks    0.00          5.8         605           347           344                 52
+ plusrise        Shared peaks    0.50          2.4         579           377           340                 52
+ plusrise        Shared peaks    0.75          1.0         565           393           338                 52
+ plusrise        Shared peaks    1.25          1.9         532           421           343                 52
+ plusrise        Shared peaks    1.50          3.6         515           440           341                 52
+ plusrise   Library diversity    0.00          8.3         619           385           292                 52
+ plusrise   Library diversity    0.50          3.9         586           392           318                 52
+ plusrise   Library diversity    0.75          1.5         566           399           331                 52
+ plusrise   Library diversity    1.25          2.0         535           414           347                 52
+ plusrise   Library diversity    1.50          3.8         518           424           354                 52
+
+--- weights_random
+  dataset  spread  median_changed_pct  p95_changed_pct  features_same_in_95pct_of_draws
+standards    0.25                 1.1              2.7                             95.7
+standards    0.50                 2.2              3.8                             91.9
+ plusrise    0.25                 3.0              7.0                             87.2
+ plusrise    0.50                 5.6             15.2                             71.1
+
+--- mass_penalty
+  dataset     penalty  tolerance  changed_vs_current_pct  Consistent  Inconclusive  Inconsistent  Structure unknown
+standards        none          5                    16.2         160            22             3                  0
+standards        step          2                    33.5          76            98            11                  0
+standards        step          5                     0.0         130            52             3                  0
+standards        step         15                    16.2         160            22             3                  0
+standards        step         25                    16.2         160            22             3                  0
+standards    gaussian          2                    14.6         157            25             3                  0
+standards    gaussian          5                    15.7         159            23             3                  0
+standards    gaussian         15                    16.2         160            22             3                  0
+standards    gaussian         25                    16.2         160            22             3                  0
+standards exponential          5                    64.9          45           102            38                  0
+ plusrise        none          5                     9.9         645           355           296                 52
+ plusrise        step          2                    24.9         329           518           449                 52
+ plusrise        step          5                     0.0         555           401           340                 52
+ plusrise        step         15                     6.5         616           367           313                 52
+ plusrise        step         25                     7.3         621           368           307                 52
+ plusrise    gaussian          2                     5.3         586           397           313                 52
+ plusrise    gaussian          5                     6.5         610           378           308                 52
+ plusrise    gaussian         15                     7.3         620           370           306                 52
+ plusrise    gaussian         25                     8.1         626           368           302                 52
+ plusrise exponential          5                    44.7         150           583           563                 52
+
+--- standards, strict first-block agreement (180/185)
+    penalty evidence_class  matching  not_matching
+       none     Consistent       158             2
+       none   Inconclusive        19             3
+       none   Inconsistent         3             0
+       step     Consistent       130             0
+       step   Inconclusive        47             5
+       step   Inconsistent         3             0
+   gaussian     Consistent       158             1
+   gaussian   Inconclusive        19             4
+   gaussian   Inconsistent         3             0
+exponential     Consistent        45             0
+exponential   Inconclusive       101             1
+exponential   Inconsistent        34             4
+ scan                                          top_compound  median_abs_ppm_error  step  gaussian  exponential
+ 5943               4-(2-aminoethyl)benzene-1,2-diol [M+H]+                 1.485  73.6      73.6         63.4
+ 2497 L-Cysteinesulfinic acid CollisionEnergy:102040 [M+H]+                 2.378  68.7      68.7         54.1
+13445              Glucose 6-phosphate - 40.0 eV [Unknown]+                 3.741  66.6      66.6         45.8
+ 5561                              3-METHYLHISTIDINE [M+H]+                 6.638  62.3      88.7         45.8
+10049                                         Valine [M+H]+                 8.593  56.2      78.8         40.1

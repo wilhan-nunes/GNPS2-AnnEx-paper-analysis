@@ -1,0 +1,841 @@
+scan	query	arm	group	variant	expected	truth_key	partner_key	precursor_mz	n_peaks	note
+100	1	main	few fragments	unchanged	baseline	IKGXIBQEEMLURG		611.162	14	
+101	1	main	few fragments	noise_50	class holds if the annotation stays right	IKGXIBQEEMLURG		611.162	21	
+102	1	main	few fragments	noise_200	class holds if the annotation stays right	IKGXIBQEEMLURG		611.162	42	
+103	1	main	few fragments	jitter_30	class holds if the annotation stays right	IKGXIBQEEMLURG		611.162	14	
+104	1	main	few fragments	dropout_25	lower class if the evidence weakens	IKGXIBQEEMLURG		611.162	10	
+105	1	main	few fragments	dropout_50	lower class if the evidence weakens	IKGXIBQEEMLURG		611.162	7	
+106	1	main	few fragments	precursor_7ppm	mass penalty applies	IKGXIBQEEMLURG		611.1662781340001	14	
+107	1	main	few fragments	precursor_20ppm	mass penalty applies	IKGXIBQEEMLURG		611.17422324	14	
+108	1	main	few fragments	fragment_0.01Da	lower scores or lost matches	IKGXIBQEEMLURG		611.162	14	
+109	1	main	few fragments	chimera_75_25	class may drop	IKGXIBQEEMLURG	QUQPHWDTPGMPEX	611.162	51	
+110	1	main	few fragments	chimera_50_50	not consistent	IKGXIBQEEMLURG	QUQPHWDTPGMPEX	611.162	51	
+111	1	main	few fragments	decoy	no match, or not consistent		MYYIAHXIVFADCU	611.162	27	
+200	2	main	few fragments	unchanged	baseline	ZNNLBTZKUZBEKO		494.152	15	
+201	2	main	few fragments	noise_50	class holds if the annotation stays right	ZNNLBTZKUZBEKO		494.152	23	
+202	2	main	few fragments	noise_200	class holds if the annotation stays right	ZNNLBTZKUZBEKO		494.152	45	
+203	2	main	few fragments	jitter_30	class holds if the annotation stays right	ZNNLBTZKUZBEKO		494.152	15	
+204	2	main	few fragments	dropout_25	lower class if the evidence weakens	ZNNLBTZKUZBEKO		494.152	11	
+205	2	main	few fragments	dropout_50	lower class if the evidence weakens	ZNNLBTZKUZBEKO		494.152	8	
+206	2	main	few fragments	precursor_7ppm	mass penalty applies	ZNNLBTZKUZBEKO		494.155459064	15	
+207	2	main	few fragments	precursor_20ppm	mass penalty applies	ZNNLBTZKUZBEKO		494.16188303999996	15	
+208	2	main	few fragments	fragment_0.01Da	lower scores or lost matches	ZNNLBTZKUZBEKO		494.152	15	
+209	2	main	few fragments	chimera_75_25	class may drop	ZNNLBTZKUZBEKO		494.152	15	no co-isolatable partner
+210	2	main	few fragments	chimera_50_50	not consistent	ZNNLBTZKUZBEKO		494.152	15	no co-isolatable partner
+211	2	main	few fragments	decoy	no match, or not consistent		POJWUDADGALRAB	494.152	15	
+300	3	main	few fragments	unchanged	baseline	DOBMPNYZJYQDGZ		337.071	13	
+301	3	main	few fragments	noise_50	class holds if the annotation stays right	DOBMPNYZJYQDGZ		337.071	19	
+302	3	main	few fragments	noise_200	class holds if the annotation stays right	DOBMPNYZJYQDGZ		337.071	39	
+303	3	main	few fragments	jitter_30	class holds if the annotation stays right	DOBMPNYZJYQDGZ		337.071	13	
+304	3	main	few fragments	dropout_25	lower class if the evidence weakens	DOBMPNYZJYQDGZ		337.071	10	
+305	3	main	few fragments	dropout_50	lower class if the evidence weakens	DOBMPNYZJYQDGZ		337.071	6	
+306	3	main	few fragments	precursor_7ppm	mass penalty applies	DOBMPNYZJYQDGZ		337.07335949700007	13	
+307	3	main	few fragments	precursor_20ppm	mass penalty applies	DOBMPNYZJYQDGZ		337.07774142	13	
+308	3	main	few fragments	fragment_0.01Da	lower scores or lost matches	DOBMPNYZJYQDGZ		337.071	13	
+309	3	main	few fragments	chimera_75_25	class may drop	DOBMPNYZJYQDGZ	GOEMGAFJFRBGGG	337.071	45	
+310	3	main	few fragments	chimera_50_50	not consistent	DOBMPNYZJYQDGZ	GOEMGAFJFRBGGG	337.071	45	
+311	3	main	few fragments	decoy	no match, or not consistent		AQIXAKUUQRKLND	337.071	23	
+400	4	main	few fragments	unchanged	baseline	IWUCXVSUMQZMFG		245.088	17	
+401	4	main	few fragments	noise_50	class holds if the annotation stays right	IWUCXVSUMQZMFG		245.088	25	
+402	4	main	few fragments	noise_200	class holds if the annotation stays right	IWUCXVSUMQZMFG		245.088	51	
+403	4	main	few fragments	jitter_30	class holds if the annotation stays right	IWUCXVSUMQZMFG		245.088	17	
+404	4	main	few fragments	dropout_25	lower class if the evidence weakens	IWUCXVSUMQZMFG		245.088	13	
+405	4	main	few fragments	dropout_50	lower class if the evidence weakens	IWUCXVSUMQZMFG		245.088	8	
+406	4	main	few fragments	precursor_7ppm	mass penalty applies	IWUCXVSUMQZMFG		245.089715616	17	
+407	4	main	few fragments	precursor_20ppm	mass penalty applies	IWUCXVSUMQZMFG		245.09290175999996	17	
+408	4	main	few fragments	fragment_0.01Da	lower scores or lost matches	IWUCXVSUMQZMFG		245.088	17	
+409	4	main	few fragments	chimera_75_25	class may drop	IWUCXVSUMQZMFG	YBJHBAHKTGYVGT	245.088	23	
+410	4	main	few fragments	chimera_50_50	not consistent	IWUCXVSUMQZMFG	YBJHBAHKTGYVGT	245.088	23	
+411	4	main	few fragments	decoy	no match, or not consistent		IYXGSMUGOJNHAZ	245.088	33	
+500	5	main	few fragments	unchanged	baseline	FWKQNCXZGNBPFD		199.148	13	
+501	5	main	few fragments	noise_50	class holds if the annotation stays right	FWKQNCXZGNBPFD		199.148	19	
+502	5	main	few fragments	noise_200	class holds if the annotation stays right	FWKQNCXZGNBPFD		199.148	39	
+503	5	main	few fragments	jitter_30	class holds if the annotation stays right	FWKQNCXZGNBPFD		199.148	13	
+504	5	main	few fragments	dropout_25	lower class if the evidence weakens	FWKQNCXZGNBPFD		199.148	10	
+505	5	main	few fragments	dropout_50	lower class if the evidence weakens	FWKQNCXZGNBPFD		199.148	6	
+506	5	main	few fragments	precursor_7ppm	mass penalty applies	FWKQNCXZGNBPFD		199.14939403600002	13	
+507	5	main	few fragments	precursor_20ppm	mass penalty applies	FWKQNCXZGNBPFD		199.15198295999997	13	
+508	5	main	few fragments	fragment_0.01Da	lower scores or lost matches	FWKQNCXZGNBPFD		199.148	13	
+509	5	main	few fragments	chimera_75_25	class may drop	FWKQNCXZGNBPFD		199.148	13	no co-isolatable partner
+510	5	main	few fragments	chimera_50_50	not consistent	FWKQNCXZGNBPFD		199.148	13	no co-isolatable partner
+511	5	main	few fragments	decoy	no match, or not consistent		ALYNCZNDIQEVRV	199.148	30	
+600	6	main	few fragments	unchanged	baseline	WHUUTDBJXJRKMK		148.06	13	
+601	6	main	few fragments	noise_50	class holds if the annotation stays right	WHUUTDBJXJRKMK		148.06	19	
+602	6	main	few fragments	noise_200	class holds if the annotation stays right	WHUUTDBJXJRKMK		148.06	39	
+603	6	main	few fragments	jitter_30	class holds if the annotation stays right	WHUUTDBJXJRKMK		148.06	13	
+604	6	main	few fragments	dropout_25	lower class if the evidence weakens	WHUUTDBJXJRKMK		148.06	10	
+605	6	main	few fragments	dropout_50	lower class if the evidence weakens	WHUUTDBJXJRKMK		148.06	6	
+606	6	main	few fragments	precursor_7ppm	mass penalty applies	WHUUTDBJXJRKMK		148.06103642000002	13	
+607	6	main	few fragments	precursor_20ppm	mass penalty applies	WHUUTDBJXJRKMK		148.0629612	13	
+608	6	main	few fragments	fragment_0.01Da	lower scores or lost matches	WHUUTDBJXJRKMK		148.06	13	
+609	6	main	few fragments	chimera_75_25	class may drop	WHUUTDBJXJRKMK	HOKKHZGPKSLGJE	148.06	30	
+610	6	main	few fragments	chimera_50_50	not consistent	WHUUTDBJXJRKMK	HOKKHZGPKSLGJE	148.06	30	
+611	6	main	few fragments	decoy	no match, or not consistent		OGHNVEJMJSYVRP	148.06	21	
+700	7	main	few fragments	unchanged	baseline	CWVRJTMFETXNAD		355.103	21	
+701	7	main	few fragments	noise_50	class holds if the annotation stays right	CWVRJTMFETXNAD		355.103	31	
+702	7	main	few fragments	noise_200	class holds if the annotation stays right	CWVRJTMFETXNAD		355.103	63	
+703	7	main	few fragments	jitter_30	class holds if the annotation stays right	CWVRJTMFETXNAD		355.103	21	
+704	7	main	few fragments	dropout_25	lower class if the evidence weakens	CWVRJTMFETXNAD		355.103	16	
+705	7	main	few fragments	dropout_50	lower class if the evidence weakens	CWVRJTMFETXNAD		355.103	10	
+706	7	main	few fragments	precursor_7ppm	mass penalty applies	CWVRJTMFETXNAD		355.10548572100004	21	
+707	7	main	few fragments	precursor_20ppm	mass penalty applies	CWVRJTMFETXNAD		355.11010206	21	
+708	7	main	few fragments	fragment_0.01Da	lower scores or lost matches	CWVRJTMFETXNAD		355.103	21	
+709	7	main	few fragments	chimera_75_25	class may drop	CWVRJTMFETXNAD		355.103	21	no co-isolatable partner
+710	7	main	few fragments	chimera_50_50	not consistent	CWVRJTMFETXNAD		355.103	21	no co-isolatable partner
+711	7	main	few fragments	decoy	no match, or not consistent		WHUUTDBJXJRKMK	355.103	12	
+800	8	main	few fragments	unchanged	baseline	XUFQPHANEAPEMJ		338.053	19	
+801	8	main	few fragments	noise_50	class holds if the annotation stays right	XUFQPHANEAPEMJ		338.053	29	
+802	8	main	few fragments	noise_200	class holds if the annotation stays right	XUFQPHANEAPEMJ		338.053	57	
+803	8	main	few fragments	jitter_30	class holds if the annotation stays right	XUFQPHANEAPEMJ		338.053	19	
+804	8	main	few fragments	dropout_25	lower class if the evidence weakens	XUFQPHANEAPEMJ		338.053	14	
+805	8	main	few fragments	dropout_50	lower class if the evidence weakens	XUFQPHANEAPEMJ		338.053	10	
+806	8	main	few fragments	precursor_7ppm	mass penalty applies	XUFQPHANEAPEMJ		338.05536637100005	19	
+807	8	main	few fragments	precursor_20ppm	mass penalty applies	XUFQPHANEAPEMJ		338.05976105999997	19	
+808	8	main	few fragments	fragment_0.01Da	lower scores or lost matches	XUFQPHANEAPEMJ		338.053	19	
+809	8	main	few fragments	chimera_75_25	class may drop	XUFQPHANEAPEMJ		338.053	19	no co-isolatable partner
+810	8	main	few fragments	chimera_50_50	not consistent	XUFQPHANEAPEMJ		338.053	19	no co-isolatable partner
+811	8	main	few fragments	decoy	no match, or not consistent		RWSXRVCMGQZWBV	338.053	22	
+900	9	main	few fragments	unchanged	baseline	RZTAMFZIAATZDJ		384.077	14	
+901	9	main	few fragments	noise_50	class holds if the annotation stays right	RZTAMFZIAATZDJ		384.077	21	
+902	9	main	few fragments	noise_200	class holds if the annotation stays right	RZTAMFZIAATZDJ		384.077	42	
+903	9	main	few fragments	jitter_30	class holds if the annotation stays right	RZTAMFZIAATZDJ		384.077	14	
+904	9	main	few fragments	dropout_25	lower class if the evidence weakens	RZTAMFZIAATZDJ		384.077	10	
+905	9	main	few fragments	dropout_50	lower class if the evidence weakens	RZTAMFZIAATZDJ		384.077	7	
+906	9	main	few fragments	precursor_7ppm	mass penalty applies	RZTAMFZIAATZDJ		384.079688539	14	
+907	9	main	few fragments	precursor_20ppm	mass penalty applies	RZTAMFZIAATZDJ		384.08468153999996	14	
+908	9	main	few fragments	fragment_0.01Da	lower scores or lost matches	RZTAMFZIAATZDJ		384.077	14	
+909	9	main	few fragments	chimera_75_25	class may drop	RZTAMFZIAATZDJ		384.077	14	no co-isolatable partner
+910	9	main	few fragments	chimera_50_50	not consistent	RZTAMFZIAATZDJ		384.077	14	no co-isolatable partner
+911	9	main	few fragments	decoy	no match, or not consistent		XVOYSCVBGLVSOL	384.077	7	
+1000	10	main	few fragments	unchanged	baseline	PLVPPLCLBIEYEA		188.071	11	
+1001	10	main	few fragments	noise_50	class holds if the annotation stays right	PLVPPLCLBIEYEA		188.071	17	
+1002	10	main	few fragments	noise_200	class holds if the annotation stays right	PLVPPLCLBIEYEA		188.071	33	
+1003	10	main	few fragments	jitter_30	class holds if the annotation stays right	PLVPPLCLBIEYEA		188.071	11	
+1004	10	main	few fragments	dropout_25	lower class if the evidence weakens	PLVPPLCLBIEYEA		188.071	8	
+1005	10	main	few fragments	dropout_50	lower class if the evidence weakens	PLVPPLCLBIEYEA		188.071	6	
+1006	10	main	few fragments	precursor_7ppm	mass penalty applies	PLVPPLCLBIEYEA		188.072316497	11	
+1007	10	main	few fragments	precursor_20ppm	mass penalty applies	PLVPPLCLBIEYEA		188.07476142	11	
+1008	10	main	few fragments	fragment_0.01Da	lower scores or lost matches	PLVPPLCLBIEYEA		188.071	11	
+1009	10	main	few fragments	chimera_75_25	class may drop	PLVPPLCLBIEYEA	FONIWJIDLJEJTL	188.071	32	
+1010	10	main	few fragments	chimera_50_50	not consistent	PLVPPLCLBIEYEA	FONIWJIDLJEJTL	188.071	32	
+1011	10	main	few fragments	decoy	no match, or not consistent		LEVWYRKDKASIDU	188.071	17	
+1100	11	main	few fragments	unchanged	baseline	ONIBWKKTOPOVIA		116.07	16	
+1101	11	main	few fragments	noise_50	class holds if the annotation stays right	ONIBWKKTOPOVIA		116.07	24	
+1102	11	main	few fragments	noise_200	class holds if the annotation stays right	ONIBWKKTOPOVIA		116.07	48	
+1103	11	main	few fragments	jitter_30	class holds if the annotation stays right	ONIBWKKTOPOVIA		116.07	16	
+1104	11	main	few fragments	dropout_25	lower class if the evidence weakens	ONIBWKKTOPOVIA		116.07	12	
+1105	11	main	few fragments	dropout_50	lower class if the evidence weakens	ONIBWKKTOPOVIA		116.07	8	
+1106	11	main	few fragments	precursor_7ppm	mass penalty applies	ONIBWKKTOPOVIA		116.07081249000001	16	
+1107	11	main	few fragments	precursor_20ppm	mass penalty applies	ONIBWKKTOPOVIA		116.07232139999998	16	
+1108	11	main	few fragments	fragment_0.01Da	lower scores or lost matches	ONIBWKKTOPOVIA		116.07	16	
+1109	11	main	few fragments	chimera_75_25	class may drop	ONIBWKKTOPOVIA		116.07	16	no co-isolatable partner
+1110	11	main	few fragments	chimera_50_50	not consistent	ONIBWKKTOPOVIA		116.07	16	no co-isolatable partner
+1111	11	main	few fragments	decoy	no match, or not consistent		RMOIHHAKNOFHOE	116.07	9	
+1200	12	main	few fragments	unchanged	baseline	AXVZFRBSCNEKPQ		152.107	11	
+1201	12	main	few fragments	noise_50	class holds if the annotation stays right	AXVZFRBSCNEKPQ		152.107	17	
+1202	12	main	few fragments	noise_200	class holds if the annotation stays right	AXVZFRBSCNEKPQ		152.107	33	
+1203	12	main	few fragments	jitter_30	class holds if the annotation stays right	AXVZFRBSCNEKPQ		152.107	11	
+1204	12	main	few fragments	dropout_25	lower class if the evidence weakens	AXVZFRBSCNEKPQ		152.107	8	
+1205	12	main	few fragments	dropout_50	lower class if the evidence weakens	AXVZFRBSCNEKPQ		152.107	6	
+1206	12	main	few fragments	precursor_7ppm	mass penalty applies	AXVZFRBSCNEKPQ		152.10806474900002	11	
+1207	12	main	few fragments	precursor_20ppm	mass penalty applies	AXVZFRBSCNEKPQ		152.11004214	11	
+1208	12	main	few fragments	fragment_0.01Da	lower scores or lost matches	AXVZFRBSCNEKPQ		152.107	11	
+1209	12	main	few fragments	chimera_75_25	class may drop	AXVZFRBSCNEKPQ	UYTPUPDQBNUYGX	152.107	34	
+1210	12	main	few fragments	chimera_50_50	not consistent	AXVZFRBSCNEKPQ	UYTPUPDQBNUYGX	152.107	34	
+1211	12	main	few fragments	decoy	no match, or not consistent		MBIZFBDREVRUHY	152.107	7	
+1300	13	main	few fragments	unchanged	baseline	NHUHCSRWZMLRLA		268.075	42	
+1301	13	main	few fragments	noise_50	class holds if the annotation stays right	NHUHCSRWZMLRLA		268.075	63	
+1302	13	main	few fragments	noise_200	class holds if the annotation stays right	NHUHCSRWZMLRLA		268.075	126	
+1303	13	main	few fragments	jitter_30	class holds if the annotation stays right	NHUHCSRWZMLRLA		268.075	42	
+1304	13	main	few fragments	dropout_25	lower class if the evidence weakens	NHUHCSRWZMLRLA		268.075	32	
+1305	13	main	few fragments	dropout_50	lower class if the evidence weakens	NHUHCSRWZMLRLA		268.075	21	
+1306	13	main	few fragments	precursor_7ppm	mass penalty applies	NHUHCSRWZMLRLA		268.076876525	42	
+1307	13	main	few fragments	precursor_20ppm	mass penalty applies	NHUHCSRWZMLRLA		268.0803615	42	
+1308	13	main	few fragments	fragment_0.01Da	lower scores or lost matches	NHUHCSRWZMLRLA		268.075	42	
+1309	13	main	few fragments	chimera_75_25	class may drop	NHUHCSRWZMLRLA	OIRDTQYFTABQOQ	268.075	45	
+1310	13	main	few fragments	chimera_50_50	not consistent	NHUHCSRWZMLRLA	OIRDTQYFTABQOQ	268.075	45	
+1311	13	main	few fragments	decoy	no match, or not consistent		CBQJSKKFNMDLON	268.075	35	
+1400	14	main	few fragments	unchanged	baseline	JNTOCHDNEULJHD		254.125	7	
+1401	14	main	few fragments	noise_50	class holds if the annotation stays right	JNTOCHDNEULJHD		254.125	11	
+1402	14	main	few fragments	noise_200	class holds if the annotation stays right	JNTOCHDNEULJHD		254.125	21	
+1403	14	main	few fragments	jitter_30	class holds if the annotation stays right	JNTOCHDNEULJHD		254.125	7	
+1404	14	main	few fragments	dropout_25	lower class if the evidence weakens	JNTOCHDNEULJHD		254.125	5	
+1405	14	main	few fragments	dropout_50	lower class if the evidence weakens	JNTOCHDNEULJHD		254.125	4	
+1406	14	main	few fragments	precursor_7ppm	mass penalty applies	JNTOCHDNEULJHD		254.126778875	7	
+1407	14	main	few fragments	precursor_20ppm	mass penalty applies	JNTOCHDNEULJHD		254.1300825	7	
+1408	14	main	few fragments	fragment_0.01Da	lower scores or lost matches	JNTOCHDNEULJHD		254.125	7	
+1409	14	main	few fragments	chimera_75_25	class may drop	JNTOCHDNEULJHD	FNYLWPVRPXGIIP	254.125	35	
+1410	14	main	few fragments	chimera_50_50	not consistent	JNTOCHDNEULJHD	FNYLWPVRPXGIIP	254.125	35	
+1411	14	main	few fragments	decoy	no match, or not consistent		ZRQXMKMBBMNNQC	254.125	11	
+1500	15	main	few fragments	unchanged	baseline	XHCADAYNFIFUHF		341.087	12	
+1501	15	main	few fragments	noise_50	class holds if the annotation stays right	XHCADAYNFIFUHF		341.087	18	
+1502	15	main	few fragments	noise_200	class holds if the annotation stays right	XHCADAYNFIFUHF		341.087	36	
+1503	15	main	few fragments	jitter_30	class holds if the annotation stays right	XHCADAYNFIFUHF		341.087	12	
+1504	15	main	few fragments	dropout_25	lower class if the evidence weakens	XHCADAYNFIFUHF		341.087	9	
+1505	15	main	few fragments	dropout_50	lower class if the evidence weakens	XHCADAYNFIFUHF		341.087	6	
+1506	15	main	few fragments	precursor_7ppm	mass penalty applies	XHCADAYNFIFUHF		341.089387609	12	
+1507	15	main	few fragments	precursor_20ppm	mass penalty applies	XHCADAYNFIFUHF		341.09382173999995	12	
+1508	15	main	few fragments	fragment_0.01Da	lower scores or lost matches	XHCADAYNFIFUHF		341.087	12	
+1509	15	main	few fragments	chimera_75_25	class may drop	XHCADAYNFIFUHF	UJVLDDZCTMKXJK	341.087	94	
+1510	15	main	few fragments	chimera_50_50	not consistent	XHCADAYNFIFUHF	UJVLDDZCTMKXJK	341.087	94	
+1511	15	main	few fragments	decoy	no match, or not consistent		KVNPSKDDJARYKK	341.087	64	
+1600	16	main	isomers	unchanged	baseline	GRWFGVWFFZKLTI		137.132	15	
+1601	16	main	isomers	noise_50	class holds if the annotation stays right	GRWFGVWFFZKLTI		137.132	23	
+1602	16	main	isomers	noise_200	class holds if the annotation stays right	GRWFGVWFFZKLTI		137.132	45	
+1603	16	main	isomers	jitter_30	class holds if the annotation stays right	GRWFGVWFFZKLTI		137.132	15	
+1604	16	main	isomers	dropout_25	lower class if the evidence weakens	GRWFGVWFFZKLTI		137.132	11	
+1605	16	main	isomers	dropout_50	lower class if the evidence weakens	GRWFGVWFFZKLTI		137.132	8	
+1606	16	main	isomers	precursor_7ppm	mass penalty applies	GRWFGVWFFZKLTI		137.132959924	15	
+1607	16	main	isomers	precursor_20ppm	mass penalty applies	GRWFGVWFFZKLTI		137.13474263999998	15	
+1608	16	main	isomers	fragment_0.01Da	lower scores or lost matches	GRWFGVWFFZKLTI		137.132	15	
+1609	16	main	isomers	chimera_75_25	class may drop	GRWFGVWFFZKLTI	ZYVXHFWBYUDDBM	137.132	16	
+1610	16	main	isomers	chimera_50_50	not consistent	GRWFGVWFFZKLTI	ZYVXHFWBYUDDBM	137.132	16	
+1611	16	main	isomers	decoy	no match, or not consistent		RTRQQBHATOEIAF	137.132	11	
+1700	17	main	isomers	unchanged	baseline	WSEQXVZVJXJVFP		325.171	44	
+1701	17	main	isomers	noise_50	class holds if the annotation stays right	WSEQXVZVJXJVFP		325.171	66	
+1702	17	main	isomers	noise_200	class holds if the annotation stays right	WSEQXVZVJXJVFP		325.171	132	
+1703	17	main	isomers	jitter_30	class holds if the annotation stays right	WSEQXVZVJXJVFP		325.171	44	
+1704	17	main	isomers	dropout_25	lower class if the evidence weakens	WSEQXVZVJXJVFP		325.171	33	
+1705	17	main	isomers	dropout_50	lower class if the evidence weakens	WSEQXVZVJXJVFP		325.171	22	
+1706	17	main	isomers	precursor_7ppm	mass penalty applies	WSEQXVZVJXJVFP		325.173276197	44	
+1707	17	main	isomers	precursor_20ppm	mass penalty applies	WSEQXVZVJXJVFP		325.17750341999994	44	
+1708	17	main	isomers	fragment_0.01Da	lower scores or lost matches	WSEQXVZVJXJVFP		325.171	44	
+1709	17	main	isomers	chimera_75_25	class may drop	WSEQXVZVJXJVFP		325.171	44	no co-isolatable partner
+1710	17	main	isomers	chimera_50_50	not consistent	WSEQXVZVJXJVFP		325.171	44	no co-isolatable partner
+1711	17	main	isomers	decoy	no match, or not consistent		OFCNXPDARWKPPY	325.171	31	
+1800	18	main	isomers	unchanged	baseline	WUAXWQRULBZETB		197.081	82	
+1801	18	main	isomers	noise_50	class holds if the annotation stays right	WUAXWQRULBZETB		197.081	123	
+1802	18	main	isomers	noise_200	class holds if the annotation stays right	WUAXWQRULBZETB		197.081	246	
+1803	18	main	isomers	jitter_30	class holds if the annotation stays right	WUAXWQRULBZETB		197.081	82	
+1804	18	main	isomers	dropout_25	lower class if the evidence weakens	WUAXWQRULBZETB		197.081	62	
+1805	18	main	isomers	dropout_50	lower class if the evidence weakens	WUAXWQRULBZETB		197.081	41	
+1806	18	main	isomers	precursor_7ppm	mass penalty applies	WUAXWQRULBZETB		197.082379567	82	
+1807	18	main	isomers	precursor_20ppm	mass penalty applies	WUAXWQRULBZETB		197.08494161999997	82	
+1808	18	main	isomers	fragment_0.01Da	lower scores or lost matches	WUAXWQRULBZETB		197.081	82	
+1809	18	main	isomers	chimera_75_25	class may drop	WUAXWQRULBZETB		197.081	82	no co-isolatable partner
+1810	18	main	isomers	chimera_50_50	not consistent	WUAXWQRULBZETB		197.081	82	no co-isolatable partner
+1811	18	main	isomers	decoy	no match, or not consistent		WYEPBHZLDUPIOD	197.081	52	
+1900	19	main	isomers	unchanged	baseline	QUOGESRFPZDMMT		189.135	28	
+1901	19	main	isomers	noise_50	class holds if the annotation stays right	QUOGESRFPZDMMT		189.135	42	
+1902	19	main	isomers	noise_200	class holds if the annotation stays right	QUOGESRFPZDMMT		189.135	84	
+1903	19	main	isomers	jitter_30	class holds if the annotation stays right	QUOGESRFPZDMMT		189.135	28	
+1904	19	main	isomers	dropout_25	lower class if the evidence weakens	QUOGESRFPZDMMT		189.135	21	
+1905	19	main	isomers	dropout_50	lower class if the evidence weakens	QUOGESRFPZDMMT		189.135	14	
+1906	19	main	isomers	precursor_7ppm	mass penalty applies	QUOGESRFPZDMMT		189.13632394500002	28	
+1907	19	main	isomers	precursor_20ppm	mass penalty applies	QUOGESRFPZDMMT		189.13878269999998	28	
+1908	19	main	isomers	fragment_0.01Da	lower scores or lost matches	QUOGESRFPZDMMT		189.135	28	
+1909	19	main	isomers	chimera_75_25	class may drop	QUOGESRFPZDMMT	VEYYWZRYIYDQJM	189.135	38	
+1910	19	main	isomers	chimera_50_50	not consistent	QUOGESRFPZDMMT	VEYYWZRYIYDQJM	189.135	38	
+1911	19	main	isomers	decoy	no match, or not consistent		ZYGHJZDHTFUPRJ	189.135	8	
+2000	20	main	isomers	unchanged	baseline	QRMZSPFSDQBLIX		183.065	83	
+2001	20	main	isomers	noise_50	class holds if the annotation stays right	QRMZSPFSDQBLIX		183.065	125	
+2002	20	main	isomers	noise_200	class holds if the annotation stays right	QRMZSPFSDQBLIX		183.065	249	
+2003	20	main	isomers	jitter_30	class holds if the annotation stays right	QRMZSPFSDQBLIX		183.065	83	
+2004	20	main	isomers	dropout_25	lower class if the evidence weakens	QRMZSPFSDQBLIX		183.065	62	
+2005	20	main	isomers	dropout_50	lower class if the evidence weakens	QRMZSPFSDQBLIX		183.065	42	
+2006	20	main	isomers	precursor_7ppm	mass penalty applies	QRMZSPFSDQBLIX		183.06628145500002	83	
+2007	20	main	isomers	precursor_20ppm	mass penalty applies	QRMZSPFSDQBLIX		183.06866129999997	83	
+2008	20	main	isomers	fragment_0.01Da	lower scores or lost matches	QRMZSPFSDQBLIX		183.065	83	
+2009	20	main	isomers	chimera_75_25	class may drop	QRMZSPFSDQBLIX	MBIZFBDREVRUHY	183.065	76	
+2010	20	main	isomers	chimera_50_50	not consistent	QRMZSPFSDQBLIX	MBIZFBDREVRUHY	183.065	76	
+2011	20	main	isomers	decoy	no match, or not consistent		YGPSJZOEDVAXAB	183.065	28	
+2100	21	main	isomers	unchanged	baseline	KRMDCWKBEZIMAB		278.19	49	
+2101	21	main	isomers	noise_50	class holds if the annotation stays right	KRMDCWKBEZIMAB		278.19	73	
+2102	21	main	isomers	noise_200	class holds if the annotation stays right	KRMDCWKBEZIMAB		278.19	147	
+2103	21	main	isomers	jitter_30	class holds if the annotation stays right	KRMDCWKBEZIMAB		278.19	49	
+2104	21	main	isomers	dropout_25	lower class if the evidence weakens	KRMDCWKBEZIMAB		278.19	37	
+2105	21	main	isomers	dropout_50	lower class if the evidence weakens	KRMDCWKBEZIMAB		278.19	24	
+2106	21	main	isomers	precursor_7ppm	mass penalty applies	KRMDCWKBEZIMAB		278.19194733	49	
+2107	21	main	isomers	precursor_20ppm	mass penalty applies	KRMDCWKBEZIMAB		278.19556379999995	49	
+2108	21	main	isomers	fragment_0.01Da	lower scores or lost matches	KRMDCWKBEZIMAB		278.19	49	
+2109	21	main	isomers	chimera_75_25	class may drop	KRMDCWKBEZIMAB		278.19	49	no co-isolatable partner
+2110	21	main	isomers	chimera_50_50	not consistent	KRMDCWKBEZIMAB		278.19	49	no co-isolatable partner
+2111	21	main	isomers	decoy	no match, or not consistent		DKNWSYNQZKUICI	278.19	9	
+2200	22	main	isomers	unchanged	baseline	QCHFTSOMWOSFHM		209.128	35	
+2201	22	main	isomers	noise_50	class holds if the annotation stays right	QCHFTSOMWOSFHM		209.128	53	
+2202	22	main	isomers	noise_200	class holds if the annotation stays right	QCHFTSOMWOSFHM		209.128	105	
+2203	22	main	isomers	jitter_30	class holds if the annotation stays right	QCHFTSOMWOSFHM		209.128	35	
+2204	22	main	isomers	dropout_25	lower class if the evidence weakens	QCHFTSOMWOSFHM		209.128	26	
+2205	22	main	isomers	dropout_50	lower class if the evidence weakens	QCHFTSOMWOSFHM		209.128	18	
+2206	22	main	isomers	precursor_7ppm	mass penalty applies	QCHFTSOMWOSFHM		209.129463896	35	
+2207	22	main	isomers	precursor_20ppm	mass penalty applies	QCHFTSOMWOSFHM		209.13218255999996	35	
+2208	22	main	isomers	fragment_0.01Da	lower scores or lost matches	QCHFTSOMWOSFHM		209.128	35	
+2209	22	main	isomers	chimera_75_25	class may drop	QCHFTSOMWOSFHM	YGPSJZOEDVAXAB	209.128	68	
+2210	22	main	isomers	chimera_50_50	not consistent	QCHFTSOMWOSFHM	YGPSJZOEDVAXAB	209.128	68	
+2211	22	main	isomers	decoy	no match, or not consistent		IYXGSMUGOJNHAZ	209.128	28	
+2300	23	main	isomers	unchanged	baseline	DMCPFOBLJMLSNX		157.076	47	
+2301	23	main	isomers	noise_50	class holds if the annotation stays right	DMCPFOBLJMLSNX		157.076	71	
+2302	23	main	isomers	noise_200	class holds if the annotation stays right	DMCPFOBLJMLSNX		157.076	141	
+2303	23	main	isomers	jitter_30	class holds if the annotation stays right	DMCPFOBLJMLSNX		157.076	47	
+2304	23	main	isomers	dropout_25	lower class if the evidence weakens	DMCPFOBLJMLSNX		157.076	35	
+2305	23	main	isomers	dropout_50	lower class if the evidence weakens	DMCPFOBLJMLSNX		157.076	24	
+2306	23	main	isomers	precursor_7ppm	mass penalty applies	DMCPFOBLJMLSNX		157.077099532	47	
+2307	23	main	isomers	precursor_20ppm	mass penalty applies	DMCPFOBLJMLSNX		157.07914151999998	47	
+2308	23	main	isomers	fragment_0.01Da	lower scores or lost matches	DMCPFOBLJMLSNX		157.076	47	
+2309	23	main	isomers	chimera_75_25	class may drop	DMCPFOBLJMLSNX	CHTHALBTIRVDBM	157.076	57	
+2310	23	main	isomers	chimera_50_50	not consistent	DMCPFOBLJMLSNX	CHTHALBTIRVDBM	157.076	57	
+2311	23	main	isomers	decoy	no match, or not consistent		GRSZFWQUAKGDAV	157.076	31	
+2400	24	main	isomers	unchanged	baseline	NPUKDXXFDDZOKR		245.129	23	
+2401	24	main	isomers	noise_50	class holds if the annotation stays right	NPUKDXXFDDZOKR		245.129	35	
+2402	24	main	isomers	noise_200	class holds if the annotation stays right	NPUKDXXFDDZOKR		245.129	69	
+2403	24	main	isomers	jitter_30	class holds if the annotation stays right	NPUKDXXFDDZOKR		245.129	23	
+2404	24	main	isomers	dropout_25	lower class if the evidence weakens	NPUKDXXFDDZOKR		245.129	17	
+2405	24	main	isomers	dropout_50	lower class if the evidence weakens	NPUKDXXFDDZOKR		245.129	12	
+2406	24	main	isomers	precursor_7ppm	mass penalty applies	NPUKDXXFDDZOKR		245.130715903	23	
+2407	24	main	isomers	precursor_20ppm	mass penalty applies	NPUKDXXFDDZOKR		245.13390257999995	23	
+2408	24	main	isomers	fragment_0.01Da	lower scores or lost matches	NPUKDXXFDDZOKR		245.129	23	
+2409	24	main	isomers	chimera_75_25	class may drop	NPUKDXXFDDZOKR	GUNURVWAJRRUAV	245.129	36	
+2410	24	main	isomers	chimera_50_50	not consistent	NPUKDXXFDDZOKR	GUNURVWAJRRUAV	245.129	36	
+2411	24	main	isomers	decoy	no match, or not consistent		OIGNJSKKLXVSLS	245.129	11	
+2500	25	main	isomers	unchanged	baseline	XBGGUPMXALFZOT		239.103	21	
+2501	25	main	isomers	noise_50	class holds if the annotation stays right	XBGGUPMXALFZOT		239.103	31	
+2502	25	main	isomers	noise_200	class holds if the annotation stays right	XBGGUPMXALFZOT		239.103	63	
+2503	25	main	isomers	jitter_30	class holds if the annotation stays right	XBGGUPMXALFZOT		239.103	21	
+2504	25	main	isomers	dropout_25	lower class if the evidence weakens	XBGGUPMXALFZOT		239.103	16	
+2505	25	main	isomers	dropout_50	lower class if the evidence weakens	XBGGUPMXALFZOT		239.103	10	
+2506	25	main	isomers	precursor_7ppm	mass penalty applies	XBGGUPMXALFZOT		239.10467372100004	21	
+2507	25	main	isomers	precursor_20ppm	mass penalty applies	XBGGUPMXALFZOT		239.10778205999998	21	
+2508	25	main	isomers	fragment_0.01Da	lower scores or lost matches	XBGGUPMXALFZOT		239.103	21	
+2509	25	main	isomers	chimera_75_25	class may drop	XBGGUPMXALFZOT	YTFVRYKNXDADBI	239.103	31	
+2510	25	main	isomers	chimera_50_50	not consistent	XBGGUPMXALFZOT	YTFVRYKNXDADBI	239.103	31	
+2511	25	main	isomers	decoy	no match, or not consistent		RKUNBYITZUJHSG	239.103	9	
+2600	26	main	isomers	unchanged	baseline	UIKROCXWUNQSPJ		177.102	19	
+2601	26	main	isomers	noise_50	class holds if the annotation stays right	UIKROCXWUNQSPJ		177.102	29	
+2602	26	main	isomers	noise_200	class holds if the annotation stays right	UIKROCXWUNQSPJ		177.102	57	
+2603	26	main	isomers	jitter_30	class holds if the annotation stays right	UIKROCXWUNQSPJ		177.102	19	
+2604	26	main	isomers	dropout_25	lower class if the evidence weakens	UIKROCXWUNQSPJ		177.102	14	
+2605	26	main	isomers	dropout_50	lower class if the evidence weakens	UIKROCXWUNQSPJ		177.102	10	
+2606	26	main	isomers	precursor_7ppm	mass penalty applies	UIKROCXWUNQSPJ		177.103239714	19	
+2607	26	main	isomers	precursor_20ppm	mass penalty applies	UIKROCXWUNQSPJ		177.10554204	19	
+2608	26	main	isomers	fragment_0.01Da	lower scores or lost matches	UIKROCXWUNQSPJ		177.102	19	
+2609	26	main	isomers	chimera_75_25	class may drop	UIKROCXWUNQSPJ	CIWBSHSKHKDKBQ	177.102	40	
+2610	26	main	isomers	chimera_50_50	not consistent	UIKROCXWUNQSPJ	CIWBSHSKHKDKBQ	177.102	40	
+2611	26	main	isomers	decoy	no match, or not consistent		MXXWOMGUGJBKIW	177.102	28	
+2700	27	main	isomers	unchanged	baseline	VHBFFQKBGNRLFZ		223.075	53	
+2701	27	main	isomers	noise_50	class holds if the annotation stays right	VHBFFQKBGNRLFZ		223.075	79	
+2702	27	main	isomers	noise_200	class holds if the annotation stays right	VHBFFQKBGNRLFZ		223.075	159	
+2703	27	main	isomers	jitter_30	class holds if the annotation stays right	VHBFFQKBGNRLFZ		223.075	53	
+2704	27	main	isomers	dropout_25	lower class if the evidence weakens	VHBFFQKBGNRLFZ		223.075	40	
+2705	27	main	isomers	dropout_50	lower class if the evidence weakens	VHBFFQKBGNRLFZ		223.075	26	
+2706	27	main	isomers	precursor_7ppm	mass penalty applies	VHBFFQKBGNRLFZ		223.07656152500002	53	
+2707	27	main	isomers	precursor_20ppm	mass penalty applies	VHBFFQKBGNRLFZ		223.07946149999998	53	
+2708	27	main	isomers	fragment_0.01Da	lower scores or lost matches	VHBFFQKBGNRLFZ		223.075	53	
+2709	27	main	isomers	chimera_75_25	class may drop	VHBFFQKBGNRLFZ	BZKPWHYZMXOIDC	223.075	74	
+2710	27	main	isomers	chimera_50_50	not consistent	VHBFFQKBGNRLFZ	BZKPWHYZMXOIDC	223.075	74	
+2711	27	main	isomers	decoy	no match, or not consistent		ODHCTXKNWHHXJC	223.075	16	
+2800	28	main	isomers	unchanged	baseline	RZVAJINKPMORJF		152.07	33	
+2801	28	main	isomers	noise_50	class holds if the annotation stays right	RZVAJINKPMORJF		152.07	49	
+2802	28	main	isomers	noise_200	class holds if the annotation stays right	RZVAJINKPMORJF		152.07	99	
+2803	28	main	isomers	jitter_30	class holds if the annotation stays right	RZVAJINKPMORJF		152.07	33	
+2804	28	main	isomers	dropout_25	lower class if the evidence weakens	RZVAJINKPMORJF		152.07	25	
+2805	28	main	isomers	dropout_50	lower class if the evidence weakens	RZVAJINKPMORJF		152.07	16	
+2806	28	main	isomers	precursor_7ppm	mass penalty applies	RZVAJINKPMORJF		152.07106449	33	
+2807	28	main	isomers	precursor_20ppm	mass penalty applies	RZVAJINKPMORJF		152.07304139999997	33	
+2808	28	main	isomers	fragment_0.01Da	lower scores or lost matches	RZVAJINKPMORJF		152.07	33	
+2809	28	main	isomers	chimera_75_25	class may drop	RZVAJINKPMORJF	DKNWSYNQZKUICI	152.07	54	
+2810	28	main	isomers	chimera_50_50	not consistent	RZVAJINKPMORJF	DKNWSYNQZKUICI	152.07	53	
+2811	28	main	isomers	decoy	no match, or not consistent		ZMHLUFWWWPBTIU	152.07	24	
+2900	29	main	isomers	unchanged	baseline	SFBODOKJTYAUCM		281.117	37	
+2901	29	main	isomers	noise_50	class holds if the annotation stays right	SFBODOKJTYAUCM		281.117	55	
+2902	29	main	isomers	noise_200	class holds if the annotation stays right	SFBODOKJTYAUCM		281.117	111	
+2903	29	main	isomers	jitter_30	class holds if the annotation stays right	SFBODOKJTYAUCM		281.117	37	
+2904	29	main	isomers	dropout_25	lower class if the evidence weakens	SFBODOKJTYAUCM		281.117	28	
+2905	29	main	isomers	dropout_50	lower class if the evidence weakens	SFBODOKJTYAUCM		281.117	18	
+2906	29	main	isomers	precursor_7ppm	mass penalty applies	SFBODOKJTYAUCM		281.11896781900003	37	
+2907	29	main	isomers	precursor_20ppm	mass penalty applies	SFBODOKJTYAUCM		281.12262234	37	
+2908	29	main	isomers	fragment_0.01Da	lower scores or lost matches	SFBODOKJTYAUCM		281.117	37	
+2909	29	main	isomers	chimera_75_25	class may drop	SFBODOKJTYAUCM	BCGWQEUPMDMJNV	281.117	46	
+2910	29	main	isomers	chimera_50_50	not consistent	SFBODOKJTYAUCM	BCGWQEUPMDMJNV	281.117	46	
+2911	29	main	isomers	decoy	no match, or not consistent		AUNGANRZJHBGPY	281.117	28	
+3000	30	main	isomers	unchanged	baseline	MIJYXULNPSFWEK		457.368	149	
+3001	30	main	isomers	noise_50	class holds if the annotation stays right	MIJYXULNPSFWEK		457.368	223	
+3002	30	main	isomers	noise_200	class holds if the annotation stays right	MIJYXULNPSFWEK		457.368	447	
+3003	30	main	isomers	jitter_30	class holds if the annotation stays right	MIJYXULNPSFWEK		457.368	149	
+3004	30	main	isomers	dropout_25	lower class if the evidence weakens	MIJYXULNPSFWEK		457.368	112	
+3005	30	main	isomers	dropout_50	lower class if the evidence weakens	MIJYXULNPSFWEK		457.368	74	
+3006	30	main	isomers	precursor_7ppm	mass penalty applies	MIJYXULNPSFWEK		457.37120157600003	149	
+3007	30	main	isomers	precursor_20ppm	mass penalty applies	MIJYXULNPSFWEK		457.37714736	149	
+3008	30	main	isomers	fragment_0.01Da	lower scores or lost matches	MIJYXULNPSFWEK		457.368	149	
+3009	30	main	isomers	chimera_75_25	class may drop	MIJYXULNPSFWEK	FVTCRASFADXXNN	457.368	212	
+3010	30	main	isomers	chimera_50_50	not consistent	MIJYXULNPSFWEK	FVTCRASFADXXNN	457.368	212	
+3011	30	main	isomers	decoy	no match, or not consistent		HWHLPVGTWGOCJO	457.368	25	
+3100	31	main	isomers	unchanged	baseline	PYGXAGIECVVIOZ		315.253	27	
+3101	31	main	isomers	noise_50	class holds if the annotation stays right	PYGXAGIECVVIOZ		315.253	41	
+3102	31	main	isomers	noise_200	class holds if the annotation stays right	PYGXAGIECVVIOZ		315.253	81	
+3103	31	main	isomers	jitter_30	class holds if the annotation stays right	PYGXAGIECVVIOZ		315.253	27	
+3104	31	main	isomers	dropout_25	lower class if the evidence weakens	PYGXAGIECVVIOZ		315.253	20	
+3105	31	main	isomers	dropout_50	lower class if the evidence weakens	PYGXAGIECVVIOZ		315.253	14	
+3106	31	main	isomers	precursor_7ppm	mass penalty applies	PYGXAGIECVVIOZ		315.255206771	27	
+3107	31	main	isomers	precursor_20ppm	mass penalty applies	PYGXAGIECVVIOZ		315.25930506	27	
+3108	31	main	isomers	fragment_0.01Da	lower scores or lost matches	PYGXAGIECVVIOZ		315.253	27	
+3109	31	main	isomers	chimera_75_25	class may drop	PYGXAGIECVVIOZ	RJKFOVLPORLFTN	315.253	79	
+3110	31	main	isomers	chimera_50_50	not consistent	PYGXAGIECVVIOZ	RJKFOVLPORLFTN	315.253	79	
+3111	31	main	isomers	decoy	no match, or not consistent		WHUUTDBJXJRKMK	315.253	34	
+3200	32	main	isomers	unchanged	baseline	SEBFKMXJBCUCAI		483.129	56	
+3201	32	main	isomers	noise_50	class holds if the annotation stays right	SEBFKMXJBCUCAI		483.129	84	
+3202	32	main	isomers	noise_200	class holds if the annotation stays right	SEBFKMXJBCUCAI		483.129	168	
+3203	32	main	isomers	jitter_30	class holds if the annotation stays right	SEBFKMXJBCUCAI		483.129	56	
+3204	32	main	isomers	dropout_25	lower class if the evidence weakens	SEBFKMXJBCUCAI		483.129	42	
+3205	32	main	isomers	dropout_50	lower class if the evidence weakens	SEBFKMXJBCUCAI		483.129	28	
+3206	32	main	isomers	precursor_7ppm	mass penalty applies	SEBFKMXJBCUCAI		483.13238190300007	56	
+3207	32	main	isomers	precursor_20ppm	mass penalty applies	SEBFKMXJBCUCAI		483.13866257999996	56	
+3208	32	main	isomers	fragment_0.01Da	lower scores or lost matches	SEBFKMXJBCUCAI		483.129	56	
+3209	32	main	isomers	chimera_75_25	class may drop	SEBFKMXJBCUCAI		483.129	56	no co-isolatable partner
+3210	32	main	isomers	chimera_50_50	not consistent	SEBFKMXJBCUCAI		483.129	56	no co-isolatable partner
+3211	32	main	isomers	decoy	no match, or not consistent		CAHKINHBCWCHCF	483.129	18	
+3300	33	main	isomers	unchanged	baseline	WTOYNNBCKUYIKC		219.174	43	
+3301	33	main	isomers	noise_50	class holds if the annotation stays right	WTOYNNBCKUYIKC		219.174	65	
+3302	33	main	isomers	noise_200	class holds if the annotation stays right	WTOYNNBCKUYIKC		219.174	129	
+3303	33	main	isomers	jitter_30	class holds if the annotation stays right	WTOYNNBCKUYIKC		219.174	43	
+3304	33	main	isomers	dropout_25	lower class if the evidence weakens	WTOYNNBCKUYIKC		219.174	32	
+3305	33	main	isomers	dropout_50	lower class if the evidence weakens	WTOYNNBCKUYIKC		219.174	22	
+3306	33	main	isomers	precursor_7ppm	mass penalty applies	WTOYNNBCKUYIKC		219.17553421800002	43	
+3307	33	main	isomers	precursor_20ppm	mass penalty applies	WTOYNNBCKUYIKC		219.17838347999998	43	
+3308	33	main	isomers	fragment_0.01Da	lower scores or lost matches	WTOYNNBCKUYIKC		219.174	43	
+3309	33	main	isomers	chimera_75_25	class may drop	WTOYNNBCKUYIKC	MVAWJSIDNICKHF	219.174	80	
+3310	33	main	isomers	chimera_50_50	not consistent	WTOYNNBCKUYIKC	MVAWJSIDNICKHF	219.174	80	
+3311	33	main	isomers	decoy	no match, or not consistent		AGPKZVBTJJNPAG	219.174	12	
+3400	34	main	isomers	unchanged	baseline	HKQYGTCOTHHOMP		269.081	218	
+3401	34	main	isomers	noise_50	class holds if the annotation stays right	HKQYGTCOTHHOMP		269.081	327	
+3402	34	main	isomers	noise_200	class holds if the annotation stays right	HKQYGTCOTHHOMP		269.081	654	
+3403	34	main	isomers	jitter_30	class holds if the annotation stays right	HKQYGTCOTHHOMP		269.081	218	
+3404	34	main	isomers	dropout_25	lower class if the evidence weakens	HKQYGTCOTHHOMP		269.081	164	
+3405	34	main	isomers	dropout_50	lower class if the evidence weakens	HKQYGTCOTHHOMP		269.081	109	
+3406	34	main	isomers	precursor_7ppm	mass penalty applies	HKQYGTCOTHHOMP		269.08288356700007	218	
+3407	34	main	isomers	precursor_20ppm	mass penalty applies	HKQYGTCOTHHOMP		269.08638162	218	
+3408	34	main	isomers	fragment_0.01Da	lower scores or lost matches	HKQYGTCOTHHOMP		269.081	218	
+3409	34	main	isomers	chimera_75_25	class may drop	HKQYGTCOTHHOMP	UGQMRVRMYYASKQ	269.081	243	
+3410	34	main	isomers	chimera_50_50	not consistent	HKQYGTCOTHHOMP	UGQMRVRMYYASKQ	269.081	243	
+3411	34	main	isomers	decoy	no match, or not consistent		FSASIHFSFGAIJM	269.081	30	
+3500	35	main	isomers	unchanged	baseline	RPWFJAMTCNSJKK		339.217	25	
+3501	35	main	isomers	noise_50	class holds if the annotation stays right	RPWFJAMTCNSJKK		339.217	37	
+3502	35	main	isomers	noise_200	class holds if the annotation stays right	RPWFJAMTCNSJKK		339.217	75	
+3503	35	main	isomers	jitter_30	class holds if the annotation stays right	RPWFJAMTCNSJKK		339.217	25	
+3504	35	main	isomers	dropout_25	lower class if the evidence weakens	RPWFJAMTCNSJKK		339.217	19	
+3505	35	main	isomers	dropout_50	lower class if the evidence weakens	RPWFJAMTCNSJKK		339.217	12	
+3506	35	main	isomers	precursor_7ppm	mass penalty applies	RPWFJAMTCNSJKK		339.21937451900004	25	
+3507	35	main	isomers	precursor_20ppm	mass penalty applies	RPWFJAMTCNSJKK		339.22378433999995	25	
+3508	35	main	isomers	fragment_0.01Da	lower scores or lost matches	RPWFJAMTCNSJKK		339.217	25	
+3509	35	main	isomers	chimera_75_25	class may drop	RPWFJAMTCNSJKK		339.217	25	no co-isolatable partner
+3510	35	main	isomers	chimera_50_50	not consistent	RPWFJAMTCNSJKK		339.217	25	no co-isolatable partner
+3511	35	main	isomers	decoy	no match, or not consistent		FONIWJIDLJEJTL	339.217	17	
+3600	36	main	general	unchanged	baseline	ZRVUJXDFFKFLMG		352.042	21	
+3601	36	main	general	noise_50	class holds if the annotation stays right	ZRVUJXDFFKFLMG		352.042	31	
+3602	36	main	general	noise_200	class holds if the annotation stays right	ZRVUJXDFFKFLMG		352.042	63	
+3603	36	main	general	jitter_30	class holds if the annotation stays right	ZRVUJXDFFKFLMG		352.042	21	
+3604	36	main	general	dropout_25	lower class if the evidence weakens	ZRVUJXDFFKFLMG		352.042	16	
+3605	36	main	general	dropout_50	lower class if the evidence weakens	ZRVUJXDFFKFLMG		352.042	10	
+3606	36	main	general	precursor_7ppm	mass penalty applies	ZRVUJXDFFKFLMG		352.044464294	21	
+3607	36	main	general	precursor_20ppm	mass penalty applies	ZRVUJXDFFKFLMG		352.0490408399999	21	
+3608	36	main	general	fragment_0.01Da	lower scores or lost matches	ZRVUJXDFFKFLMG		352.042	21	
+3609	36	main	general	chimera_75_25	class may drop	ZRVUJXDFFKFLMG		352.042	21	no co-isolatable partner
+3610	36	main	general	chimera_50_50	not consistent	ZRVUJXDFFKFLMG		352.042	21	no co-isolatable partner
+3611	36	main	general	decoy	no match, or not consistent		WOXKDUGGOYFFRN	352.042	142	
+3700	37	main	general	unchanged	baseline	SNEIUMQYRCDYCH		217.13	47	
+3701	37	main	general	noise_50	class holds if the annotation stays right	SNEIUMQYRCDYCH		217.13	71	
+3702	37	main	general	noise_200	class holds if the annotation stays right	SNEIUMQYRCDYCH		217.13	141	
+3703	37	main	general	jitter_30	class holds if the annotation stays right	SNEIUMQYRCDYCH		217.13	47	
+3704	37	main	general	dropout_25	lower class if the evidence weakens	SNEIUMQYRCDYCH		217.13	35	
+3705	37	main	general	dropout_50	lower class if the evidence weakens	SNEIUMQYRCDYCH		217.13	24	
+3706	37	main	general	precursor_7ppm	mass penalty applies	SNEIUMQYRCDYCH		217.13151991	47	
+3707	37	main	general	precursor_20ppm	mass penalty applies	SNEIUMQYRCDYCH		217.13434259999997	47	
+3708	37	main	general	fragment_0.01Da	lower scores or lost matches	SNEIUMQYRCDYCH		217.13	47	
+3709	37	main	general	chimera_75_25	class may drop	SNEIUMQYRCDYCH		217.13	47	no co-isolatable partner
+3710	37	main	general	chimera_50_50	not consistent	SNEIUMQYRCDYCH		217.13	47	no co-isolatable partner
+3711	37	main	general	decoy	no match, or not consistent		ODKSFYDXXFIFQN	217.13	23	
+3800	38	main	general	unchanged	baseline	ISAKRJDGNUQOIC		113.034	23	
+3801	38	main	general	noise_50	class holds if the annotation stays right	ISAKRJDGNUQOIC		113.034	35	
+3802	38	main	general	noise_200	class holds if the annotation stays right	ISAKRJDGNUQOIC		113.034	69	
+3803	38	main	general	jitter_30	class holds if the annotation stays right	ISAKRJDGNUQOIC		113.034	23	
+3804	38	main	general	dropout_25	lower class if the evidence weakens	ISAKRJDGNUQOIC		113.034	17	
+3805	38	main	general	dropout_50	lower class if the evidence weakens	ISAKRJDGNUQOIC		113.034	12	
+3806	38	main	general	precursor_7ppm	mass penalty applies	ISAKRJDGNUQOIC		113.03479123800001	23	
+3807	38	main	general	precursor_20ppm	mass penalty applies	ISAKRJDGNUQOIC		113.03626068	23	
+3808	38	main	general	fragment_0.01Da	lower scores or lost matches	ISAKRJDGNUQOIC		113.034	23	
+3809	38	main	general	chimera_75_25	class may drop	ISAKRJDGNUQOIC	ASOSVCXGWPDUGN	113.034	32	
+3810	38	main	general	chimera_50_50	not consistent	ISAKRJDGNUQOIC	ASOSVCXGWPDUGN	113.034	32	
+3811	38	main	general	decoy	no match, or not consistent		NRPKURNSADTHLJ	113.034	42	
+3900	39	main	general	unchanged	baseline	AUNGANRZJHBGPY		377.146	30	
+3901	39	main	general	noise_50	class holds if the annotation stays right	AUNGANRZJHBGPY		377.146	45	
+3902	39	main	general	noise_200	class holds if the annotation stays right	AUNGANRZJHBGPY		377.146	90	
+3903	39	main	general	jitter_30	class holds if the annotation stays right	AUNGANRZJHBGPY		377.146	30	
+3904	39	main	general	dropout_25	lower class if the evidence weakens	AUNGANRZJHBGPY		377.146	22	
+3905	39	main	general	dropout_50	lower class if the evidence weakens	AUNGANRZJHBGPY		377.146	15	
+3906	39	main	general	precursor_7ppm	mass penalty applies	AUNGANRZJHBGPY		377.14864002200005	30	
+3907	39	main	general	precursor_20ppm	mass penalty applies	AUNGANRZJHBGPY		377.15354292	30	
+3908	39	main	general	fragment_0.01Da	lower scores or lost matches	AUNGANRZJHBGPY		377.146	30	
+3909	39	main	general	chimera_75_25	class may drop	AUNGANRZJHBGPY		377.146	30	no co-isolatable partner
+3910	39	main	general	chimera_50_50	not consistent	AUNGANRZJHBGPY		377.146	30	no co-isolatable partner
+3911	39	main	general	decoy	no match, or not consistent		UBORTCNDUKBEOP	377.146	8	
+4000	40	main	general	unchanged	baseline	QEVHRUUCFGRFIF		609.281	61	
+4001	40	main	general	noise_50	class holds if the annotation stays right	QEVHRUUCFGRFIF		609.281	91	
+4002	40	main	general	noise_200	class holds if the annotation stays right	QEVHRUUCFGRFIF		609.281	183	
+4003	40	main	general	jitter_30	class holds if the annotation stays right	QEVHRUUCFGRFIF		609.281	61	
+4004	40	main	general	dropout_25	lower class if the evidence weakens	QEVHRUUCFGRFIF		609.281	46	
+4005	40	main	general	dropout_50	lower class if the evidence weakens	QEVHRUUCFGRFIF		609.281	30	
+4006	40	main	general	precursor_7ppm	mass penalty applies	QEVHRUUCFGRFIF		609.285264967	61	
+4007	40	main	general	precursor_20ppm	mass penalty applies	QEVHRUUCFGRFIF		609.2931856199999	61	
+4008	40	main	general	fragment_0.01Da	lower scores or lost matches	QEVHRUUCFGRFIF		609.281	61	
+4009	40	main	general	chimera_75_25	class may drop	QEVHRUUCFGRFIF		609.281	61	no co-isolatable partner
+4010	40	main	general	chimera_50_50	not consistent	QEVHRUUCFGRFIF		609.281	61	no co-isolatable partner
+4011	40	main	general	decoy	no match, or not consistent		DCOPUUMXTXDBNB	609.281	23	
+4100	41	main	general	unchanged	baseline	OQOCQBJWOCRPQY		203.091	49	
+4101	41	main	general	noise_50	class holds if the annotation stays right	OQOCQBJWOCRPQY		203.091	73	
+4102	41	main	general	noise_200	class holds if the annotation stays right	OQOCQBJWOCRPQY		203.091	147	
+4103	41	main	general	jitter_30	class holds if the annotation stays right	OQOCQBJWOCRPQY		203.091	49	
+4104	41	main	general	dropout_25	lower class if the evidence weakens	OQOCQBJWOCRPQY		203.091	37	
+4105	41	main	general	dropout_50	lower class if the evidence weakens	OQOCQBJWOCRPQY		203.091	24	
+4106	41	main	general	precursor_7ppm	mass penalty applies	OQOCQBJWOCRPQY		203.09242163700003	49	
+4107	41	main	general	precursor_20ppm	mass penalty applies	OQOCQBJWOCRPQY		203.09506181999998	49	
+4108	41	main	general	fragment_0.01Da	lower scores or lost matches	OQOCQBJWOCRPQY		203.091	49	
+4109	41	main	general	chimera_75_25	class may drop	OQOCQBJWOCRPQY	PFNFFQXMRSDOHW	203.091	48	
+4110	41	main	general	chimera_50_50	not consistent	OQOCQBJWOCRPQY	PFNFFQXMRSDOHW	203.091	48	
+4111	41	main	general	decoy	no match, or not consistent		MWOOGOJBHIARFG	203.091	15	
+4200	42	main	general	unchanged	baseline	KMPWYEUPVWOPIM		295.181	47	
+4201	42	main	general	noise_50	class holds if the annotation stays right	KMPWYEUPVWOPIM		295.181	71	
+4202	42	main	general	noise_200	class holds if the annotation stays right	KMPWYEUPVWOPIM		295.181	141	
+4203	42	main	general	jitter_30	class holds if the annotation stays right	KMPWYEUPVWOPIM		295.181	47	
+4204	42	main	general	dropout_25	lower class if the evidence weakens	KMPWYEUPVWOPIM		295.181	35	
+4205	42	main	general	dropout_50	lower class if the evidence weakens	KMPWYEUPVWOPIM		295.181	24	
+4206	42	main	general	precursor_7ppm	mass penalty applies	KMPWYEUPVWOPIM		295.183066267	47	
+4207	42	main	general	precursor_20ppm	mass penalty applies	KMPWYEUPVWOPIM		295.18690361999995	47	
+4208	42	main	general	fragment_0.01Da	lower scores or lost matches	KMPWYEUPVWOPIM		295.181	47	
+4209	42	main	general	chimera_75_25	class may drop	KMPWYEUPVWOPIM	IAOZJIPTCAWIRG	295.181	63	
+4210	42	main	general	chimera_50_50	not consistent	KMPWYEUPVWOPIM	IAOZJIPTCAWIRG	295.181	63	
+4211	42	main	general	decoy	no match, or not consistent		ISAKRJDGNUQOIC	295.181	22	
+4300	43	main	general	unchanged	baseline	KMAKOBLIOCQGJP		162.055	31	
+4301	43	main	general	noise_50	class holds if the annotation stays right	KMAKOBLIOCQGJP		162.055	47	
+4302	43	main	general	noise_200	class holds if the annotation stays right	KMAKOBLIOCQGJP		162.055	93	
+4303	43	main	general	jitter_30	class holds if the annotation stays right	KMAKOBLIOCQGJP		162.055	31	
+4304	43	main	general	dropout_25	lower class if the evidence weakens	KMAKOBLIOCQGJP		162.055	23	
+4305	43	main	general	dropout_50	lower class if the evidence weakens	KMAKOBLIOCQGJP		162.055	16	
+4306	43	main	general	precursor_7ppm	mass penalty applies	KMAKOBLIOCQGJP		162.05613438500004	31	
+4307	43	main	general	precursor_20ppm	mass penalty applies	KMAKOBLIOCQGJP		162.0582411	31	
+4308	43	main	general	fragment_0.01Da	lower scores or lost matches	KMAKOBLIOCQGJP		162.055	31	
+4309	43	main	general	chimera_75_25	class may drop	KMAKOBLIOCQGJP	PHIQHXFUZVPYII	162.055	35	
+4310	43	main	general	chimera_50_50	not consistent	KMAKOBLIOCQGJP	PHIQHXFUZVPYII	162.055	35	
+4311	43	main	general	decoy	no match, or not consistent		PREBVFJICNPEKM	162.055	40	
+4400	44	main	general	unchanged	baseline	UREBDLICKHMUKA		393.208	47	
+4401	44	main	general	noise_50	class holds if the annotation stays right	UREBDLICKHMUKA		393.208	71	
+4402	44	main	general	noise_200	class holds if the annotation stays right	UREBDLICKHMUKA		393.208	141	
+4403	44	main	general	jitter_30	class holds if the annotation stays right	UREBDLICKHMUKA		393.208	47	
+4404	44	main	general	dropout_25	lower class if the evidence weakens	UREBDLICKHMUKA		393.208	35	
+4405	44	main	general	dropout_50	lower class if the evidence weakens	UREBDLICKHMUKA		393.208	24	
+4406	44	main	general	precursor_7ppm	mass penalty applies	UREBDLICKHMUKA		393.2107524560001	47	
+4407	44	main	general	precursor_20ppm	mass penalty applies	UREBDLICKHMUKA		393.21586415999997	47	
+4408	44	main	general	fragment_0.01Da	lower scores or lost matches	UREBDLICKHMUKA		393.208	47	
+4409	44	main	general	chimera_75_25	class may drop	UREBDLICKHMUKA		393.208	47	no co-isolatable partner
+4410	44	main	general	chimera_50_50	not consistent	UREBDLICKHMUKA		393.208	47	no co-isolatable partner
+4411	44	main	general	decoy	no match, or not consistent		OUYCCCASQSFEME	393.208	14	
+4500	45	main	general	unchanged	baseline	NUCLJNSWZCHRKL		177.062	9	
+4501	45	main	general	noise_50	class holds if the annotation stays right	NUCLJNSWZCHRKL		177.062	13	
+4502	45	main	general	noise_200	class holds if the annotation stays right	NUCLJNSWZCHRKL		177.062	27	
+4503	45	main	general	jitter_30	class holds if the annotation stays right	NUCLJNSWZCHRKL		177.062	9	
+4504	45	main	general	dropout_25	lower class if the evidence weakens	NUCLJNSWZCHRKL		177.062	7	
+4505	45	main	general	dropout_50	lower class if the evidence weakens	NUCLJNSWZCHRKL		177.062	4	
+4506	45	main	general	precursor_7ppm	mass penalty applies	NUCLJNSWZCHRKL		177.06323943400002	9	
+4507	45	main	general	precursor_20ppm	mass penalty applies	NUCLJNSWZCHRKL		177.06554124	9	
+4508	45	main	general	fragment_0.01Da	lower scores or lost matches	NUCLJNSWZCHRKL		177.062	9	
+4509	45	main	general	chimera_75_25	class may drop	NUCLJNSWZCHRKL	QZAYGJVTTNCVMB	177.062	93	
+4510	45	main	general	chimera_50_50	not consistent	NUCLJNSWZCHRKL	QZAYGJVTTNCVMB	177.062	93	
+4511	45	main	general	decoy	no match, or not consistent		YTFVRYKNXDADBI	177.062	69	
+4600	46	main	general	unchanged	baseline	BHTRKEVKTKCXOH		500.305	117	
+4601	46	main	general	noise_50	class holds if the annotation stays right	BHTRKEVKTKCXOH		500.305	175	
+4602	46	main	general	noise_200	class holds if the annotation stays right	BHTRKEVKTKCXOH		500.305	351	
+4603	46	main	general	jitter_30	class holds if the annotation stays right	BHTRKEVKTKCXOH		500.305	117	
+4604	46	main	general	dropout_25	lower class if the evidence weakens	BHTRKEVKTKCXOH		500.305	88	
+4605	46	main	general	dropout_50	lower class if the evidence weakens	BHTRKEVKTKCXOH		500.305	58	
+4606	46	main	general	precursor_7ppm	mass penalty applies	BHTRKEVKTKCXOH		500.308502135	117	
+4607	46	main	general	precursor_20ppm	mass penalty applies	BHTRKEVKTKCXOH		500.31500609999995	117	
+4608	46	main	general	fragment_0.01Da	lower scores or lost matches	BHTRKEVKTKCXOH		500.305	117	
+4609	46	main	general	chimera_75_25	class may drop	BHTRKEVKTKCXOH	AWDRATDZQPNJFN	500.305	131	
+4610	46	main	general	chimera_50_50	not consistent	BHTRKEVKTKCXOH	AWDRATDZQPNJFN	500.305	131	
+4611	46	main	general	decoy	no match, or not consistent		GMSNIKWWOQHZGF	500.305	38	
+4700	47	main	general	unchanged	baseline	AHOUBRCZNHFOSL		330.15	40	
+4701	47	main	general	noise_50	class holds if the annotation stays right	AHOUBRCZNHFOSL		330.15	60	
+4702	47	main	general	noise_200	class holds if the annotation stays right	AHOUBRCZNHFOSL		330.15	120	
+4703	47	main	general	jitter_30	class holds if the annotation stays right	AHOUBRCZNHFOSL		330.15	40	
+4704	47	main	general	dropout_25	lower class if the evidence weakens	AHOUBRCZNHFOSL		330.15	30	
+4705	47	main	general	dropout_50	lower class if the evidence weakens	AHOUBRCZNHFOSL		330.15	20	
+4706	47	main	general	precursor_7ppm	mass penalty applies	AHOUBRCZNHFOSL		330.15231105	40	
+4707	47	main	general	precursor_20ppm	mass penalty applies	AHOUBRCZNHFOSL		330.15660299999996	40	
+4708	47	main	general	fragment_0.01Da	lower scores or lost matches	AHOUBRCZNHFOSL		330.15	40	
+4709	47	main	general	chimera_75_25	class may drop	AHOUBRCZNHFOSL	IVOMOUWHDPKRLL	330.15	76	
+4710	47	main	general	chimera_50_50	not consistent	AHOUBRCZNHFOSL	IVOMOUWHDPKRLL	330.15	76	
+4711	47	main	general	decoy	no match, or not consistent		YEIQSAXUPKPPBN	330.15	26	
+4800	48	main	general	unchanged	baseline	XQDNFAMOIPNVES		155.07	35	
+4801	48	main	general	noise_50	class holds if the annotation stays right	XQDNFAMOIPNVES		155.07	53	
+4802	48	main	general	noise_200	class holds if the annotation stays right	XQDNFAMOIPNVES		155.07	105	
+4803	48	main	general	jitter_30	class holds if the annotation stays right	XQDNFAMOIPNVES		155.07	35	
+4804	48	main	general	dropout_25	lower class if the evidence weakens	XQDNFAMOIPNVES		155.07	26	
+4805	48	main	general	dropout_50	lower class if the evidence weakens	XQDNFAMOIPNVES		155.07	18	
+4806	48	main	general	precursor_7ppm	mass penalty applies	XQDNFAMOIPNVES		155.07108549	35	
+4807	48	main	general	precursor_20ppm	mass penalty applies	XQDNFAMOIPNVES		155.07310139999998	35	
+4808	48	main	general	fragment_0.01Da	lower scores or lost matches	XQDNFAMOIPNVES		155.07	35	
+4809	48	main	general	chimera_75_25	class may drop	XQDNFAMOIPNVES		155.07	35	no co-isolatable partner
+4810	48	main	general	chimera_50_50	not consistent	XQDNFAMOIPNVES		155.07	35	no co-isolatable partner
+4811	48	main	general	decoy	no match, or not consistent		ONIBWKKTOPOVIA	155.07	10	
+4900	49	main	general	unchanged	baseline	PLIKAWJENQZMHA		110.06	51	
+4901	49	main	general	noise_50	class holds if the annotation stays right	PLIKAWJENQZMHA		110.06	77	
+4902	49	main	general	noise_200	class holds if the annotation stays right	PLIKAWJENQZMHA		110.06	153	
+4903	49	main	general	jitter_30	class holds if the annotation stays right	PLIKAWJENQZMHA		110.06	51	
+4904	49	main	general	dropout_25	lower class if the evidence weakens	PLIKAWJENQZMHA		110.06	38	
+4905	49	main	general	dropout_50	lower class if the evidence weakens	PLIKAWJENQZMHA		110.06	26	
+4906	49	main	general	precursor_7ppm	mass penalty applies	PLIKAWJENQZMHA		110.06077042000001	51	
+4907	49	main	general	precursor_20ppm	mass penalty applies	PLIKAWJENQZMHA		110.06220119999999	51	
+4908	49	main	general	fragment_0.01Da	lower scores or lost matches	PLIKAWJENQZMHA		110.06	51	
+4909	49	main	general	chimera_75_25	class may drop	PLIKAWJENQZMHA	VVIUBCNYACGLLV	110.06	43	
+4910	49	main	general	chimera_50_50	not consistent	PLIKAWJENQZMHA	VVIUBCNYACGLLV	110.06	43	
+4911	49	main	general	decoy	no match, or not consistent		DKEXFJVMVGETOO	110.06	7	
+5000	50	main	general	unchanged	baseline	PCSKKIUURRTAEM		143.034	41	
+5001	50	main	general	noise_50	class holds if the annotation stays right	PCSKKIUURRTAEM		143.034	61	
+5002	50	main	general	noise_200	class holds if the annotation stays right	PCSKKIUURRTAEM		143.034	123	
+5003	50	main	general	jitter_30	class holds if the annotation stays right	PCSKKIUURRTAEM		143.034	41	
+5004	50	main	general	dropout_25	lower class if the evidence weakens	PCSKKIUURRTAEM		143.034	31	
+5005	50	main	general	dropout_50	lower class if the evidence weakens	PCSKKIUURRTAEM		143.034	20	
+5006	50	main	general	precursor_7ppm	mass penalty applies	PCSKKIUURRTAEM		143.035001238	41	
+5007	50	main	general	precursor_20ppm	mass penalty applies	PCSKKIUURRTAEM		143.03686068	41	
+5008	50	main	general	fragment_0.01Da	lower scores or lost matches	PCSKKIUURRTAEM		143.034	41	
+5009	50	main	general	chimera_75_25	class may drop	PCSKKIUURRTAEM	BEJNERDRQOWKJM	143.034	42	
+5010	50	main	general	chimera_50_50	not consistent	PCSKKIUURRTAEM	BEJNERDRQOWKJM	143.034	42	
+5011	50	main	general	decoy	no match, or not consistent		WTOYNNBCKUYIKC	143.034	35	
+5100	51	lipid	lipid	unchanged	baseline	QXDDDGCNWRUEFM		812.616	106	
+5101	51	lipid	lipid	noise_50	class holds if the annotation stays right	QXDDDGCNWRUEFM		812.616	159	
+5102	51	lipid	lipid	noise_200	class holds if the annotation stays right	QXDDDGCNWRUEFM		812.616	318	
+5103	51	lipid	lipid	jitter_30	class holds if the annotation stays right	QXDDDGCNWRUEFM		812.616	106	
+5104	51	lipid	lipid	dropout_25	lower class if the evidence weakens	QXDDDGCNWRUEFM		812.616	80	
+5105	51	lipid	lipid	dropout_50	lower class if the evidence weakens	QXDDDGCNWRUEFM		812.616	53	
+5106	51	lipid	lipid	precursor_7ppm	mass penalty applies	QXDDDGCNWRUEFM		812.6216883120001	106	
+5107	51	lipid	lipid	precursor_20ppm	mass penalty applies	QXDDDGCNWRUEFM		812.6322523199999	106	
+5108	51	lipid	lipid	fragment_0.01Da	lower scores or lost matches	QXDDDGCNWRUEFM		812.616	106	
+5109	51	lipid	lipid	chimera_75_25	class may drop	QXDDDGCNWRUEFM		812.616	106	no co-isolatable partner
+5110	51	lipid	lipid	chimera_50_50	not consistent	QXDDDGCNWRUEFM		812.616	106	no co-isolatable partner
+5111	51	lipid	lipid	decoy	no match, or not consistent		GMCZAOACLPIWHN	812.616	87	
+5200	52	lipid	lipid	unchanged	baseline	XGGMHQYOVYWRLV		704.523	250	
+5201	52	lipid	lipid	noise_50	class holds if the annotation stays right	XGGMHQYOVYWRLV		704.523	375	
+5202	52	lipid	lipid	noise_200	class holds if the annotation stays right	XGGMHQYOVYWRLV		704.523	750	
+5203	52	lipid	lipid	jitter_30	class holds if the annotation stays right	XGGMHQYOVYWRLV		704.523	250	
+5204	52	lipid	lipid	dropout_25	lower class if the evidence weakens	XGGMHQYOVYWRLV		704.523	188	
+5205	52	lipid	lipid	dropout_50	lower class if the evidence weakens	XGGMHQYOVYWRLV		704.523	125	
+5206	52	lipid	lipid	precursor_7ppm	mass penalty applies	XGGMHQYOVYWRLV		704.5279316610001	250	
+5207	52	lipid	lipid	precursor_20ppm	mass penalty applies	XGGMHQYOVYWRLV		704.53709046	250	
+5208	52	lipid	lipid	fragment_0.01Da	lower scores or lost matches	XGGMHQYOVYWRLV		704.523	250	
+5209	52	lipid	lipid	chimera_75_25	class may drop	XGGMHQYOVYWRLV		704.523	250	no co-isolatable partner
+5210	52	lipid	lipid	chimera_50_50	not consistent	XGGMHQYOVYWRLV		704.523	250	no co-isolatable partner
+5211	52	lipid	lipid	decoy	no match, or not consistent		JAEYQNFAPYDIJI	704.523	114	
+5300	53	lipid	lipid	unchanged	baseline	SXNXGNVZTLZDHE		774.602	72	
+5301	53	lipid	lipid	noise_50	class holds if the annotation stays right	SXNXGNVZTLZDHE		774.602	108	
+5302	53	lipid	lipid	noise_200	class holds if the annotation stays right	SXNXGNVZTLZDHE		774.602	216	
+5303	53	lipid	lipid	jitter_30	class holds if the annotation stays right	SXNXGNVZTLZDHE		774.602	72	
+5304	53	lipid	lipid	dropout_25	lower class if the evidence weakens	SXNXGNVZTLZDHE		774.602	54	
+5305	53	lipid	lipid	dropout_50	lower class if the evidence weakens	SXNXGNVZTLZDHE		774.602	36	
+5306	53	lipid	lipid	precursor_7ppm	mass penalty applies	SXNXGNVZTLZDHE		774.607422214	72	
+5307	53	lipid	lipid	precursor_20ppm	mass penalty applies	SXNXGNVZTLZDHE		774.6174920399999	72	
+5308	53	lipid	lipid	fragment_0.01Da	lower scores or lost matches	SXNXGNVZTLZDHE		774.602	72	
+5309	53	lipid	lipid	chimera_75_25	class may drop	SXNXGNVZTLZDHE	KKPRQPUSFKIYMO	774.602	1469	
+5310	53	lipid	lipid	chimera_50_50	not consistent	SXNXGNVZTLZDHE	KKPRQPUSFKIYMO	774.602	1469	
+5311	53	lipid	lipid	decoy	no match, or not consistent		XGGMHQYOVYWRLV	774.602	197	
+5400	54	lipid	lipid	unchanged	baseline	CZOSTDZGCCEZTJ		690.509	227	
+5401	54	lipid	lipid	noise_50	class holds if the annotation stays right	CZOSTDZGCCEZTJ		690.509	341	
+5402	54	lipid	lipid	noise_200	class holds if the annotation stays right	CZOSTDZGCCEZTJ		690.509	681	
+5403	54	lipid	lipid	jitter_30	class holds if the annotation stays right	CZOSTDZGCCEZTJ		690.509	227	
+5404	54	lipid	lipid	dropout_25	lower class if the evidence weakens	CZOSTDZGCCEZTJ		690.509	170	
+5405	54	lipid	lipid	dropout_50	lower class if the evidence weakens	CZOSTDZGCCEZTJ		690.509	114	
+5406	54	lipid	lipid	precursor_7ppm	mass penalty applies	CZOSTDZGCCEZTJ		690.513833563	227	
+5407	54	lipid	lipid	precursor_20ppm	mass penalty applies	CZOSTDZGCCEZTJ		690.52281018	227	
+5408	54	lipid	lipid	fragment_0.01Da	lower scores or lost matches	CZOSTDZGCCEZTJ		690.509	227	
+5409	54	lipid	lipid	chimera_75_25	class may drop	CZOSTDZGCCEZTJ		690.509	227	no co-isolatable partner
+5410	54	lipid	lipid	chimera_50_50	not consistent	CZOSTDZGCCEZTJ		690.509	227	no co-isolatable partner
+5411	54	lipid	lipid	decoy	no match, or not consistent		GSROTDACALJGFK	690.509	1807	
+5500	55	lipid	lipid	unchanged	baseline	GSROTDACALJGFK		772.622	2332	
+5501	55	lipid	lipid	noise_50	class holds if the annotation stays right	GSROTDACALJGFK		772.622	3498	
+5502	55	lipid	lipid	noise_200	class holds if the annotation stays right	GSROTDACALJGFK		772.622	6996	
+5503	55	lipid	lipid	jitter_30	class holds if the annotation stays right	GSROTDACALJGFK		772.622	2332	
+5504	55	lipid	lipid	dropout_25	lower class if the evidence weakens	GSROTDACALJGFK		772.622	1749	
+5505	55	lipid	lipid	dropout_50	lower class if the evidence weakens	GSROTDACALJGFK		772.622	1166	
+5506	55	lipid	lipid	precursor_7ppm	mass penalty applies	GSROTDACALJGFK		772.6274083540001	2332	
+5507	55	lipid	lipid	precursor_20ppm	mass penalty applies	GSROTDACALJGFK		772.6374524399998	2332	
+5508	55	lipid	lipid	fragment_0.01Da	lower scores or lost matches	GSROTDACALJGFK		772.622	2332	
+5509	55	lipid	lipid	chimera_75_25	class may drop	GSROTDACALJGFK	CWDLNVPVXRALIK	772.622	2407	
+5510	55	lipid	lipid	chimera_50_50	not consistent	GSROTDACALJGFK	CWDLNVPVXRALIK	772.622	2407	
+5511	55	lipid	lipid	decoy	no match, or not consistent		JAEYQNFAPYDIJI	772.622	129	
+5600	56	lipid	lipid	unchanged	baseline	KLTHQSWIRFFBRI		780.554	1054	
+5601	56	lipid	lipid	noise_50	class holds if the annotation stays right	KLTHQSWIRFFBRI		780.554	1581	
+5602	56	lipid	lipid	noise_200	class holds if the annotation stays right	KLTHQSWIRFFBRI		780.554	3162	
+5603	56	lipid	lipid	jitter_30	class holds if the annotation stays right	KLTHQSWIRFFBRI		780.554	1054	
+5604	56	lipid	lipid	dropout_25	lower class if the evidence weakens	KLTHQSWIRFFBRI		780.554	790	
+5605	56	lipid	lipid	dropout_50	lower class if the evidence weakens	KLTHQSWIRFFBRI		780.554	527	
+5606	56	lipid	lipid	precursor_7ppm	mass penalty applies	KLTHQSWIRFFBRI		780.5594638780001	1054	
+5607	56	lipid	lipid	precursor_20ppm	mass penalty applies	KLTHQSWIRFFBRI		780.56961108	1054	
+5608	56	lipid	lipid	fragment_0.01Da	lower scores or lost matches	KLTHQSWIRFFBRI		780.554	1054	
+5609	56	lipid	lipid	chimera_75_25	class may drop	KLTHQSWIRFFBRI		780.554	1054	no co-isolatable partner
+5610	56	lipid	lipid	chimera_50_50	not consistent	KLTHQSWIRFFBRI		780.554	1054	no co-isolatable partner
+5611	56	lipid	lipid	decoy	no match, or not consistent		NXASLICYTANYBI	780.554	29	
+5700	57	lipid	lipid	unchanged	baseline	ATHVAWFAEPLPPQ		788.617	104	
+5701	57	lipid	lipid	noise_50	class holds if the annotation stays right	ATHVAWFAEPLPPQ		788.617	156	
+5702	57	lipid	lipid	noise_200	class holds if the annotation stays right	ATHVAWFAEPLPPQ		788.617	312	
+5703	57	lipid	lipid	jitter_30	class holds if the annotation stays right	ATHVAWFAEPLPPQ		788.617	104	
+5704	57	lipid	lipid	dropout_25	lower class if the evidence weakens	ATHVAWFAEPLPPQ		788.617	78	
+5705	57	lipid	lipid	dropout_50	lower class if the evidence weakens	ATHVAWFAEPLPPQ		788.617	52	
+5706	57	lipid	lipid	precursor_7ppm	mass penalty applies	ATHVAWFAEPLPPQ		788.622520319	104	
+5707	57	lipid	lipid	precursor_20ppm	mass penalty applies	ATHVAWFAEPLPPQ		788.6327723399999	104	
+5708	57	lipid	lipid	fragment_0.01Da	lower scores or lost matches	ATHVAWFAEPLPPQ		788.617	104	
+5709	57	lipid	lipid	chimera_75_25	class may drop	ATHVAWFAEPLPPQ	AFRDXDOQWNVNPX	788.617	281	
+5710	57	lipid	lipid	chimera_50_50	not consistent	ATHVAWFAEPLPPQ	AFRDXDOQWNVNPX	788.617	281	
+5711	57	lipid	lipid	decoy	no match, or not consistent		QXDDDGCNWRUEFM	788.617	77	
+5800	58	lipid	lipid	unchanged	baseline	MWXAIAMSOXOQJK		808.586	167	
+5801	58	lipid	lipid	noise_50	class holds if the annotation stays right	MWXAIAMSOXOQJK		808.586	251	
+5802	58	lipid	lipid	noise_200	class holds if the annotation stays right	MWXAIAMSOXOQJK		808.586	501	
+5803	58	lipid	lipid	jitter_30	class holds if the annotation stays right	MWXAIAMSOXOQJK		808.586	167	
+5804	58	lipid	lipid	dropout_25	lower class if the evidence weakens	MWXAIAMSOXOQJK		808.586	125	
+5805	58	lipid	lipid	dropout_50	lower class if the evidence weakens	MWXAIAMSOXOQJK		808.586	84	
+5806	58	lipid	lipid	precursor_7ppm	mass penalty applies	MWXAIAMSOXOQJK		808.5916601020001	167	
+5807	58	lipid	lipid	precursor_20ppm	mass penalty applies	MWXAIAMSOXOQJK		808.6021717199999	167	
+5808	58	lipid	lipid	fragment_0.01Da	lower scores or lost matches	MWXAIAMSOXOQJK		808.586	167	
+5809	58	lipid	lipid	chimera_75_25	class may drop	MWXAIAMSOXOQJK		808.586	167	no co-isolatable partner
+5810	58	lipid	lipid	chimera_50_50	not consistent	MWXAIAMSOXOQJK		808.586	167	no co-isolatable partner
+5811	58	lipid	lipid	decoy	no match, or not consistent		ZRCWDIULNHKQRD	808.586	104	
+5900	59	lipid	lipid	unchanged	baseline	KKPRQPUSFKIYMO		774.637	1406	
+5901	59	lipid	lipid	noise_50	class holds if the annotation stays right	KKPRQPUSFKIYMO		774.637	2109	
+5902	59	lipid	lipid	noise_200	class holds if the annotation stays right	KKPRQPUSFKIYMO		774.637	4218	
+5903	59	lipid	lipid	jitter_30	class holds if the annotation stays right	KKPRQPUSFKIYMO		774.637	1406	
+5904	59	lipid	lipid	dropout_25	lower class if the evidence weakens	KKPRQPUSFKIYMO		774.637	1054	
+5905	59	lipid	lipid	dropout_50	lower class if the evidence weakens	KKPRQPUSFKIYMO		774.637	703	
+5906	59	lipid	lipid	precursor_7ppm	mass penalty applies	KKPRQPUSFKIYMO		774.642422459	1406	
+5907	59	lipid	lipid	precursor_20ppm	mass penalty applies	KKPRQPUSFKIYMO		774.6524927399998	1406	
+5908	59	lipid	lipid	fragment_0.01Da	lower scores or lost matches	KKPRQPUSFKIYMO		774.637	1406	
+5909	59	lipid	lipid	chimera_75_25	class may drop	KKPRQPUSFKIYMO	SXNXGNVZTLZDHE	774.637	1469	
+5910	59	lipid	lipid	chimera_50_50	not consistent	KKPRQPUSFKIYMO	SXNXGNVZTLZDHE	774.637	1469	
+5911	59	lipid	lipid	decoy	no match, or not consistent		LLHISNQVRRYJGL	774.637	52	
+6000	60	lipid	lipid	unchanged	baseline	PXPSGTINXJQLBR		748.621	1793	
+6001	60	lipid	lipid	noise_50	class holds if the annotation stays right	PXPSGTINXJQLBR		748.621	2689	
+6002	60	lipid	lipid	noise_200	class holds if the annotation stays right	PXPSGTINXJQLBR		748.621	5379	
+6003	60	lipid	lipid	jitter_30	class holds if the annotation stays right	PXPSGTINXJQLBR		748.621	1793	
+6004	60	lipid	lipid	dropout_25	lower class if the evidence weakens	PXPSGTINXJQLBR		748.621	1345	
+6005	60	lipid	lipid	dropout_50	lower class if the evidence weakens	PXPSGTINXJQLBR		748.621	896	
+6006	60	lipid	lipid	precursor_7ppm	mass penalty applies	PXPSGTINXJQLBR		748.626240347	1793	
+6007	60	lipid	lipid	precursor_20ppm	mass penalty applies	PXPSGTINXJQLBR		748.6359724199999	1793	
+6008	60	lipid	lipid	fragment_0.01Da	lower scores or lost matches	PXPSGTINXJQLBR		748.621	1793	
+6009	60	lipid	lipid	chimera_75_25	class may drop	PXPSGTINXJQLBR		748.621	1793	no co-isolatable partner
+6010	60	lipid	lipid	chimera_50_50	not consistent	PXPSGTINXJQLBR		748.621	1793	no co-isolatable partner
+6011	60	lipid	lipid	decoy	no match, or not consistent		GSROTDACALJGFK	748.621	1891	
+6100	61	lipid	lipid	unchanged	baseline	DRIVXEVMDWCWLI		740.523	1922	
+6101	61	lipid	lipid	noise_50	class holds if the annotation stays right	DRIVXEVMDWCWLI		740.523	2883	
+6102	61	lipid	lipid	noise_200	class holds if the annotation stays right	DRIVXEVMDWCWLI		740.523	5766	
+6103	61	lipid	lipid	jitter_30	class holds if the annotation stays right	DRIVXEVMDWCWLI		740.523	1922	
+6104	61	lipid	lipid	dropout_25	lower class if the evidence weakens	DRIVXEVMDWCWLI		740.523	1442	
+6105	61	lipid	lipid	dropout_50	lower class if the evidence weakens	DRIVXEVMDWCWLI		740.523	961	
+6106	61	lipid	lipid	precursor_7ppm	mass penalty applies	DRIVXEVMDWCWLI		740.5281836610001	1922	
+6107	61	lipid	lipid	precursor_20ppm	mass penalty applies	DRIVXEVMDWCWLI		740.53781046	1922	
+6108	61	lipid	lipid	fragment_0.01Da	lower scores or lost matches	DRIVXEVMDWCWLI		740.523	1922	
+6109	61	lipid	lipid	chimera_75_25	class may drop	DRIVXEVMDWCWLI		740.523	1922	no co-isolatable partner
+6110	61	lipid	lipid	chimera_50_50	not consistent	DRIVXEVMDWCWLI		740.523	1922	no co-isolatable partner
+6111	61	lipid	lipid	decoy	no match, or not consistent		QFVHCMLUKNHDSH	740.523	708	
+6200	62	lipid	lipid	unchanged	baseline	JQKOHRZNEOQNJE		746.57	2535	
+6201	62	lipid	lipid	noise_50	class holds if the annotation stays right	JQKOHRZNEOQNJE		746.57	3803	
+6202	62	lipid	lipid	noise_200	class holds if the annotation stays right	JQKOHRZNEOQNJE		746.57	7605	
+6203	62	lipid	lipid	jitter_30	class holds if the annotation stays right	JQKOHRZNEOQNJE		746.57	2535	
+6204	62	lipid	lipid	dropout_25	lower class if the evidence weakens	JQKOHRZNEOQNJE		746.57	1901	
+6205	62	lipid	lipid	dropout_50	lower class if the evidence weakens	JQKOHRZNEOQNJE		746.57	1268	
+6206	62	lipid	lipid	precursor_7ppm	mass penalty applies	JQKOHRZNEOQNJE		746.5752259900001	2535	
+6207	62	lipid	lipid	precursor_20ppm	mass penalty applies	JQKOHRZNEOQNJE		746.5849314	2535	
+6208	62	lipid	lipid	fragment_0.01Da	lower scores or lost matches	JQKOHRZNEOQNJE		746.57	2535	
+6209	62	lipid	lipid	chimera_75_25	class may drop	JQKOHRZNEOQNJE	ASFWPRURQHKRSL	746.57	2582	
+6210	62	lipid	lipid	chimera_50_50	not consistent	JQKOHRZNEOQNJE	ASFWPRURQHKRSL	746.57	2582	
+6211	62	lipid	lipid	decoy	no match, or not consistent		ATHVAWFAEPLPPQ	746.57	77	
+6300	63	lipid	lipid	unchanged	baseline	PSVRFUPOQYJOOZ		810.6	2413	
+6301	63	lipid	lipid	noise_50	class holds if the annotation stays right	PSVRFUPOQYJOOZ		810.6	3619	
+6302	63	lipid	lipid	noise_200	class holds if the annotation stays right	PSVRFUPOQYJOOZ		810.6	7239	
+6303	63	lipid	lipid	jitter_30	class holds if the annotation stays right	PSVRFUPOQYJOOZ		810.6	2413	
+6304	63	lipid	lipid	dropout_25	lower class if the evidence weakens	PSVRFUPOQYJOOZ		810.6	1810	
+6305	63	lipid	lipid	dropout_50	lower class if the evidence weakens	PSVRFUPOQYJOOZ		810.6	1206	
+6306	63	lipid	lipid	precursor_7ppm	mass penalty applies	PSVRFUPOQYJOOZ		810.6056742000001	2413	
+6307	63	lipid	lipid	precursor_20ppm	mass penalty applies	PSVRFUPOQYJOOZ		810.6162119999999	2413	
+6308	63	lipid	lipid	fragment_0.01Da	lower scores or lost matches	PSVRFUPOQYJOOZ		810.6	2413	
+6309	63	lipid	lipid	chimera_75_25	class may drop	PSVRFUPOQYJOOZ		810.6	2413	no co-isolatable partner
+6310	63	lipid	lipid	chimera_50_50	not consistent	PSVRFUPOQYJOOZ		810.6	2413	no co-isolatable partner
+6311	63	lipid	lipid	decoy	no match, or not consistent		KKPRQPUSFKIYMO	810.6	1277	
+6400	64	lipid	lipid	unchanged	baseline	CWDLNVPVXRALIK		772.585	89	
+6401	64	lipid	lipid	noise_50	class holds if the annotation stays right	CWDLNVPVXRALIK		772.585	133	
+6402	64	lipid	lipid	noise_200	class holds if the annotation stays right	CWDLNVPVXRALIK		772.585	267	
+6403	64	lipid	lipid	jitter_30	class holds if the annotation stays right	CWDLNVPVXRALIK		772.585	89	
+6404	64	lipid	lipid	dropout_25	lower class if the evidence weakens	CWDLNVPVXRALIK		772.585	67	
+6405	64	lipid	lipid	dropout_50	lower class if the evidence weakens	CWDLNVPVXRALIK		772.585	44	
+6406	64	lipid	lipid	precursor_7ppm	mass penalty applies	CWDLNVPVXRALIK		772.5904080950002	89	
+6407	64	lipid	lipid	precursor_20ppm	mass penalty applies	CWDLNVPVXRALIK		772.6004517	89	
+6408	64	lipid	lipid	fragment_0.01Da	lower scores or lost matches	CWDLNVPVXRALIK		772.585	89	
+6409	64	lipid	lipid	chimera_75_25	class may drop	CWDLNVPVXRALIK	GSROTDACALJGFK	772.585	2407	
+6410	64	lipid	lipid	chimera_50_50	not consistent	CWDLNVPVXRALIK	GSROTDACALJGFK	772.585	2407	
+6411	64	lipid	lipid	decoy	no match, or not consistent		ASFWPRURQHKRSL	772.585	59	
+6500	65	lipid	lipid	unchanged	baseline	SRMGFLRYVIOGEG		738.506	112	
+6501	65	lipid	lipid	noise_50	class holds if the annotation stays right	SRMGFLRYVIOGEG		738.506	168	
+6502	65	lipid	lipid	noise_200	class holds if the annotation stays right	SRMGFLRYVIOGEG		738.506	336	
+6503	65	lipid	lipid	jitter_30	class holds if the annotation stays right	SRMGFLRYVIOGEG		738.506	112	
+6504	65	lipid	lipid	dropout_25	lower class if the evidence weakens	SRMGFLRYVIOGEG		738.506	84	
+6505	65	lipid	lipid	dropout_50	lower class if the evidence weakens	SRMGFLRYVIOGEG		738.506	56	
+6506	65	lipid	lipid	precursor_7ppm	mass penalty applies	SRMGFLRYVIOGEG		738.5111695420001	112	
+6507	65	lipid	lipid	precursor_20ppm	mass penalty applies	SRMGFLRYVIOGEG		738.52077012	112	
+6508	65	lipid	lipid	fragment_0.01Da	lower scores or lost matches	SRMGFLRYVIOGEG		738.506	112	
+6509	65	lipid	lipid	chimera_75_25	class may drop	SRMGFLRYVIOGEG		738.506	112	no co-isolatable partner
+6510	65	lipid	lipid	chimera_50_50	not consistent	SRMGFLRYVIOGEG		738.506	112	no co-isolatable partner
+6511	65	lipid	lipid	decoy	no match, or not consistent		KKPRQPUSFKIYMO	738.506	1207	
+6600	66	lipid	lipid	unchanged	baseline	VJNPDLZENXBRLB		794.605	149	
+6601	66	lipid	lipid	noise_50	class holds if the annotation stays right	VJNPDLZENXBRLB		794.605	223	
+6602	66	lipid	lipid	noise_200	class holds if the annotation stays right	VJNPDLZENXBRLB		794.605	447	
+6603	66	lipid	lipid	jitter_30	class holds if the annotation stays right	VJNPDLZENXBRLB		794.605	149	
+6604	66	lipid	lipid	dropout_25	lower class if the evidence weakens	VJNPDLZENXBRLB		794.605	112	
+6605	66	lipid	lipid	dropout_50	lower class if the evidence weakens	VJNPDLZENXBRLB		794.605	74	
+6606	66	lipid	lipid	precursor_7ppm	mass penalty applies	VJNPDLZENXBRLB		794.6105622350001	149	
+6607	66	lipid	lipid	precursor_20ppm	mass penalty applies	VJNPDLZENXBRLB		794.6208921	149	
+6608	66	lipid	lipid	fragment_0.01Da	lower scores or lost matches	VJNPDLZENXBRLB		794.605	149	
+6609	66	lipid	lipid	chimera_75_25	class may drop	VJNPDLZENXBRLB		794.605	149	no co-isolatable partner
+6610	66	lipid	lipid	chimera_50_50	not consistent	VJNPDLZENXBRLB		794.605	149	no co-isolatable partner
+6611	66	lipid	lipid	decoy	no match, or not consistent		RWKUXQNLWDTSLO	794.605	107	
+6700	67	lipid	lipid	unchanged	baseline	RFVFQQWKPSOBED		706.539	52	
+6701	67	lipid	lipid	noise_50	class holds if the annotation stays right	RFVFQQWKPSOBED		706.539	78	
+6702	67	lipid	lipid	noise_200	class holds if the annotation stays right	RFVFQQWKPSOBED		706.539	156	
+6703	67	lipid	lipid	jitter_30	class holds if the annotation stays right	RFVFQQWKPSOBED		706.539	52	
+6704	67	lipid	lipid	dropout_25	lower class if the evidence weakens	RFVFQQWKPSOBED		706.539	39	
+6705	67	lipid	lipid	dropout_50	lower class if the evidence weakens	RFVFQQWKPSOBED		706.539	26	
+6706	67	lipid	lipid	precursor_7ppm	mass penalty applies	RFVFQQWKPSOBED		706.543945773	52	
+6707	67	lipid	lipid	precursor_20ppm	mass penalty applies	RFVFQQWKPSOBED		706.55313078	52	
+6708	67	lipid	lipid	fragment_0.01Da	lower scores or lost matches	RFVFQQWKPSOBED		706.539	52	
+6709	67	lipid	lipid	chimera_75_25	class may drop	RFVFQQWKPSOBED		706.539	52	no co-isolatable partner
+6710	67	lipid	lipid	chimera_50_50	not consistent	RFVFQQWKPSOBED		706.539	52	no co-isolatable partner
+6711	67	lipid	lipid	decoy	no match, or not consistent		BCZGOEFOLXPUNQ	706.539	53	
+6800	68	lipid	lipid	unchanged	baseline	SLKDGVPOSSLUAI		692.518	258	
+6801	68	lipid	lipid	noise_50	class holds if the annotation stays right	SLKDGVPOSSLUAI		692.518	387	
+6802	68	lipid	lipid	noise_200	class holds if the annotation stays right	SLKDGVPOSSLUAI		692.518	774	
+6803	68	lipid	lipid	jitter_30	class holds if the annotation stays right	SLKDGVPOSSLUAI		692.518	258	
+6804	68	lipid	lipid	dropout_25	lower class if the evidence weakens	SLKDGVPOSSLUAI		692.518	194	
+6805	68	lipid	lipid	dropout_50	lower class if the evidence weakens	SLKDGVPOSSLUAI		692.518	129	
+6806	68	lipid	lipid	precursor_7ppm	mass penalty applies	SLKDGVPOSSLUAI		692.522847626	258	
+6807	68	lipid	lipid	precursor_20ppm	mass penalty applies	SLKDGVPOSSLUAI		692.53185036	258	
+6808	68	lipid	lipid	fragment_0.01Da	lower scores or lost matches	SLKDGVPOSSLUAI		692.518	258	
+6809	68	lipid	lipid	chimera_75_25	class may drop	SLKDGVPOSSLUAI		692.518	258	no co-isolatable partner
+6810	68	lipid	lipid	chimera_50_50	not consistent	SLKDGVPOSSLUAI		692.518	258	no co-isolatable partner
+6811	68	lipid	lipid	decoy	no match, or not consistent		ZTSRQLQWGSDQGP	692.518	1891	
+6900	69	lipid	lipid	unchanged	baseline	GMCZAOACLPIWHN		786.601	101	
+6901	69	lipid	lipid	noise_50	class holds if the annotation stays right	GMCZAOACLPIWHN		786.601	151	
+6902	69	lipid	lipid	noise_200	class holds if the annotation stays right	GMCZAOACLPIWHN		786.601	303	
+6903	69	lipid	lipid	jitter_30	class holds if the annotation stays right	GMCZAOACLPIWHN		786.601	101	
+6904	69	lipid	lipid	dropout_25	lower class if the evidence weakens	GMCZAOACLPIWHN		786.601	76	
+6905	69	lipid	lipid	dropout_50	lower class if the evidence weakens	GMCZAOACLPIWHN		786.601	50	
+6906	69	lipid	lipid	precursor_7ppm	mass penalty applies	GMCZAOACLPIWHN		786.606506207	101	
+6907	69	lipid	lipid	precursor_20ppm	mass penalty applies	GMCZAOACLPIWHN		786.61673202	101	
+6908	69	lipid	lipid	fragment_0.01Da	lower scores or lost matches	GMCZAOACLPIWHN		786.601	101	
+6909	69	lipid	lipid	chimera_75_25	class may drop	GMCZAOACLPIWHN		786.601	101	no co-isolatable partner
+6910	69	lipid	lipid	chimera_50_50	not consistent	GMCZAOACLPIWHN		786.601	101	no co-isolatable partner
+6911	69	lipid	lipid	decoy	no match, or not consistent		CZOSTDZGCCEZTJ	786.601	181	
+7000	70	lipid	lipid	unchanged	baseline	ZRCWDIULNHKQRD		758.57	137	
+7001	70	lipid	lipid	noise_50	class holds if the annotation stays right	ZRCWDIULNHKQRD		758.57	205	
+7002	70	lipid	lipid	noise_200	class holds if the annotation stays right	ZRCWDIULNHKQRD		758.57	411	
+7003	70	lipid	lipid	jitter_30	class holds if the annotation stays right	ZRCWDIULNHKQRD		758.57	137	
+7004	70	lipid	lipid	dropout_25	lower class if the evidence weakens	ZRCWDIULNHKQRD		758.57	103	
+7005	70	lipid	lipid	dropout_50	lower class if the evidence weakens	ZRCWDIULNHKQRD		758.57	68	
+7006	70	lipid	lipid	precursor_7ppm	mass penalty applies	ZRCWDIULNHKQRD		758.5753099900002	137	
+7007	70	lipid	lipid	precursor_20ppm	mass penalty applies	ZRCWDIULNHKQRD		758.5851714	137	
+7008	70	lipid	lipid	fragment_0.01Da	lower scores or lost matches	ZRCWDIULNHKQRD		758.57	137	
+7009	70	lipid	lipid	chimera_75_25	class may drop	ZRCWDIULNHKQRD		758.57	137	no co-isolatable partner
+7010	70	lipid	lipid	chimera_50_50	not consistent	ZRCWDIULNHKQRD		758.57	137	no co-isolatable partner
+7011	70	lipid	lipid	decoy	no match, or not consistent		FHQVHHIBKUMWTI	758.57	2341	

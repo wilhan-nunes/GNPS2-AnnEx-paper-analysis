@@ -1,0 +1,2 @@
+pos: features with MS/MS 2653 | no listed standard 2519 | exactly one 121 | several 13 | standards assigned (one feature each) 34 of 57 listed
+neg: features with MS/MS 412 | no listed standard 370 | exactly one 32 | several 10 | standards assigned (one feature each) 21 of 57 listed

@@ -1,0 +1,57 @@
+set,t,wrong,correct,wrong_flagged_pct,correct_flagged_pct
+glucuronide pos,30,95,371,0.0,0.0
+glucuronide pos,35,95,371,0.0,0.0
+glucuronide pos,40,95,371,0.0,0.0
+glucuronide pos,45,95,371,1.1,0.0
+glucuronide pos,50,95,371,1.1,1.9
+glucuronide pos,55,95,371,5.3,8.4
+glucuronide pos,60,95,371,15.8,11.9
+glucuronide pos,65,95,371,23.2,12.7
+glucuronide pos,70,95,371,26.3,14.6
+glucuronide pos,75,95,371,33.7,16.2
+glucuronide pos,80,95,371,47.4,20.8
+glucuronide pos,85,95,371,62.1,30.5
+glucuronide pos,90,95,371,77.9,53.4
+glucuronide pos,95,95,371,97.9,94.1
+removed compound pos,30,157,371,0.0,0.0
+removed compound pos,35,157,371,0.6,0.0
+removed compound pos,40,157,371,2.5,0.3
+removed compound pos,45,157,371,2.5,0.3
+removed compound pos,50,157,371,5.7,2.2
+removed compound pos,55,157,371,15.3,8.4
+removed compound pos,60,157,371,21.7,11.9
+removed compound pos,65,157,371,26.1,12.9
+removed compound pos,70,157,371,29.3,14.6
+removed compound pos,75,157,371,33.8,16.2
+removed compound pos,80,157,371,52.9,20.2
+removed compound pos,85,157,371,73.9,29.9
+removed compound pos,90,157,371,86.6,52.8
+removed compound pos,95,157,371,98.7,94.1
+glucuronide neg,30,57,209,0.0,0.0
+glucuronide neg,35,57,209,0.0,0.0
+glucuronide neg,40,57,209,7.0,1.0
+glucuronide neg,45,57,209,10.5,1.0
+glucuronide neg,50,57,209,12.3,2.4
+glucuronide neg,55,57,209,19.3,7.2
+glucuronide neg,60,57,209,26.3,12.9
+glucuronide neg,65,57,209,40.4,18.2
+glucuronide neg,70,57,209,45.6,21.1
+glucuronide neg,75,57,209,47.4,22.0
+glucuronide neg,80,57,209,50.9,28.2
+glucuronide neg,85,57,209,63.2,42.1
+glucuronide neg,90,57,209,82.5,67.9
+glucuronide neg,95,57,209,100.0,99.0
+removed compound neg,30,91,208,0.0,0.0
+removed compound neg,35,91,208,0.0,0.0
+removed compound neg,40,91,208,5.5,1.0
+removed compound neg,45,91,208,8.8,1.0
+removed compound neg,50,91,208,11.0,2.4
+removed compound neg,55,91,208,18.7,7.2
+removed compound neg,60,91,208,33.0,13.0
+removed compound neg,65,91,208,44.0,18.3
+removed compound neg,70,91,208,46.2,21.2
+removed compound neg,75,91,208,47.3,22.1
+removed compound neg,80,91,208,56.0,27.9
+removed compound neg,85,91,208,78.0,40.9
+removed compound neg,90,91,208,94.5,67.8
+removed compound neg,95,91,208,100.0,99.0

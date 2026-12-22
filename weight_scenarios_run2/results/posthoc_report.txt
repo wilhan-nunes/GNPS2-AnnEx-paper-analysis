@@ -1,0 +1,30 @@
+S0 reproduces the app in all 578 cases
+   set                                 scoring  wrong  correct   auc  flag10  flag20
+    P3                              S0, as run     26       44 0.699   0.115   0.423
+    P3                 max cosine only, as run     26       44 0.815   0.154   0.715
+    P3              S0, QTOF 15 ppm for lipids     26       44 0.705   0.192   0.423
+    P3 max cosine only, QTOF 15 ppm for lipids     26       44 0.854   0.285   0.846
+    P3                          S0, no penalty     26       44 0.706   0.192   0.462
+    P3             max cosine only, no penalty     26       44 0.847   0.731   0.808
+    P3                         cosine baseline     26       44 0.847   0.731   0.808
+    P1                              S0, as run      5       44 0.573   0.000   0.200
+    P1                 max cosine only, as run      5       44 0.795   0.000   0.560
+    P1              S0, QTOF 15 ppm for lipids      5       44 0.582   0.200   0.200
+    P1 max cosine only, QTOF 15 ppm for lipids      5       44 0.841   0.200   0.800
+    P1                          S0, no penalty      5       44 0.573   0.000   0.000
+    P1             max cosine only, no penalty      5       44 0.773   0.600   0.800
+    P1                         cosine baseline      5       44 0.773   0.600   0.800
+stress                              S0, as run     32      218 0.547   0.062   0.188
+stress                 max cosine only, as run     32      218 0.629   0.344   0.406
+stress              S0, QTOF 15 ppm for lipids     32      218 0.556   0.125   0.312
+stress max cosine only, QTOF 15 ppm for lipids     32      218 0.648   0.344   0.406
+stress                          S0, no penalty     32      218 0.552   0.094   0.188
+stress             max cosine only, no penalty     32      218 0.660   0.125   0.281
+stress                         cosine baseline     32      218 0.660   0.125   0.281
+              penalised      penalised_inst     
+                    sum size            sum size
+arm   status                                    
+lipid correct         2    5              0    5
+      wrong           0    1              0    1
+main  correct         4   39              4   39
+      wrong           6   25              6   25

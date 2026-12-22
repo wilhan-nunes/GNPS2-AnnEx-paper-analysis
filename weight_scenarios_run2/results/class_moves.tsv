@@ -1,0 +1,17 @@
+scenario	correct_consistent	correct_lost	correct_gained	wrong_consistent	wrong_total	correct_total	annotation_changed
+A1	27	0	2	11	26	44	0
+A2	28	0	3	11	26	44	0
+A3	25	0	0	10	26	44	0
+A4	29	0	4	11	26	44	0
+A5	21	4	0	4	26	44	0
+B1c	33	0	8	8	26	44	0
+B1e	33	0	8	8	26	44	0
+B2c	25	0	0	11	26	44	0
+B2e	25	0	0	9	26	44	0
+B3c	25	0	0	11	26	44	0
+B3e	25	0	0	9	26	44	0
+B4c	24	1	0	7	26	44	0
+B4e	25	0	0	8	26	44	0
+B5	25	0	0	6	26	44	0
+B6c	25	0	0	11	29	43	8
+B6e	27	0	0	9	26	46	11

@@ -1,0 +1,6 @@
+neg 5fc2de9aabfb4d4cba3827e67500e38e raw sha256 f35017230f2aa54b01c018a937558a7d6df5c649e9d15ec2a59d1c7554a3f0e7
+  rows 44744 | spectra with a hit 2002 | max hits per spectrum 164 | kept 15683 | min cosine 0.5
+  columns ['query_idx', 'query_scan', 'query_file', 'query_precursor_mz', 'library_idx', 'library_scan', 'library_filename', 'library_precursor_mz', 'cosine', 'matched_peaks', 'delta_mz', 'ADDUCT', 'ANALYZER', 'CHARGE']
+pos 12b61864b00c4915bea3db6734d9a905 raw sha256 d14ef4ff3cb298d6a4453f454ecdbc69cb3d5121db206eb7a2625e9a320d3742
+  rows 279729 | spectra with a hit 3842 | max hits per spectrum 1000 | kept 30200 | min cosine 0.5
+  columns ['query_idx', 'query_scan', 'query_file', 'query_precursor_mz', 'library_idx', 'library_scan', 'library_filename', 'library_precursor_mz', 'cosine', 'matched_peaks', 'delta_mz', 'ADDUCT', 'ANALYZER', 'CHARGE']

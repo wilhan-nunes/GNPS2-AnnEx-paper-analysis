@@ -1,0 +1,134 @@
+pos: features scored 2376, matched to an expected compound 572, single candidate 542, compounds 468
+neg: features scored 670, matched to an expected compound 314, single candidate 311, compounds 267
+
+#### one feature per compound
+mode      measure  compounds  correct  percent
+ neg  app_formula        267    264.0     98.9
+ neg  top_formula        267    263.0     98.5
+ neg pool_formula        267    264.0     98.9
+ neg    app_exact        267    209.0     78.3
+ neg    top_exact        267    206.0     77.2
+ neg   pool_exact        267    227.0     85.0
+ pos  app_formula        468    457.0     97.6
+ pos  top_formula        468    458.0     97.9
+ pos pool_formula        468    459.0     98.1
+ pos    app_exact        468    371.0     79.3
+ pos    top_exact        468    375.0     80.1
+ pos   pool_exact        468    398.0     85.0
+mode   level                 label  compounds  percent_correct
+ neg formula   Consistent evidence      178.0            100.0
+ neg formula          Inconclusive       62.0             98.4
+ neg formula Inconsistent evidence       26.0             92.3
+ neg formula     Structure unknown        1.0            100.0
+ neg   exact   Consistent evidence      178.0             84.3
+ neg   exact          Inconclusive       62.0             71.0
+ neg   exact Inconsistent evidence       26.0             57.7
+ neg   exact     Structure unknown        1.0              0.0
+ pos formula   Consistent evidence      343.0             98.5
+ pos formula          Inconclusive       87.0             94.3
+ pos formula Inconsistent evidence       36.0             97.2
+ pos formula     Structure unknown        2.0            100.0
+ pos   exact   Consistent evidence      343.0             85.7
+ pos   exact          Inconclusive       87.0             52.9
+ pos   exact Inconsistent evidence       36.0             86.1
+ pos   exact     Structure unknown        2.0              0.0
+                           0      1        2      3
+mode                     neg    neg      pos    pos
+level                formula  exact  formula  exact
+wrong                    3.0   57.0     11.0   95.0
+correct                263.0  209.0    455.0  371.0
+wrong_flagged_pct      100.0   50.9     54.5   48.4
+correct_flagged_pct     32.3   28.2     25.7   20.8
+auc_app                0.921  0.653    0.661  0.666
+auc_app_lo             0.777  0.568    0.497  0.606
+auc_app_hi             0.994  0.736    0.811  0.728
+auc_cosine             0.508  0.549    0.702  0.675
+auc_cosine_lo          0.057  0.462    0.465  0.606
+auc_cosine_hi          0.973  0.633    0.914  0.741
+auc_gap                0.384  0.675     0.67  0.649
+auc_gap_lo             0.356  0.603    0.492  0.589
+auc_gap_hi             0.409  0.745    0.845  0.707
+app_minus_cosine       0.413  0.104   -0.041 -0.009
+app_minus_cosine_lo    0.015  0.004   -0.269 -0.082
+app_minus_cosine_hi    0.745  0.209    0.223   0.07
+app_minus_gap          0.537 -0.022   -0.009  0.017
+app_minus_gap_lo       0.392 -0.145    -0.15 -0.049
+app_minus_gap_hi       0.621  0.109     0.15  0.085
+pos evaluated features whose label changes without duplicates: 37 of 468 ; selected structure changes: 4
+mode  label                
+neg   Inconclusive             1
+      Inconsistent evidence    2
+pos   Consistent evidence      5
+      Inconclusive             5
+      Inconsistent evidence    1
+mode  app_adduct
+neg   [M-H]-        3
+pos   [M+NH3+H]+    2
+      [M-H2O+H]+    9
+all evaluated pos by app adduct: {'[M+H]+': 453, '[M-H2O+H]+': 9, '[M]+': 3, '[M+NH3+H]+': 2, '[Unknown]+': 1}
+
+#### all features, averaged
+mode      measure  compounds  correct  percent
+ pos  app_formula        468    457.5     97.8
+ pos  top_formula        468    458.5     98.0
+ pos pool_formula        468    459.0     98.1
+ pos    app_exact        468    371.0     79.3
+ pos    top_exact        468    376.0     80.3
+ pos   pool_exact        468    398.0     85.0
+ neg  app_formula        267    264.0     98.9
+ neg  top_formula        267    263.0     98.5
+ neg pool_formula        267    264.0     98.9
+ neg    app_exact        267    207.8     77.8
+ neg    top_exact        267    205.2     76.9
+ neg   pool_exact        267    227.0     85.0
+mode   level                 label  compounds  percent_correct
+ pos formula   Consistent evidence      343.5             98.5
+ pos formula          Inconclusive       86.0             94.8
+ pos formula Inconsistent evidence       36.5             97.3
+ pos formula     Structure unknown        2.0            100.0
+ pos   exact   Consistent evidence      343.5             86.0
+ pos   exact          Inconclusive       86.0             51.2
+ pos   exact Inconsistent evidence       36.5             86.3
+ pos   exact     Structure unknown        2.0              0.0
+ neg formula   Consistent evidence      179.3            100.0
+ neg formula          Inconclusive       60.2             98.3
+ neg formula Inconsistent evidence       26.5             92.5
+ neg formula     Structure unknown        1.0            100.0
+ neg   exact   Consistent evidence      179.3             83.8
+ neg   exact          Inconclusive       60.2             70.5
+ neg   exact Inconsistent evidence       26.5             56.6
+ neg   exact     Structure unknown        1.0              0.0
+                           0      1        2      3
+mode                     pos    pos      neg    neg
+level                formula  exact  formula  exact
+wrong                   10.5   95.0      3.0   58.2
+correct                455.5  371.0    263.0  207.8
+wrong_flagged_pct       52.4   49.5    100.0   50.2
+correct_flagged_pct     25.7   20.4     31.8   27.6
+auc_app                0.652  0.668    0.921  0.651
+auc_app_lo             0.471  0.608    0.785  0.572
+auc_app_hi             0.806  0.728    0.994   0.73
+auc_cosine              0.69  0.673    0.505  0.543
+auc_cosine_lo          0.444  0.605    0.056   0.46
+auc_cosine_hi          0.906   0.74    0.974  0.623
+auc_gap                0.656  0.648    0.384  0.683
+auc_gap_lo             0.482   0.59    0.358  0.612
+auc_gap_hi             0.837  0.709    0.409  0.751
+app_minus_cosine      -0.038 -0.005    0.416  0.108
+app_minus_cosine_lo   -0.281 -0.084    0.013  0.015
+app_minus_cosine_hi    0.243   0.07    0.749  0.205
+app_minus_gap         -0.004   0.02    0.537 -0.032
+app_minus_gap_lo      -0.159 -0.051    0.401 -0.148
+app_minus_gap_hi       0.169  0.094    0.621  0.095
+pos evaluated features whose label changes without duplicates: 39 of 542 ; selected structure changes: 5
+mode  label                
+neg   Inconclusive             1
+      Inconsistent evidence    2
+pos   Consistent evidence      5
+      Inconclusive             5
+      Inconsistent evidence    1
+mode  app_adduct
+neg   [M-H]-        3
+pos   [M+NH3+H]+    2
+      [M-H2O+H]+    9
+all evaluated pos by app adduct: {'[M+H]+': 527, '[M-H2O+H]+': 9, '[M]+': 3, '[M+NH3+H]+': 2, '[Unknown]+': 1}
