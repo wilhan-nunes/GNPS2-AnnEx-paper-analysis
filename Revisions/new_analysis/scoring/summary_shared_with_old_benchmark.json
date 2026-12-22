@@ -1,0 +1,72 @@
+{
+ "old_standards_mapped": 185,
+ "pos": {
+  "standards": 185,
+  "status": {
+   "scored": 179,
+   "no library hit": 4,
+   "no MS2": 2
+  },
+  "as approved: structure absent from all hits not counted": {
+   "app_correct": "163/178 = 91.6% [86.6-94.8]",
+   "cosine_correct": "163/178 = 91.6% [86.6-94.8]",
+   "Consistent evidence": "136/142 = 95.8% [91.1-98.0]",
+   "Inconclusive": "26/34 = 76.5% [60.0-87.6]",
+   "Inconsistent evidence": "1/2 = 50.0% [9.5-90.5]",
+   "Structure unknown": "-",
+   "app_only_right": 6,
+   "cosine_only_right": 6,
+   "mcnemar_p": 1.0,
+   "auc_app_score": 0.782,
+   "auc_cosine": 0.546
+  },
+  "strict: every scored standard counted": {
+   "app_correct": "163/179 = 91.1% [86.0-94.4]",
+   "cosine_correct": "163/179 = 91.1% [86.0-94.4]",
+   "Consistent evidence": "136/143 = 95.1% [90.2-97.6]",
+   "Inconclusive": "26/34 = 76.5% [60.0-87.6]",
+   "Inconsistent evidence": "1/2 = 50.0% [9.5-90.5]",
+   "Structure unknown": "-",
+   "app_only_right": 6,
+   "cosine_only_right": 6,
+   "mcnemar_p": 1.0,
+   "auc_app_score": 0.775,
+   "auc_cosine": 0.517
+  }
+ },
+ "neg": {
+  "standards": 141,
+  "status": {
+   "scored": 110,
+   "no library hit": 24,
+   "no MS2": 4,
+   "no feature": 3
+  },
+  "as approved: structure absent from all hits not counted": {
+   "app_correct": "100/108 = 92.6% [86.1-96.2]",
+   "cosine_correct": "103/108 = 95.4% [89.6-98.0]",
+   "Consistent evidence": "66/69 = 95.7% [88.0-98.5]",
+   "Inconclusive": "32/35 = 91.4% [77.6-97.0]",
+   "Inconsistent evidence": "2/4 = 50.0% [15.0-85.0]",
+   "Structure unknown": "-",
+   "app_only_right": 0,
+   "cosine_only_right": 3,
+   "mcnemar_p": 0.25,
+   "auc_app_score": 0.752,
+   "auc_cosine": 0.581
+  },
+  "strict: every scored standard counted": {
+   "app_correct": "100/110 = 90.9% [84.1-95.0]",
+   "cosine_correct": "103/110 = 93.6% [87.4-96.9]",
+   "Consistent evidence": "66/69 = 95.7% [88.0-98.5]",
+   "Inconclusive": "32/36 = 88.9% [74.7-95.6]",
+   "Inconsistent evidence": "2/5 = 40.0% [11.8-76.9]",
+   "Structure unknown": "-",
+   "app_only_right": 0,
+   "cosine_only_right": 3,
+   "mcnemar_p": 0.25,
+   "auc_app_score": 0.795,
+   "auc_cosine": 0.594
+  }
+ }
+}
