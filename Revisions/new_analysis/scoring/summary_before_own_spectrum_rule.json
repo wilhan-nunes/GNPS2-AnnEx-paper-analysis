@@ -1,0 +1,208 @@
+{
+ "pos all": {
+  "standards": 521,
+  "status": {
+   "scored": 331,
+   "no library hit": 117,
+   "no MS2": 54,
+   "no feature": 19
+  },
+  "as approved: structure absent from all hits not counted": {
+   "app_correct": "279/315 = 88.6% [84.6-91.6]",
+   "cosine_correct": "277/315 = 87.9% [83.9-91.1]",
+   "Consistent evidence": "209/222 = 94.1% [90.2-96.5]",
+   "Inconclusive": "62/79 = 78.5% [68.2-86.1]",
+   "Inconsistent evidence": "8/14 = 57.1% [32.6-78.6]",
+   "Structure unknown": "-",
+   "app_only_right": 13,
+   "cosine_only_right": 11,
+   "mcnemar_p": 0.839,
+   "auc_app_score": 0.758,
+   "auc_cosine": 0.586
+  },
+  "strict: every scored standard counted": {
+   "app_correct": "279/331 = 84.3% [80.0-87.8]",
+   "cosine_correct": "277/331 = 83.7% [79.3-87.3]",
+   "Consistent evidence": "209/227 = 92.1% [87.8-94.9]",
+   "Inconclusive": "62/84 = 73.8% [63.5-82.0]",
+   "Inconsistent evidence": "8/20 = 40.0% [21.9-61.3]",
+   "Structure unknown": "-",
+   "app_only_right": 13,
+   "cosine_only_right": 11,
+   "mcnemar_p": 0.839,
+   "auc_app_score": 0.779,
+   "auc_cosine": 0.623
+  }
+ },
+ "pos nomsmls": {
+  "standards": 521,
+  "status": {
+   "scored": 330,
+   "no library hit": 118,
+   "no MS2": 54,
+   "no feature": 19
+  },
+  "as approved: structure absent from all hits not counted": {
+   "app_correct": "277/314 = 88.2% [84.2-91.3]",
+   "cosine_correct": "275/314 = 87.6% [83.5-90.8]",
+   "Consistent evidence": "207/220 = 94.1% [90.2-96.5]",
+   "Inconclusive": "61/79 = 77.2% [66.8-85.1]",
+   "Inconsistent evidence": "9/15 = 60.0% [35.7-80.2]",
+   "Structure unknown": "-",
+   "app_only_right": 13,
+   "cosine_only_right": 11,
+   "mcnemar_p": 0.839,
+   "auc_app_score": 0.753,
+   "auc_cosine": 0.588
+  },
+  "strict: every scored standard counted": {
+   "app_correct": "277/330 = 83.9% [79.6-87.5]",
+   "cosine_correct": "275/330 = 83.3% [78.9-87.0]",
+   "Consistent evidence": "207/225 = 92.0% [87.7-94.9]",
+   "Inconclusive": "61/84 = 72.6% [62.3-81.0]",
+   "Inconsistent evidence": "9/21 = 42.9% [24.5-63.5]",
+   "Structure unknown": "-",
+   "app_only_right": 13,
+   "cosine_only_right": 11,
+   "mcnemar_p": 0.839,
+   "auc_app_score": 0.774,
+   "auc_cosine": 0.623
+  }
+ },
+ "neg all": {
+  "standards": 319,
+  "status": {
+   "scored": 214,
+   "no library hit": 70,
+   "no MS2": 19,
+   "no feature": 16
+  },
+  "as approved: structure absent from all hits not counted": {
+   "app_correct": "183/207 = 88.4% [83.3-92.1]",
+   "cosine_correct": "187/207 = 90.3% [85.5-93.7]",
+   "Consistent evidence": "103/107 = 96.3% [90.8-98.5]",
+   "Inconclusive": "69/82 = 84.1% [74.7-90.5]",
+   "Inconsistent evidence": "11/18 = 61.1% [38.6-79.7]",
+   "Structure unknown": "-",
+   "app_only_right": 4,
+   "cosine_only_right": 8,
+   "mcnemar_p": 0.388,
+   "auc_app_score": 0.774,
+   "auc_cosine": 0.684
+  },
+  "strict: every scored standard counted": {
+   "app_correct": "183/214 = 85.5% [80.2-89.6]",
+   "cosine_correct": "187/214 = 87.4% [82.3-91.2]",
+   "Consistent evidence": "103/108 = 95.4% [89.6-98.0]",
+   "Inconclusive": "69/87 = 79.3% [69.6-86.5]",
+   "Inconsistent evidence": "11/19 = 57.9% [36.3-76.9]",
+   "Structure unknown": "-",
+   "app_only_right": 4,
+   "cosine_only_right": 8,
+   "mcnemar_p": 0.388,
+   "auc_app_score": 0.769,
+   "auc_cosine": 0.68
+  }
+ },
+ "neg all library-only A": {
+  "standards": 6,
+  "status": {
+   "scored": 5,
+   "no feature": 1
+  },
+  "as approved: structure absent from all hits not counted": {
+   "app_correct": "4/5 = 80.0% [37.6-96.4]",
+   "cosine_correct": "5/5 = 100.0% [56.6-100.0]",
+   "Consistent evidence": "2/3 = 66.7% [20.8-93.9]",
+   "Inconclusive": "2/2 = 100.0% [34.2-100.0]",
+   "Inconsistent evidence": "-",
+   "Structure unknown": "-",
+   "app_only_right": 0,
+   "cosine_only_right": 1,
+   "mcnemar_p": 1.0,
+   "auc_app_score": 0.5,
+   "auc_cosine": null
+  },
+  "strict: every scored standard counted": {
+   "app_correct": "4/5 = 80.0% [37.6-96.4]",
+   "cosine_correct": "5/5 = 100.0% [56.6-100.0]",
+   "Consistent evidence": "2/3 = 66.7% [20.8-93.9]",
+   "Inconclusive": "2/2 = 100.0% [34.2-100.0]",
+   "Inconsistent evidence": "-",
+   "Structure unknown": "-",
+   "app_only_right": 0,
+   "cosine_only_right": 1,
+   "mcnemar_p": 1.0,
+   "auc_app_score": 0.5,
+   "auc_cosine": null
+  }
+ },
+ "neg nomsmls": {
+  "standards": 319,
+  "status": {
+   "scored": 210,
+   "no library hit": 74,
+   "no MS2": 19,
+   "no feature": 16
+  },
+  "as approved: structure absent from all hits not counted": {
+   "app_correct": "179/203 = 88.2% [83.0-91.9]",
+   "cosine_correct": "182/203 = 89.7% [84.7-93.1]",
+   "Consistent evidence": "101/105 = 96.2% [90.6-98.5]",
+   "Inconclusive": "66/79 = 83.5% [73.9-90.1]",
+   "Inconsistent evidence": "12/19 = 63.2% [41.0-80.9]",
+   "Structure unknown": "-",
+   "app_only_right": 4,
+   "cosine_only_right": 7,
+   "mcnemar_p": 0.549,
+   "auc_app_score": 0.767,
+   "auc_cosine": 0.69
+  },
+  "strict: every scored standard counted": {
+   "app_correct": "179/210 = 85.2% [79.8-89.4]",
+   "cosine_correct": "182/210 = 86.7% [81.4-90.6]",
+   "Consistent evidence": "101/106 = 95.3% [89.4-98.0]",
+   "Inconclusive": "66/84 = 78.6% [68.7-86.0]",
+   "Inconsistent evidence": "12/20 = 60.0% [38.7-78.1]",
+   "Structure unknown": "-",
+   "app_only_right": 4,
+   "cosine_only_right": 7,
+   "mcnemar_p": 0.549,
+   "auc_app_score": 0.763,
+   "auc_cosine": 0.681
+  }
+ },
+ "neg nomsmls library-only A": {
+  "standards": 6,
+  "status": {
+   "scored": 5,
+   "no feature": 1
+  },
+  "as approved: structure absent from all hits not counted": {
+   "app_correct": "4/5 = 80.0% [37.6-96.4]",
+   "cosine_correct": "5/5 = 100.0% [56.6-100.0]",
+   "Consistent evidence": "2/3 = 66.7% [20.8-93.9]",
+   "Inconclusive": "2/2 = 100.0% [34.2-100.0]",
+   "Inconsistent evidence": "-",
+   "Structure unknown": "-",
+   "app_only_right": 0,
+   "cosine_only_right": 1,
+   "mcnemar_p": 1.0,
+   "auc_app_score": 0.5,
+   "auc_cosine": null
+  },
+  "strict: every scored standard counted": {
+   "app_correct": "4/5 = 80.0% [37.6-96.4]",
+   "cosine_correct": "5/5 = 100.0% [56.6-100.0]",
+   "Consistent evidence": "2/3 = 66.7% [20.8-93.9]",
+   "Inconclusive": "2/2 = 100.0% [34.2-100.0]",
+   "Inconsistent evidence": "-",
+   "Structure unknown": "-",
+   "app_only_right": 0,
+   "cosine_only_right": 1,
+   "mcnemar_p": 1.0,
+   "auc_app_score": 0.5,
+   "auc_cosine": null
+  }
+ }
+}

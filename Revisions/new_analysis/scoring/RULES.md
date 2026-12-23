@@ -17,3 +17,9 @@ Jobs: positive 929eae92822847d781055883b6d3b121, negative 57ea95ebe3414196ae1123
 ## Amendment, 2026-12-22 15:07 PST, before any scoring
 Rule 1 changes at the user's instruction: the app is NextGenWebApps `templates/gnps2_annex.html` at commit 25c9999 (a copy is saved here as app_frozen_25c9999.html), run unchanged in a headless browser with default settings (Orbitrap, 5 ppm; RDKit.js 2026.9.3), workflow "Everything Bagel". It replaces commit 3160dc3 of the old repository.
 - Run note: the page's download time limit is raised inside the test browser (large files). It does not enter the score.
+
+## Amendment, 2026-12-22, AFTER the results had been seen (post hoc)
+Feature alignment merges co-eluting standards, and the MGF keeps one spectrum from one file. Some standards had been scored on another standard's spectrum.
+- A standard is scored only if the searched spectrum (MGF SOURCE_FILE) comes from its own file (positive) or pool (negative).
+- A spectrum claimed by two different planar structures from the same file or pool is not scored.
+- Excluded standards are reported with those two statuses. Earlier results are kept in summary_before_own_spectrum_rule.json.

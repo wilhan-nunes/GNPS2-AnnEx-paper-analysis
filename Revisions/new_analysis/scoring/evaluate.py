@@ -37,6 +37,14 @@ def ms2_ids(mode):
     d = pd.read_csv(f"inputs/{mode}_aligned_features.csv", usecols=["row ID", "has_ms2"])
     return set(d["row ID"][d.has_ms2.astype(str) == "True"].astype(str))
 
+def spectrum_source(mode):
+    """File each feature's searched MS/MS spectrum was taken from (MGF SOURCE_FILE)."""
+    src = {}
+    for b in open(f"inputs/{mode}_aligned_features_filled.mgf").read().split("BEGIN IONS"):
+        f, s = re.search(r"^FEATURE_ID=(\d+)", b, re.M), re.search(r"^SOURCE_FILE=(.+?)\.mzML", b, re.M)
+        if f and s: src[f.group(1)] = s.group(1).lower()
+    return src
+
 # ---------- truth units ----------
 def positive_units():
     d, out, unmatched = feature_table("pos"), [], []
@@ -57,7 +65,7 @@ def positive_units():
         for t in targets: near |= np.abs(mz - t) / t * 1e6 <= 10
         area = pd.to_numeric(d[col], errors="coerce").fillna(0).values * near
         fid = str(int(d["row ID"].values[area.argmax()])) if area.max() > 0 else None
-        out.append(dict(id=int(std["ID"]), name=std["PRIMARY_NAME"], key=std["key"], feature=fid, group="main"))
+        out.append(dict(id=int(std["ID"]), name=std["PRIMARY_NAME"], key=std["key"], feature=fid, file=col, group="main"))
     print("positive files:", len(out), "| not matched to platemap/table:", unmatched)
     return out
 
@@ -73,7 +81,7 @@ def negative_units():
         fid = str(int(hit.loc[hit[col].astype(float).idxmax(), "row ID"])) if len(hit) else None
         libonly = r.confidence[0] == "A" and str(r.annotation).startswith("yes") and r.n_coeluting_adducts < 2
         out.append(dict(id=int(r.compound_id), name=r["name"], key=by_id[int(r.compound_id)]["key"], feature=fid,
-                        group="library-only A" if libonly else "main"))
+                        file=col, group="library-only A" if libonly else "main"))
     print("negative A/B standards:", len(out), "| library-only A:", sum(u["group"] != "main" for u in out))
     return out
 
@@ -81,6 +89,13 @@ def negative_units():
 def join(units, mode, libs):
     sc = {str(r["scan"]): r for r in json.load(open(f"scores_{mode}_{libs}.json"))}
     ms2 = ms2_ids(mode)
+    src = spectrum_source(mode)
+    # Amendment 2026-12-22: a standard is scored only on a spectrum from its own file or pool,
+    # and not when two different structures from that file or pool claim the same spectrum.
+    claims = {}
+    for u in units:
+        if u["feature"] is not None and src.get(u["feature"]) == u["file"].lower():
+            claims.setdefault(u["feature"], set()).add(u["key"])
     seen = set()
     for r in csv.DictReader(open(f"inputs/{mode}_merged_feature_library_search_results.tsv"), delimiter="\t"):
         if libs == "nomsmls" and "msmls" in r["library_filename"].lower(): continue
@@ -91,6 +106,8 @@ def join(units, mode, libs):
         r = dict(u, mode=mode, libs=libs, in_hits=u["key"] in in_hits)
         f = u["feature"]
         r["status"] = "no feature" if f is None else "scored" if f in sc else "no MS2" if f not in ms2 else "no library hit"
+        if r["status"] == "scored" and src.get(f) != u["file"].lower(): r["status"] = "spectrum from another file"
+        if r["status"] == "scored" and len(claims[f]) > 1: r["status"] = "spectrum shared by two structures"
         if r["status"] == "scored":
             s = sc[f]
             a, c = s["app_hit"], s["cos_hit"]

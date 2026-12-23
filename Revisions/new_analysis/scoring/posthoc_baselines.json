@@ -1,40 +1,40 @@
 {
  "pos": {
-  "n": 315,
-  "wrong": 36,
-  "auc_score": 0.758,
-  "auc_cosine_selected": 0.699,
-  "auc_cosine_gap": 0.843,
+  "n": 265,
+  "wrong": 19,
+  "auc_score": 0.853,
+  "auc_cosine_selected": 0.804,
+  "auc_cosine_gap": 0.876,
   "score_minus_cosine_95ci": [
-   -0.03,
-   0.154
+   -0.065,
+   0.18
   ],
   "score_minus_gap_95ci": [
-   -0.185,
-   0.013
+   -0.114,
+   0.074
   ],
   "flagged_below_80": {
-   "wrong": "23/36",
-   "correct": "70/279"
+   "wrong": "14/19",
+   "correct": "54/246"
   }
  },
  "neg": {
-  "n": 207,
-  "wrong": 24,
-  "auc_score": 0.774,
-  "auc_cosine_selected": 0.765,
-  "auc_cosine_gap": 0.893,
+  "n": 180,
+  "wrong": 14,
+  "auc_score": 0.758,
+  "auc_cosine_selected": 0.812,
+  "auc_cosine_gap": 0.947,
   "score_minus_cosine_95ci": [
-   -0.132,
-   0.157
+   -0.237,
+   0.129
   ],
   "score_minus_gap_95ci": [
-   -0.235,
-   -0.007
+   -0.332,
+   -0.056
   ],
   "flagged_below_80": {
-   "wrong": "20/24",
-   "correct": "80/183"
+   "wrong": "11/14",
+   "correct": "72/166"
   }
  }
 }
