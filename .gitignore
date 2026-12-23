@@ -1,3 +1,8 @@
 # Regenerable or downloaded data, too large for the repository
 glucuronide_dataset/decoy/pool.npz
 __pycache__/
+
+# XCMS test scratch files
+xcms_test/results/xcms_object.rds
+xcms_test/results/library_subset.mgf
+xcms_test/results/query_mz.csv

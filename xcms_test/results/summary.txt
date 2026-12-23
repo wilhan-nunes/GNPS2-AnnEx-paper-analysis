@@ -1,0 +1,21 @@
+runs: 60
+status
+scored                       27
+no MS/MS                     14
+no library hit               11
+spectrum from another run     7
+name not in plate map         1
+correct planar structure, app: 25 of 27
+correct planar structure, highest score hit: 25 of 27
+standards by label (correct / total):
+                        sum  count
+label                             
+Consistent evidence      20     22
+Inconclusive              4      4
+Inconsistent evidence  True      1
+all features with hits: 493 of 60428
+confidence_label
+Inconsistent evidence    248
+Inconclusive             123
+Consistent evidence      116
+Structure unknown          6
