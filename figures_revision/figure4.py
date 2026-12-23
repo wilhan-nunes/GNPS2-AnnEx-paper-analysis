@@ -82,7 +82,7 @@ def main():
     fig.tight_layout(w_pad=2.0, h_pad=1.5)
     for row, s in enumerate("ab"):
         y = axes[row, 0].get_position().y1 + 0.012
-        fig.text(0.005, y, f"({s})", fontsize=9, fontweight="bold")
+        fig.text(0.005, y, s, fontsize=9, fontweight="bold")
     fig.savefig(HERE / "revision_figure4.svg", bbox_inches="tight")
     fig.savefig(HERE / "revision_figure4.png", dpi=600, bbox_inches="tight")
 

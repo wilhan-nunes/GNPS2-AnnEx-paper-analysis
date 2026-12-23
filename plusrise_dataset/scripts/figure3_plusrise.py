@@ -63,7 +63,7 @@ def charges(mgf):
 
 
 def letter(ax, s, dx=-30, dy=6):
-    ax.annotate(f"({s})", (0, 1), xycoords="axes fraction", xytext=(dx, dy),
+    ax.annotate(s, (0, 1), xycoords="axes fraction", xytext=(dx, dy),
                 textcoords="offset points", fontsize=9, fontweight="bold")
 
 
