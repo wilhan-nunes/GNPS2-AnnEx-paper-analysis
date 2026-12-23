@@ -1,4 +1,4 @@
-"""DRAFT, not yet run on data. Local check of the zero-hit decoy search (rules: protocol.md, section "Local cosine check").
+"""Local check of the zero-hit decoy search (rules: protocol.md, section "Local cosine check").
 Usage: local_cosine_check.py selftest | local_cosine_check.py run"""
 import sys
 import numpy as np
