@@ -74,7 +74,7 @@ def run_app(repo):
                                                            hits.Compound_Name, hits.rid):
                         key = base["structure"](str(smiles), str(inchi))
                         truth_name = truth.loc[f].truth_name
-                        right = {x[0] for x in base["truth_keys"](mode, truth_name)}
+                        right = set(truth.loc[f].truth_keys.split(";"))
                         if (key and key[0] in right) or (not key and base["hit_name"](name) == base["hit_name"](truth_name)):
                             drop.append(rid)
                     page.evaluate(SUBSET, [t, drop])

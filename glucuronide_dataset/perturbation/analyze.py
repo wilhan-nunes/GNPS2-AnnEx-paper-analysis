@@ -25,7 +25,7 @@ SEED, N_BOOT = 20261207, 2000
 src = (ROOT / "scripts/evaluate.py").read_text()
 ev = {"__file__": str(ROOT / "scripts/evaluate.py"), "__name__": "evaluate"}
 exec(compile(src[:src.rindex("\nmain()")], "evaluate.py", "exec"), ev)
-structure, auc, PROTON = ev["structure"], ev["auc"], ev["PROTON"]
+structure, auc = ev["structure"], ev["auc"]
 
 
 def hit_name(name):
@@ -87,7 +87,7 @@ def run_app(repo):
                 drop = np.zeros(len(hits), bool)
                 for k, (f, key, name) in enumerate(zip(feature, keys, names)):
                     t = truth.loc[f]
-                    right = {x[0] for x in truth_keys(mode, t.truth_name)}
+                    right = set(t.truth_keys.split(";"))
                     drop[k] = (key is not None and key[0] in right) or (key is None and name == hit_name(t.truth_name))
                 dropped = [f"{a}|{b}" for a, b in zip(hits["#Scan#"][drop], hits.SpectrumID[drop])]
                 n_dropped = page.evaluate("""(dropped) => {
@@ -103,24 +103,6 @@ def run_app(repo):
     finally:
         server.shutdown()
     return out
-
-
-_KEYS = {}
-
-
-def truth_keys(mode, name):
-    """All (key, formula, mass) entries listed under this compound name."""
-    if mode not in _KEYS:
-        listname = {"pos": "POS", "neg": "Neg"}[mode]
-        lst = pd.read_csv(ev["LISTS"] / f"All_list_glucuronide_For_Library_generation_Workflow_{listname}_20261030_Final.csv",
-                          encoding="utf-8-sig")
-        table = {}
-        for r in lst.itertuples():
-            s = structure(r.SMILES)
-            if s:
-                table.setdefault(ev["base_name"](r.compound_name), set()).add(s)
-        _KEYS[mode] = table
-    return _KEYS[mode].get(ev["base_name"](name), set())
 
 
 def evaluate_variant(mode, variant, hits, scores, smap, truth):
@@ -139,10 +121,9 @@ def evaluate_variant(mode, variant, hits, scores, smap, truth):
     scored = scores.set_index("scan") if len(scores) else scores
     for m in smap.itertuples():
         t = truth.loc[m.feature]
-        entries = truth_keys(mode, t.truth_name)
         formula = t.compound.split("|")[1]
-        keys = {k for k, f, _ in entries if f == formula}
-        ion = next(mass for _, f, mass in entries if f == formula) + sign * PROTON
+        keys = set(t.truth_keys.split(";"))  # structures expected in the sample, as in evaluate.py
+        ion = t.truth_mz
         rec = dict(mode=mode, variant=variant, feature=m.feature, compound=t.compound, hit=m.scan in grouped)
         if m.scan not in grouped:
             rows.append(rec)

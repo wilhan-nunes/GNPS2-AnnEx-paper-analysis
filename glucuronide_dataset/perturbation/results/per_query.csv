@@ -3048,7 +3048,7 @@ pos,control,52,cyproconazole (parent)|C15H18ClN3O,True,UFNOUKDBUJZYDE,UFNOUKDBUJ
 pos,control,53,clarithromycin (parent)|C38H69NO13,True,AGOYDEPGAOXOCK,AGOYDEPGAOXOCK,Consistent evidence,87.4,True,True,True,True,0.96953,12.599999999999994,0.030469999999999997,-1.0
 pos,control,54,"n,n,n',n'-tetrakis(2-hydroxypropyl)ethylenediamine (parent)|C14H32N2O4",True,NSOXQYCFHDMMGV,NSOXQYCFHDMMGV,Consistent evidence,84.4,True,True,True,True,0.976406,15.599999999999994,0.023594000000000004,-1.0
 pos,control,58,azilsartan (parent)|C25H20N4O5,True,KGSXMPPBFPAXLY,KGSXMPPBFPAXLY,Consistent evidence,86.9,True,True,True,True,0.944848,13.099999999999994,0.05515199999999998,-1.0
-pos,control,60,nifedipine (parent)|C17H18N2O6,True,HYIMSNHJOBLJNT,HYIMSNHJOBLJNT,Consistent evidence,84.6,True,False,True,False,0.913697,15.400000000000006,0.08630300000000002,-1.0
+pos,control,60,nifedipine (parent)|C17H18N2O6,True,HYIMSNHJOBLJNT,HYIMSNHJOBLJNT,Consistent evidence,84.6,True,True,True,True,0.913697,15.400000000000006,0.08630300000000002,-1.0
 pos,control,61,methyl 2-aminothiazole-5-carboxylate (parent)|C5H6N2O2S,True,UJNNCGWBDJHCEM,UJNNCGWBDJHCEM,Consistent evidence,90.3,True,True,True,True,0.924989,9.700000000000003,0.07501100000000005,-1.0
 pos,control,63,oxybutynin (parent)|C22H31NO3,True,XIQVNETUBQGFHX,XIQVNETUBQGFHX,Consistent evidence,87.0,True,True,True,True,0.991527,13.0,0.008472999999999953,-1.0
 pos,control,64,memantine hydrochloride (parent)|C12H21N,True,BUGYDGFZZOZRHP,BUGYDGFZZOZRHP,Consistent evidence,91.2,True,True,True,True,0.998417,8.799999999999997,0.001583000000000001,-1.0
@@ -3397,7 +3397,7 @@ pos,control,10158,tauroca (taurocholic acid) (parent)|C26H45NO7S,True,WBWWGRHZIC
 pos,control,10249,4-hydroxy-3-methoxybenzaldehyde (parent)|C8H8O3,True,MWOOGOJBHIARFG,MWOOGOJBHIARFG,Inconclusive,65.5,True,True,True,True,0.953406,34.5,0.046594000000000024,-0.0
 pos,control,10333,isoliquiritigenin (parent)|C15H12O4,True,FURUXTVZLHCCNA,DXDRHHKMWQZJHT,Inconclusive,69.7,True,True,True,False,0.934067,30.299999999999997,0.06671800000000006,0.0007850000000000357
 pos,control,10353,atenolol_p-toluic-acid (parent)|C22H28N2O4,True,NFCJWENXILYDMD,NFCJWENXILYDMD,Inconsistent evidence,51.6,True,True,True,True,0.976422,48.4,0.023577999999999988,-0.0
-pos,control,10392,2-methoxy-4-nitroaniline (parent)|C7H8N2O3,True,GVBHRNIWBGTNQA,GVBHRNIWBGTNQA,Consistent evidence,90.0,True,True,True,True,0.991158,10.0,0.008842000000000017,-1.0
+pos,control,10392,2-methoxy-4-nitroaniline (parent)|C7H8N2O3,True,GVBHRNIWBGTNQA,GVBHRNIWBGTNQA,Consistent evidence,90.0,True,False,True,False,0.991158,10.0,0.008842000000000017,-1.0
 pos,control,10493,"bumetanide_1,5-dimethyl-1h-pyrazole-3-carboxylic-acid (parent)|C23H26N4O6S",True,ALMSBVRKFWSVAS,ALMSBVRKFWSVAS,Inconclusive,57.3,True,True,True,True,0.977326,42.7,0.022673999999999972,-1.0
 pos,control,10522,atenolol_1-(tert-butoxycarbonyl)piperdine-3-carboxylic-acid (parent)|C25H39N3O6,True,GYXFUJCBEGITLK,GYXFUJCBEGITLK,Inconsistent evidence,50.7,True,True,True,True,0.977545,49.3,0.022455000000000003,-0.0
 pos,control,10589,hyodeoxycholic acid_monoglca|C30H48O10,True,GDNGOAUIUTXUES,GDNGOAUIUTXUES,Inconclusive,62.8,True,False,True,False,0.753047,37.2,0.24695299999999998,-0.008400999999999992
@@ -3516,7 +3516,7 @@ pos,loss25,52,cyproconazole (parent)|C15H18ClN3O,True,UFNOUKDBUJZYDE,UFNOUKDBUJZ
 pos,loss25,53,clarithromycin (parent)|C38H69NO13,True,AGOYDEPGAOXOCK,AGOYDEPGAOXOCK,Consistent evidence,87.7,True,True,True,True,0.958399,12.299999999999997,0.041601,-1.0
 pos,loss25,54,"n,n,n',n'-tetrakis(2-hydroxypropyl)ethylenediamine (parent)|C14H32N2O4",True,NSOXQYCFHDMMGV,NSOXQYCFHDMMGV,Inconsistent evidence,51.9,True,True,True,True,0.784837,48.1,0.215163,-1.0
 pos,loss25,58,azilsartan (parent)|C25H20N4O5,True,KGSXMPPBFPAXLY,KGSXMPPBFPAXLY,Consistent evidence,86.1,True,True,True,True,0.886583,13.900000000000006,0.11341699999999999,-1.0
-pos,loss25,60,nifedipine (parent)|C17H18N2O6,True,HYIMSNHJOBLJNT,HYIMSNHJOBLJNT,Consistent evidence,84.7,True,False,True,False,0.913944,15.299999999999997,0.08605600000000002,-1.0
+pos,loss25,60,nifedipine (parent)|C17H18N2O6,True,HYIMSNHJOBLJNT,HYIMSNHJOBLJNT,Consistent evidence,84.7,True,True,True,True,0.913944,15.299999999999997,0.08605600000000002,-1.0
 pos,loss25,61,methyl 2-aminothiazole-5-carboxylate (parent)|C5H6N2O2S,True,UJNNCGWBDJHCEM,UJNNCGWBDJHCEM,Consistent evidence,88.8,True,True,True,True,0.886625,11.200000000000003,0.113375,-1.0
 pos,loss25,63,oxybutynin (parent)|C22H31NO3,True,XIQVNETUBQGFHX,XIQVNETUBQGFHX,Consistent evidence,84.8,True,True,True,True,0.822547,15.200000000000003,0.17745299999999997,-1.0
 pos,loss25,64,memantine hydrochloride (parent)|C12H21N,True,BUGYDGFZZOZRHP,BUGYDGFZZOZRHP,Consistent evidence,91.1,True,True,True,True,0.990047,8.900000000000006,0.00995299999999999,-1.0
@@ -3600,7 +3600,7 @@ pos,loss25,348,"3-bromothieno[3,2-c]pyridin-4-amine (parent)|C7H5BrN2S",True,NRV
 pos,loss25,350,cinchonine (parent)|C19H22N2O,False,,,,,,,,,,,,
 pos,loss25,355,n-(2-hydroxyethyl)benzamide (parent)|C9H11NO2,True,JOTMFOWEVMXFHO,JOTMFOWEVMXFHO,Inconclusive,79.9,True,False,True,False,0.952143,20.099999999999994,0.04785700000000004,-1.0
 pos,loss25,362,carnitine_dodecanoic acid (parent)|C19H37NO4,True,FUJLYHJROOYKRA,FUJLYHJROOYKRA,Inconclusive,57.7,True,True,True,True,0.971105,42.3,0.028895000000000004,-1.0
-pos,loss25,364,tetracycline (parent)|C22H24N2O8,True,JYHCQVWYCGHXGP,JYHCQVWYCGHXGP,Inconclusive,74.1,True,True,True,True,0.782673,25.900000000000006,0.21732700000000005,-0.04149199999999997
+pos,loss25,364,tetracycline (parent)|C22H24N2O8,True,JYHCQVWYCGHXGP,JYHCQVWYCGHXGP,Inconclusive,74.1,True,False,True,False,0.782673,25.900000000000006,0.21732700000000005,-0.04149199999999997
 pos,loss25,368,sofosbuvir (parent)|C22H29FN3O9P,False,,,,,,,,,,,,
 pos,loss25,377,enalaprilate (parent)|C18H24N2O5,True,LZFZMUMEGBBDTC,LZFZMUMEGBBDTC,Consistent evidence,89.0,True,True,True,True,0.938548,11.0,0.06145199999999995,-1.0
 pos,loss25,380,abiraterone (parent)|C24H31NO,True,GZOSMCIZMLWJML,GZOSMCIZMLWJML,Consistent evidence,82.5,True,True,True,True,0.713448,17.5,0.28655200000000003,-1.0
@@ -3865,7 +3865,7 @@ pos,loss25,10158,tauroca (taurocholic acid) (parent)|C26H45NO7S,True,WBWWGRHZICK
 pos,loss25,10249,4-hydroxy-3-methoxybenzaldehyde (parent)|C8H8O3,True,MWOOGOJBHIARFG,MWOOGOJBHIARFG,Inconclusive,76.2,True,True,True,True,0.840624,23.799999999999997,0.15937599999999996,-0.08816500000000005
 pos,loss25,10333,isoliquiritigenin (parent)|C15H12O4,True,FURUXTVZLHCCNA,FURUXTVZLHCCNA,Inconclusive,65.6,True,False,True,False,0.938482,34.400000000000006,0.06151799999999996,-0.0007880000000000109
 pos,loss25,10353,atenolol_p-toluic-acid (parent)|C22H28N2O4,True,NFCJWENXILYDMD,NFCJWENXILYDMD,Inconsistent evidence,50.5,True,True,True,True,0.916114,49.5,0.08388600000000002,-0.0
-pos,loss25,10392,2-methoxy-4-nitroaniline (parent)|C7H8N2O3,True,GVBHRNIWBGTNQA,GVBHRNIWBGTNQA,Consistent evidence,89.9,True,True,True,True,0.98988,10.099999999999994,0.010120000000000018,-1.0
+pos,loss25,10392,2-methoxy-4-nitroaniline (parent)|C7H8N2O3,True,GVBHRNIWBGTNQA,GVBHRNIWBGTNQA,Consistent evidence,89.9,True,False,True,False,0.98988,10.099999999999994,0.010120000000000018,-1.0
 pos,loss25,10493,"bumetanide_1,5-dimethyl-1h-pyrazole-3-carboxylic-acid (parent)|C23H26N4O6S",True,ALMSBVRKFWSVAS,ALMSBVRKFWSVAS,Inconclusive,57.3,True,True,True,True,0.973287,42.7,0.026712999999999987,-1.0
 pos,loss25,10522,atenolol_1-(tert-butoxycarbonyl)piperdine-3-carboxylic-acid (parent)|C25H39N3O6,True,CHCDREJFKGKCRS,CHCDREJFKGKCRS,Inconsistent evidence,46.5,True,True,True,True,0.716612,53.5,0.283388,-0.0
 pos,loss25,10589,hyodeoxycholic acid_monoglca|C30H48O10,True,GDNGOAUIUTXUES,GDNGOAUIUTXUES,Inconsistent evidence,49.3,True,False,True,False,0.7101,50.7,0.28990000000000005,-1.0
@@ -4068,7 +4068,7 @@ pos,loss50,348,"3-bromothieno[3,2-c]pyridin-4-amine (parent)|C7H5BrN2S",False,,,
 pos,loss50,350,cinchonine (parent)|C19H22N2O,False,,,,,,,,,,,,
 pos,loss50,355,n-(2-hydroxyethyl)benzamide (parent)|C9H11NO2,False,,,,,,,,,,,,
 pos,loss50,362,carnitine_dodecanoic acid (parent)|C19H37NO4,True,FUJLYHJROOYKRA,FUJLYHJROOYKRA,Inconclusive,61.0,True,True,True,True,0.97325,39.0,0.02675000000000005,-1.0
-pos,loss50,364,tetracycline (parent)|C22H24N2O8,True,JYHCQVWYCGHXGP,JYHCQVWYCGHXGP,Inconclusive,77.5,True,True,True,True,0.76274,22.5,0.23726000000000003,-1.0
+pos,loss50,364,tetracycline (parent)|C22H24N2O8,True,JYHCQVWYCGHXGP,JYHCQVWYCGHXGP,Inconclusive,77.5,True,False,True,False,0.76274,22.5,0.23726000000000003,-1.0
 pos,loss50,368,sofosbuvir (parent)|C22H29FN3O9P,False,,,,,,,,,,,,
 pos,loss50,377,enalaprilate (parent)|C18H24N2O5,True,LZFZMUMEGBBDTC,LZFZMUMEGBBDTC,Inconclusive,75.4,True,True,True,True,0.720173,24.599999999999994,0.27982700000000005,-1.0
 pos,loss50,380,abiraterone (parent)|C24H31NO,True,GZOSMCIZMLWJML,GZOSMCIZMLWJML,Consistent evidence,87.2,True,True,True,True,0.776265,12.799999999999997,0.22373500000000002,-1.0
@@ -4452,7 +4452,7 @@ pos,noise50,52,cyproconazole (parent)|C15H18ClN3O,False,,,,,,,,,,,,
 pos,noise50,53,clarithromycin (parent)|C38H69NO13,True,AGOYDEPGAOXOCK,AGOYDEPGAOXOCK,Consistent evidence,83.8,True,True,True,True,0.815828,16.200000000000003,0.184172,-1.0
 pos,noise50,54,"n,n,n',n'-tetrakis(2-hydroxypropyl)ethylenediamine (parent)|C14H32N2O4",True,NSOXQYCFHDMMGV,NSOXQYCFHDMMGV,Consistent evidence,80.7,True,True,True,True,0.895396,19.299999999999997,0.10460400000000003,-1.0
 pos,noise50,58,azilsartan (parent)|C25H20N4O5,True,KGSXMPPBFPAXLY,KGSXMPPBFPAXLY,Consistent evidence,84.0,True,True,True,True,0.83355,16.0,0.16645,-1.0
-pos,noise50,60,nifedipine (parent)|C17H18N2O6,True,HYIMSNHJOBLJNT,HYIMSNHJOBLJNT,Consistent evidence,84.1,True,False,True,False,0.890979,15.900000000000006,0.10902100000000003,-1.0
+pos,noise50,60,nifedipine (parent)|C17H18N2O6,True,HYIMSNHJOBLJNT,HYIMSNHJOBLJNT,Consistent evidence,84.1,True,True,True,True,0.890979,15.900000000000006,0.10902100000000003,-1.0
 pos,noise50,61,methyl 2-aminothiazole-5-carboxylate (parent)|C5H6N2O2S,False,,,,,,,,,,,,
 pos,noise50,63,oxybutynin (parent)|C22H31NO3,True,XIQVNETUBQGFHX,XIQVNETUBQGFHX,Consistent evidence,85.6,True,True,True,True,0.927308,14.400000000000006,0.07269199999999998,-1.0
 pos,noise50,64,memantine hydrochloride (parent)|C12H21N,False,,,,,,,,,,,,
@@ -4920,7 +4920,7 @@ pos,noise150,52,cyproconazole (parent)|C15H18ClN3O,False,,,,,,,,,,,,
 pos,noise150,53,clarithromycin (parent)|C38H69NO13,True,AGOYDEPGAOXOCK,AGOYDEPGAOXOCK,Consistent evidence,82.6,True,True,True,True,0.754796,17.400000000000006,0.24520399999999998,-1.0
 pos,noise150,54,"n,n,n',n'-tetrakis(2-hydroxypropyl)ethylenediamine (parent)|C14H32N2O4",True,NSOXQYCFHDMMGV,NSOXQYCFHDMMGV,Inconclusive,79.4,True,True,True,True,0.858133,20.599999999999994,0.14186699999999997,-1.0
 pos,noise150,58,azilsartan (parent)|C25H20N4O5,True,KGSXMPPBFPAXLY,KGSXMPPBFPAXLY,Consistent evidence,83.2,True,True,True,True,0.792478,16.799999999999997,0.20752199999999998,-1.0
-pos,noise150,60,nifedipine (parent)|C17H18N2O6,True,HYIMSNHJOBLJNT,HYIMSNHJOBLJNT,Consistent evidence,83.4,True,False,True,False,0.862233,16.599999999999994,0.13776699999999997,-1.0
+pos,noise150,60,nifedipine (parent)|C17H18N2O6,True,HYIMSNHJOBLJNT,HYIMSNHJOBLJNT,Consistent evidence,83.4,True,True,True,True,0.862233,16.599999999999994,0.13776699999999997,-1.0
 pos,noise150,61,methyl 2-aminothiazole-5-carboxylate (parent)|C5H6N2O2S,False,,,,,,,,,,,,
 pos,noise150,63,oxybutynin (parent)|C22H31NO3,True,XIQVNETUBQGFHX,XIQVNETUBQGFHX,Consistent evidence,84.5,True,True,True,True,0.883988,15.5,0.116012,-1.0
 pos,noise150,64,memantine hydrochloride (parent)|C12H21N,False,,,,,,,,,,,,
@@ -5269,7 +5269,7 @@ pos,noise150,10158,tauroca (taurocholic acid) (parent)|C26H45NO7S,True,WBWWGRHZI
 pos,noise150,10249,4-hydroxy-3-methoxybenzaldehyde (parent)|C8H8O3,True,MWOOGOJBHIARFG,MWOOGOJBHIARFG,Inconclusive,64.7,True,True,True,True,0.94944,35.3,0.05056000000000005,-0.0
 pos,noise150,10333,isoliquiritigenin (parent)|C15H12O4,True,DXDRHHKMWQZJHT,DXDRHHKMWQZJHT,Inconclusive,67.7,True,True,True,True,0.855941,32.3,0.14405900000000005,-0.003270999999999913
 pos,noise150,10353,atenolol_p-toluic-acid (parent)|C22H28N2O4,True,NFCJWENXILYDMD,NFCJWENXILYDMD,Inconsistent evidence,45.1,True,True,True,True,0.820364,54.9,0.17963600000000002,-0.0
-pos,noise150,10392,2-methoxy-4-nitroaniline (parent)|C7H8N2O3,True,GVBHRNIWBGTNQA,GVBHRNIWBGTNQA,Consistent evidence,85.2,True,True,True,True,0.883543,14.799999999999997,0.11645700000000003,-1.0
+pos,noise150,10392,2-methoxy-4-nitroaniline (parent)|C7H8N2O3,True,GVBHRNIWBGTNQA,GVBHRNIWBGTNQA,Consistent evidence,85.2,True,False,True,False,0.883543,14.799999999999997,0.11645700000000003,-1.0
 pos,noise150,10493,"bumetanide_1,5-dimethyl-1h-pyrazole-3-carboxylic-acid (parent)|C23H26N4O6S",False,,,,,,,,,,,,
 pos,noise150,10522,atenolol_1-(tert-butoxycarbonyl)piperdine-3-carboxylic-acid (parent)|C25H39N3O6,True,CHCDREJFKGKCRS,CHCDREJFKGKCRS,Inconsistent evidence,47.1,True,True,True,True,0.891151,52.9,0.10884899999999997,-0.0
 pos,noise150,10589,hyodeoxycholic acid_monoglca|C30H48O10,False,,,,,,,,,,,,
@@ -5388,7 +5388,7 @@ pos,jitter,52,cyproconazole (parent)|C15H18ClN3O,True,UFNOUKDBUJZYDE,UFNOUKDBUJZ
 pos,jitter,53,clarithromycin (parent)|C38H69NO13,True,AGOYDEPGAOXOCK,AGOYDEPGAOXOCK,Consistent evidence,86.8,True,True,True,True,0.93773,13.200000000000003,0.06227000000000005,-1.0
 pos,jitter,54,"n,n,n',n'-tetrakis(2-hydroxypropyl)ethylenediamine (parent)|C14H32N2O4",True,NSOXQYCFHDMMGV,NSOXQYCFHDMMGV,Consistent evidence,82.9,True,True,True,True,0.95308,17.099999999999994,0.04691999999999996,-1.0
 pos,jitter,58,azilsartan (parent)|C25H20N4O5,True,KGSXMPPBFPAXLY,KGSXMPPBFPAXLY,Consistent evidence,86.5,True,True,True,True,0.891575,13.5,0.108425,-1.0
-pos,jitter,60,nifedipine (parent)|C17H18N2O6,True,HYIMSNHJOBLJNT,HYIMSNHJOBLJNT,Inconclusive,79.5,True,False,True,False,0.782296,20.5,0.217704,-1.0
+pos,jitter,60,nifedipine (parent)|C17H18N2O6,True,HYIMSNHJOBLJNT,HYIMSNHJOBLJNT,Inconclusive,79.5,True,True,True,True,0.782296,20.5,0.217704,-1.0
 pos,jitter,61,methyl 2-aminothiazole-5-carboxylate (parent)|C5H6N2O2S,True,UJNNCGWBDJHCEM,UJNNCGWBDJHCEM,Consistent evidence,90.0,True,True,True,True,0.92047,10.0,0.07952999999999999,-1.0
 pos,jitter,63,oxybutynin (parent)|C22H31NO3,True,XIQVNETUBQGFHX,XIQVNETUBQGFHX,Consistent evidence,86.4,True,True,True,True,0.912608,13.599999999999994,0.08739200000000003,-1.0
 pos,jitter,64,memantine hydrochloride (parent)|C12H21N,True,BUGYDGFZZOZRHP,BUGYDGFZZOZRHP,Consistent evidence,91.2,True,True,True,True,0.992857,8.799999999999997,0.0071430000000000105,-1.0
@@ -5737,7 +5737,7 @@ pos,jitter,10158,tauroca (taurocholic acid) (parent)|C26H45NO7S,True,WBWWGRHZICK
 pos,jitter,10249,4-hydroxy-3-methoxybenzaldehyde (parent)|C8H8O3,True,MWOOGOJBHIARFG,MWOOGOJBHIARFG,Inconclusive,65.6,True,True,True,True,0.943913,34.400000000000006,0.056087,-0.0
 pos,jitter,10333,isoliquiritigenin (parent)|C15H12O4,True,DXDRHHKMWQZJHT,DXDRHHKMWQZJHT,Inconclusive,69.4,True,True,True,True,0.902361,30.599999999999994,0.09763900000000003,-0.00020900000000001473
 pos,jitter,10353,atenolol_p-toluic-acid (parent)|C22H28N2O4,True,NFCJWENXILYDMD,NFCJWENXILYDMD,Inconsistent evidence,51.4,True,True,True,True,0.944185,48.6,0.05581499999999995,-0.0
-pos,jitter,10392,2-methoxy-4-nitroaniline (parent)|C7H8N2O3,True,GVBHRNIWBGTNQA,GVBHRNIWBGTNQA,Consistent evidence,89.3,True,True,True,True,0.98234,10.700000000000003,0.01766000000000001,-1.0
+pos,jitter,10392,2-methoxy-4-nitroaniline (parent)|C7H8N2O3,True,GVBHRNIWBGTNQA,GVBHRNIWBGTNQA,Consistent evidence,89.3,True,False,True,False,0.98234,10.700000000000003,0.01766000000000001,-1.0
 pos,jitter,10493,"bumetanide_1,5-dimethyl-1h-pyrazole-3-carboxylic-acid (parent)|C23H26N4O6S",True,ALMSBVRKFWSVAS,ALMSBVRKFWSVAS,Inconclusive,56.2,True,True,True,True,0.941581,43.8,0.058419,-1.0
 pos,jitter,10522,atenolol_1-(tert-butoxycarbonyl)piperdine-3-carboxylic-acid (parent)|C25H39N3O6,True,CHCDREJFKGKCRS,CHCDREJFKGKCRS,Inconsistent evidence,49.5,True,True,True,True,0.952359,50.5,0.047641000000000044,-0.0
 pos,jitter,10589,hyodeoxycholic acid_monoglca|C30H48O10,False,,,,,,,,,,,,
@@ -5849,7 +5849,7 @@ pos,chimera25,45,meloxicam (parent)|C14H13N3O4S2,True,ZRVUJXDFFKFLMG,ZRVUJXDFFKF
 pos,chimera25,48,n-lauryldiethanolamine (parent)|C16H35NO2,False,,,,,,,,,,,,
 pos,chimera25,52,cyproconazole (parent)|C15H18ClN3O,True,UFNOUKDBUJZYDE,UFNOUKDBUJZYDE,Consistent evidence,86.3,True,True,True,True,0.834564,13.700000000000003,0.16543600000000003,-1.0
 pos,chimera25,58,azilsartan (parent)|C25H20N4O5,True,KGSXMPPBFPAXLY,KGSXMPPBFPAXLY,Consistent evidence,84.5,True,True,True,True,0.825202,15.5,0.174798,-1.0
-pos,chimera25,60,nifedipine (parent)|C17H18N2O6,True,HYIMSNHJOBLJNT,HYIMSNHJOBLJNT,Inconsistent evidence,48.8,True,False,True,False,0.717021,51.2,0.282979,-1.0
+pos,chimera25,60,nifedipine (parent)|C17H18N2O6,True,HYIMSNHJOBLJNT,HYIMSNHJOBLJNT,Inconsistent evidence,48.8,True,True,True,True,0.717021,51.2,0.282979,-1.0
 pos,chimera25,61,methyl 2-aminothiazole-5-carboxylate (parent)|C5H6N2O2S,True,UJNNCGWBDJHCEM,UJNNCGWBDJHCEM,Consistent evidence,87.5,True,True,True,True,0.907581,12.5,0.09241900000000003,-1.0
 pos,chimera25,63,oxybutynin (parent)|C22H31NO3,True,XIQVNETUBQGFHX,XIQVNETUBQGFHX,Consistent evidence,83.7,True,True,True,True,0.765846,16.299999999999997,0.23415399999999997,-1.0
 pos,chimera25,64,memantine hydrochloride (parent)|C12H21N,True,BUGYDGFZZOZRHP,BUGYDGFZZOZRHP,Consistent evidence,85.9,True,True,True,True,0.841958,14.099999999999994,0.15804200000000002,-1.0
@@ -6620,7 +6620,7 @@ pos,frag008,52,cyproconazole (parent)|C15H18ClN3O,True,UFNOUKDBUJZYDE,UFNOUKDBUJ
 pos,frag008,53,clarithromycin (parent)|C38H69NO13,True,AGOYDEPGAOXOCK,AGOYDEPGAOXOCK,Consistent evidence,87.2,True,True,True,True,0.96953,12.799999999999997,0.030469999999999997,-1.0
 pos,frag008,54,"n,n,n',n'-tetrakis(2-hydroxypropyl)ethylenediamine (parent)|C14H32N2O4",True,NSOXQYCFHDMMGV,NSOXQYCFHDMMGV,Consistent evidence,84.4,True,True,True,True,0.976406,15.599999999999994,0.023594000000000004,-1.0
 pos,frag008,58,azilsartan (parent)|C25H20N4O5,True,KGSXMPPBFPAXLY,KGSXMPPBFPAXLY,Consistent evidence,86.8,True,True,True,True,0.944848,13.200000000000003,0.05515199999999998,-1.0
-pos,frag008,60,nifedipine (parent)|C17H18N2O6,True,HYIMSNHJOBLJNT,HYIMSNHJOBLJNT,Consistent evidence,84.3,True,False,True,False,0.913697,15.700000000000003,0.08630300000000002,-1.0
+pos,frag008,60,nifedipine (parent)|C17H18N2O6,True,HYIMSNHJOBLJNT,HYIMSNHJOBLJNT,Consistent evidence,84.3,True,True,True,True,0.913697,15.700000000000003,0.08630300000000002,-1.0
 pos,frag008,61,methyl 2-aminothiazole-5-carboxylate (parent)|C5H6N2O2S,True,UJNNCGWBDJHCEM,UJNNCGWBDJHCEM,Consistent evidence,90.3,True,True,True,True,0.924989,9.700000000000003,0.07501100000000005,-1.0
 pos,frag008,63,oxybutynin (parent)|C22H31NO3,True,XIQVNETUBQGFHX,XIQVNETUBQGFHX,Consistent evidence,87.0,True,True,True,True,0.991527,13.0,0.008472999999999953,-1.0
 pos,frag008,64,memantine hydrochloride (parent)|C12H21N,True,BUGYDGFZZOZRHP,BUGYDGFZZOZRHP,Consistent evidence,91.2,True,True,True,True,0.994141,8.799999999999997,0.005858999999999948,-1.0
@@ -6969,7 +6969,7 @@ pos,frag008,10158,tauroca (taurocholic acid) (parent)|C26H45NO7S,True,WBWWGRHZIC
 pos,frag008,10249,4-hydroxy-3-methoxybenzaldehyde (parent)|C8H8O3,True,YPTJKHVBDCRKNF,MWOOGOJBHIARFG,Inconclusive,65.5,True,True,True,False,0.953406,34.5,0.046594000000000024,-0.0
 pos,frag008,10333,isoliquiritigenin (parent)|C15H12O4,True,FURUXTVZLHCCNA,FURUXTVZLHCCNA,Inconclusive,65.3,True,False,True,False,0.934067,34.7,0.06593300000000002,-0.0007850000000000357
 pos,frag008,10353,atenolol_p-toluic-acid (parent)|C22H28N2O4,True,NFCJWENXILYDMD,NFCJWENXILYDMD,Inconsistent evidence,51.6,True,True,True,True,0.976422,48.4,0.023577999999999988,-0.0
-pos,frag008,10392,2-methoxy-4-nitroaniline (parent)|C7H8N2O3,True,GVBHRNIWBGTNQA,GVBHRNIWBGTNQA,Consistent evidence,89.9,True,True,True,True,0.991158,10.099999999999994,0.008842000000000017,-1.0
+pos,frag008,10392,2-methoxy-4-nitroaniline (parent)|C7H8N2O3,True,GVBHRNIWBGTNQA,GVBHRNIWBGTNQA,Consistent evidence,89.9,True,False,True,False,0.991158,10.099999999999994,0.008842000000000017,-1.0
 pos,frag008,10493,"bumetanide_1,5-dimethyl-1h-pyrazole-3-carboxylic-acid (parent)|C23H26N4O6S",True,ALMSBVRKFWSVAS,ALMSBVRKFWSVAS,Inconclusive,57.3,True,True,True,True,0.97686,42.7,0.02314000000000005,-1.0
 pos,frag008,10522,atenolol_1-(tert-butoxycarbonyl)piperdine-3-carboxylic-acid (parent)|C25H39N3O6,True,GYXFUJCBEGITLK,GYXFUJCBEGITLK,Inconsistent evidence,50.7,True,True,True,True,0.977545,49.3,0.022455000000000003,-0.0
 pos,frag008,10589,hyodeoxycholic acid_monoglca|C30H48O10,True,GDNGOAUIUTXUES,GDNGOAUIUTXUES,Inconclusive,63.1,True,False,True,False,0.753047,36.9,0.24695299999999998,-0.008400999999999992
@@ -7556,7 +7556,7 @@ pos,prec7,52,cyproconazole (parent)|C15H18ClN3O,True,UFNOUKDBUJZYDE,UFNOUKDBUJZY
 pos,prec7,53,clarithromycin (parent)|C38H69NO13,True,AGOYDEPGAOXOCK,AGOYDEPGAOXOCK,Consistent evidence,87.4,True,True,True,True,0.96953,12.599999999999994,0.030469999999999997,-1.0
 pos,prec7,54,"n,n,n',n'-tetrakis(2-hydroxypropyl)ethylenediamine (parent)|C14H32N2O4",True,NSOXQYCFHDMMGV,NSOXQYCFHDMMGV,Inconclusive,59.1,True,True,True,True,0.976406,40.9,0.023594000000000004,-1.0
 pos,prec7,58,azilsartan (parent)|C25H20N4O5,True,KGSXMPPBFPAXLY,KGSXMPPBFPAXLY,Inconclusive,60.8,True,True,True,True,0.944848,39.2,0.05515199999999998,-1.0
-pos,prec7,60,nifedipine (parent)|C17H18N2O6,True,HYIMSNHJOBLJNT,HYIMSNHJOBLJNT,Inconclusive,59.2,True,False,True,False,0.913697,40.8,0.08630300000000002,-1.0
+pos,prec7,60,nifedipine (parent)|C17H18N2O6,True,HYIMSNHJOBLJNT,HYIMSNHJOBLJNT,Inconclusive,59.2,True,True,True,True,0.913697,40.8,0.08630300000000002,-1.0
 pos,prec7,61,methyl 2-aminothiazole-5-carboxylate (parent)|C5H6N2O2S,True,UJNNCGWBDJHCEM,UJNNCGWBDJHCEM,Consistent evidence,90.3,True,True,True,True,0.924989,9.700000000000003,0.07501100000000005,-1.0
 pos,prec7,63,oxybutynin (parent)|C22H31NO3,True,XIQVNETUBQGFHX,XIQVNETUBQGFHX,Inconclusive,60.9,True,True,True,True,0.991527,39.1,0.008472999999999953,-1.0
 pos,prec7,64,memantine hydrochloride (parent)|C12H21N,True,BUGYDGFZZOZRHP,BUGYDGFZZOZRHP,Inconclusive,63.9,True,True,True,True,0.998417,36.1,0.001583000000000001,-1.0
@@ -7905,7 +7905,7 @@ pos,prec7,10158,tauroca (taurocholic acid) (parent)|C26H45NO7S,True,WBWWGRHZICKQ
 pos,prec7,10249,4-hydroxy-3-methoxybenzaldehyde (parent)|C8H8O3,True,MWOOGOJBHIARFG,MWOOGOJBHIARFG,Inconsistent evidence,45.9,True,True,True,True,0.953406,54.1,0.046594000000000024,-0.0
 pos,prec7,10333,isoliquiritigenin (parent)|C15H12O4,True,FURUXTVZLHCCNA,DXDRHHKMWQZJHT,Inconsistent evidence,48.8,True,True,True,False,0.934067,51.2,0.06671800000000006,0.0007850000000000357
 pos,prec7,10353,atenolol_p-toluic-acid (parent)|C22H28N2O4,True,NFCJWENXILYDMD,NFCJWENXILYDMD,Inconsistent evidence,36.1,True,True,True,True,0.976422,63.9,0.023577999999999988,-0.0
-pos,prec7,10392,2-methoxy-4-nitroaniline (parent)|C7H8N2O3,True,GVBHRNIWBGTNQA,GVBHRNIWBGTNQA,Inconclusive,63.0,True,True,True,True,0.991158,37.0,0.008842000000000017,-1.0
+pos,prec7,10392,2-methoxy-4-nitroaniline (parent)|C7H8N2O3,True,GVBHRNIWBGTNQA,GVBHRNIWBGTNQA,Inconclusive,63.0,True,False,True,False,0.991158,37.0,0.008842000000000017,-1.0
 pos,prec7,10493,"bumetanide_1,5-dimethyl-1h-pyrazole-3-carboxylic-acid (parent)|C23H26N4O6S",True,ALMSBVRKFWSVAS,ALMSBVRKFWSVAS,Inconsistent evidence,40.1,True,True,True,True,0.977326,59.9,0.022673999999999972,-1.0
 pos,prec7,10522,atenolol_1-(tert-butoxycarbonyl)piperdine-3-carboxylic-acid (parent)|C25H39N3O6,True,GYXFUJCBEGITLK,GYXFUJCBEGITLK,Inconsistent evidence,35.5,True,True,True,True,0.977545,64.5,0.022455000000000003,-0.0
 pos,prec7,10589,hyodeoxycholic acid_monoglca|C30H48O10,True,GDNGOAUIUTXUES,GDNGOAUIUTXUES,Inconsistent evidence,44.0,True,False,True,False,0.753047,56.0,0.24695299999999998,-0.008400999999999992
@@ -8024,7 +8024,7 @@ pos,removed,52,cyproconazole (parent)|C15H18ClN3O,False,,,,,,,,,,,,
 pos,removed,53,clarithromycin (parent)|C38H69NO13,False,,,,,,,,,,,,
 pos,removed,54,"n,n,n',n'-tetrakis(2-hydroxypropyl)ethylenediamine (parent)|C14H32N2O4",False,,,,,,,,,,,,
 pos,removed,58,azilsartan (parent)|C25H20N4O5,False,,,,,,,,,,,,
-pos,removed,60,nifedipine (parent)|C17H18N2O6,True,HYIMSNHJOBLJNT,HYIMSNHJOBLJNT,Consistent evidence,84.6,True,False,True,False,0.913697,15.400000000000006,0.08630300000000002,-1.0
+pos,removed,60,nifedipine (parent)|C17H18N2O6,False,,,,,,,,,,,,
 pos,removed,61,methyl 2-aminothiazole-5-carboxylate (parent)|C5H6N2O2S,False,,,,,,,,,,,,
 pos,removed,63,oxybutynin (parent)|C22H31NO3,False,,,,,,,,,,,,
 pos,removed,64,memantine hydrochloride (parent)|C12H21N,False,,,,,,,,,,,,
@@ -8108,7 +8108,7 @@ pos,removed,348,"3-bromothieno[3,2-c]pyridin-4-amine (parent)|C7H5BrN2S",False,,
 pos,removed,350,cinchonine (parent)|C19H22N2O,False,,,,,,,,,,,,
 pos,removed,355,n-(2-hydroxyethyl)benzamide (parent)|C9H11NO2,True,JOTMFOWEVMXFHO,JOTMFOWEVMXFHO,Consistent evidence,80.4,True,False,True,False,0.970902,19.599999999999994,0.029097999999999957,-1.0
 pos,removed,362,carnitine_dodecanoic acid (parent)|C19H37NO4,True,,,Structure unknown,16.7,False,False,False,False,0.955051,83.3,0.04494900000000002,-1.0
-pos,removed,364,tetracycline (parent)|C22H24N2O8,True,OFVLGDICTFRJMM,OFVLGDICTFRJMM,Consistent evidence,80.4,True,False,True,False,0.910866,19.599999999999994,0.08913400000000005,-1.0
+pos,removed,364,tetracycline (parent)|C22H24N2O8,True,OFVLGDICTFRJMM,OFVLGDICTFRJMM,Inconclusive,71.5,True,False,True,False,0.910866,28.5,0.08913400000000005,-0.021372999999999975
 pos,removed,368,sofosbuvir (parent)|C22H29FN3O9P,False,,,,,,,,,,,,
 pos,removed,377,enalaprilate (parent)|C18H24N2O5,False,,,,,,,,,,,,
 pos,removed,380,abiraterone (parent)|C24H31NO,False,,,,,,,,,,,,
@@ -8373,7 +8373,7 @@ pos,removed,10158,tauroca (taurocholic acid) (parent)|C26H45NO7S,False,,,,,,,,,,
 pos,removed,10249,4-hydroxy-3-methoxybenzaldehyde (parent)|C8H8O3,True,YPTJKHVBDCRKNF,YPTJKHVBDCRKNF,Inconclusive,77.7,True,False,True,False,0.953406,22.299999999999997,0.046594000000000024,-0.045458
 pos,removed,10333,isoliquiritigenin (parent)|C15H12O4,True,FURUXTVZLHCCNA,FURUXTVZLHCCNA,Consistent evidence,81.9,True,False,True,False,0.934067,18.099999999999994,0.06593300000000002,-1.0
 pos,removed,10353,atenolol_p-toluic-acid (parent)|C22H28N2O4,False,,,,,,,,,,,,
-pos,removed,10392,2-methoxy-4-nitroaniline (parent)|C7H8N2O3,False,,,,,,,,,,,,
+pos,removed,10392,2-methoxy-4-nitroaniline (parent)|C7H8N2O3,True,GVBHRNIWBGTNQA,GVBHRNIWBGTNQA,Consistent evidence,90.0,True,False,True,False,0.991158,10.0,0.008842000000000017,-1.0
 pos,removed,10493,"bumetanide_1,5-dimethyl-1h-pyrazole-3-carboxylic-acid (parent)|C23H26N4O6S",False,,,,,,,,,,,,
 pos,removed,10522,atenolol_1-(tert-butoxycarbonyl)piperdine-3-carboxylic-acid (parent)|C25H39N3O6,False,,,,,,,,,,,,
 pos,removed,10589,hyodeoxycholic acid_monoglca|C30H48O10,True,GDNGOAUIUTXUES,GDNGOAUIUTXUES,Inconclusive,62.8,True,False,True,False,0.753047,37.2,0.24695299999999998,-0.008400999999999992

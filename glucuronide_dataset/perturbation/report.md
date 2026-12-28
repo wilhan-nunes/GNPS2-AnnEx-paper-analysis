@@ -35,23 +35,23 @@ Variants where the paired interval of (app - cosine) lies above zero:
 | neg | jitter | 0.69 | 0.50 | 0.70 | 0.19 [0.08, 0.31] | 50 / 202 |
 | neg | chimera25 | 0.72 | 0.49 | 0.70 | 0.22 [0.04, 0.40] | 21 / 100 |
 | neg | removed | 0.71 | 0.57 | 0.55 | 0.15 [0.08, 0.22] | 88 / 207 |
-| pos | loss50 | 0.68 | 0.55 | 0.72 | 0.13 [0.02, 0.25] | 32 / 162 |
-| pos | chimera25 | 0.73 | 0.60 | 0.69 | 0.13 [0.04, 0.24] | 52 / 253 |
+| pos | loss50 | 0.69 | 0.56 | 0.71 | 0.13 [0.01, 0.24] | 33 / 161 |
+| pos | chimera25 | 0.73 | 0.59 | 0.70 | 0.14 [0.04, 0.24] | 51 / 254 |
 | pos | chimera50 | 0.69 | 0.52 | 0.66 | 0.17 [0.03, 0.31] | 30 / 109 |
 
 - 7 of 22 mode-variant comparisons (control included) meet the rule; none is below zero.
 - The gain comes mostly from cosine losing information (toward 0.5) while the app stays near its control value
-  (0.63 neg, 0.67 pos). A likely reason is that damage lowers cosine unevenly while agreement among hits is less
+  (0.63 neg, 0.66 pos). A likely reason is that damage lowers cosine unevenly while agreement among hits is less
   affected; this was not tested.
 - Against the cosine gap, the app is better only when the correct compound is removed (neg +0.17 [0.09, 0.24],
-  pos +0.18 [0.12, 0.24]) and worse in neg noise50, noise150 and prec7.
+  pos +0.17 [0.12, 0.23]) and worse in neg noise50, noise150 and prec7.
 - Formula-level errors are too few (0-20 per variant) to compare.
 
 ## Failures
 - **Precursor +7 ppm.** The search returns the same hits, but the 5 ppm step penalty then flags 86% of correct
   structures in positive mode (control 25%) and 73% in negative (control 32%). AUC falls to 0.62 / 0.47.
 - **Correct compound removed.** About 44% of the replacement (wrong) annotations are still labelled
-  "Consistent evidence" (flagged: 55% pos, 57% neg).
+  "Consistent evidence" (flagged: 56% pos, 57% neg).
 - **Added noise, negative mode.** noise150 flags 25% of wrong and 37% of correct structures (16 wrong).
 
 ## Against the expected outcome
@@ -67,3 +67,8 @@ Truth is the expected product of the reaction library, not an authentic standard
 The script could not locate the app's selected hit for one hydrate entry, and this workflow appends the collision
 energy to some compound names. It now matches on the app's own per-hit structure key and ignores that suffix.
 Grading rules are unchanged.
+
+## Regrading (2026-12-28)
+Correctness is now graded exactly as in `../scripts/evaluate.py` (accepted structures are read from its output), after the
+malformed nitro SMILES of 4-nitrobenzoic acid and nifedipine in the compound lists were corrected there. Before, any structure
+sharing the compound's name was accepted. The tables and numbers above are the regraded ones; no conclusion changed.

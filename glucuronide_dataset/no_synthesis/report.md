@@ -7,13 +7,13 @@ The two jobs have identical features (same MGF and peak-area checksums).
 |---|---|---|---|---|
 | compounds evaluated | 468 | 369 | 369 | 369 |
 | formula correct | 457 (97.6%) | 364 (77.8% of 468) | 98.6% | 98.4% |
-| planar structure correct, app | 371 (79.3%) | 298 (63.7% of 468) | 80.8% | 81.0% |
-| planar structure correct, top cosine | 375 (80.1%) | 298 (63.7% of 468) | 80.8% | 80.8% |
+| planar structure correct, app | 372 (79.5%) | 299 (63.9% of 468) | 81.0% | 81.3% |
+| planar structure correct, top cosine | 376 (80.3%) | 299 (63.9% of 468) | 81.0% | 81.0% |
 | AUC app | 0.67 | | 0.72 | 0.73 |
-| AUC cosine | 0.68 | | 0.73 | 0.66 |
-| AUC cosine gap | 0.65 | | 0.62 | 0.65 |
-| app - cosine [95% CI] | -0.01 [-0.08, 0.07] | | -0.01 [-0.08, 0.06] | 0.08 [-0.01, 0.16] |
-| app - gap [95% CI] | 0.02 [-0.05, 0.09] | | 0.10 [0.02, 0.19] | 0.08 [0.00, 0.17] |
+| AUC cosine | 0.67 | | 0.73 | 0.65 |
+| AUC cosine gap | 0.65 | | 0.63 | 0.66 |
+| app - cosine [95% CI] | -0.01 [-0.08, 0.07] | | 0.00 [-0.08, 0.07] | 0.08 [-0.01, 0.17] |
+| app - gap [95% CI] | 0.02 [-0.05, 0.08] | | 0.10 [0.01, 0.19] | 0.08 [0.00, 0.17] |
 
 - 99 compounds have no hit without the library (72 of them had the correct structure with it). None are gained.
 - On compounds with a hit in both, accuracy is unchanged: the library adds coverage.
@@ -30,3 +30,7 @@ removing `MULTIPLEX-SYNTHESIS*` and `GNPS-SYNTHESIS-CARNITINES`, keeping cosine 
 same 369 features as this job and identical top-10 cosine values for 368; entry differences are mostly ties at rank 10.
 The carnitine file is absent from the LC/LIBRARY-only job, so it evidently belongs to the synthesis collection.
 Five spectra reached the 1000 cap.
+
+## Regrading (2026-12-28)
+Numbers updated after the malformed nitro SMILES of 4-nitrobenzoic acid and nifedipine in the compound lists were corrected in
+`../scripts/evaluate.py`. One more compound is correct with and without the library; no conclusion changed.

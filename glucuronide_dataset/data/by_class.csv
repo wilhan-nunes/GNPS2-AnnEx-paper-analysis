@@ -3,7 +3,7 @@ neg,formula,Consistent evidence,178.0,100.0
 neg,formula,Inconclusive,62.0,98.4
 neg,formula,Inconsistent evidence,26.0,92.3
 neg,formula,Structure unknown,1.0,100.0
-neg,exact,Consistent evidence,178.0,84.3
+neg,exact,Consistent evidence,178.0,84.8
 neg,exact,Inconclusive,62.0,71.0
 neg,exact,Inconsistent evidence,26.0,57.7
 neg,exact,Structure unknown,1.0,0.0
@@ -11,7 +11,7 @@ pos,formula,Consistent evidence,343.0,98.5
 pos,formula,Inconclusive,87.0,94.3
 pos,formula,Inconsistent evidence,36.0,97.2
 pos,formula,Structure unknown,2.0,100.0
-pos,exact,Consistent evidence,343.0,85.7
+pos,exact,Consistent evidence,343.0,86.0
 pos,exact,Inconclusive,87.0,52.9
 pos,exact,Inconsistent evidence,36.0,86.1
 pos,exact,Structure unknown,2.0,0.0

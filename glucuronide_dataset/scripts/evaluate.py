@@ -74,6 +74,8 @@ def evaluate(mode, listname, sign):
     s = pd.read_csv(ROOT / f"data/{mode}_scores.csv").set_index("scan")
     lst = pd.read_csv(LISTS / f"All_list_glucuronide_For_Library_generation_Workflow_{listname}_20261030_Final.csv",
                       encoding="utf-8-sig")
+    # two compounds (4-nitrobenzoic acid, nifedipine) are listed with a malformed nitro group, [N+](=O)O
+    lst["SMILES"] = lst.SMILES.str.replace(r"\[N\+\]\(=O\)O(?=$|\))", "[N+](=O)[O-]", regex=True)
     expected = {}
     for r in lst.itertuples():
         st = structure(r.SMILES)
@@ -126,6 +128,7 @@ def evaluate(mode, listname, sign):
         tl, ts = judge(top_hit)
         pool = [judge(x) for x in g.itertuples()]
         rows.append(dict(mode=mode, scan=scan, compound="|".join(truth["compound"]), truth_name=truth["name"],
+                         truth_keys=";".join(sorted(keys)), truth_mz=round(truth["ion"], 6),
                          app_name=a.top_compound, app_adduct=app_hit.ADDUCT, score=a.confidence_score,
                          label=a.confidence_label, app_formula=lenient, app_exact=strict, top_formula=tl,
                          top_exact=ts, pool_formula=any(p[0] for p in pool), pool_exact=any(p[1] for p in pool),
